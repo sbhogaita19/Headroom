@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T07:54:46.198Z",
+  "generatedAt": "2026-11-28T20:10:25.648Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -93,6 +93,58 @@
     }
   ],
   "items": [
+    {
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "date": "2026-11-28T17:45:40.000Z",
+      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously )",
+      "kind": "post",
+      "source": "Simon Willison",
+      "sourceId": "rss-simon",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code Qwen Code Desktop v0.29.0",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.0",
+      "date": "2026-11-28T11:24:42Z",
+      "summary": "<! Release notes generated using configuration in .github/release.yml at e67a8f7b94b64da65c7a81b3d55d1962a2e91a86 What's Changed test(channels): correct two DingTalk witness descriptions that read against the code by @wenshao in https://github.com/QwenLM/qwen code/pull/18046 docs",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.40",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.40",
+      "date": "2026-11-28T10:41:24Z",
+      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.29.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.28.7 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code Release v0.29.0",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0",
+      "date": "2026-11-28T10:00:05Z",
+      "summary": "<! qwen release notes:v2 Highlights Hosted Harness now recovers interrupted Turns after Broker failover, resuming the original Turn once its result and checkpoint are verified. ([ 18455](https://github.com/QwenLM/qwen code/pull/18455), [ 18463](https://github.com/QwenLM/qwen code",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
     {
       "title": "datasette-charts 0.4a0",
       "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
@@ -201,26 +253,13 @@
       "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
       "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
       "date": "2026-11-26T09:44:23Z",
-      "summary": "420 points on Hacker News",
+      "summary": "422 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
       "tier": "lead",
       "tags": [
         "open"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.36",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.36",
-      "date": "2026-11-26T06:46:04Z",
-      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.28.6 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.28.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
       ]
     },
     {
@@ -406,19 +445,6 @@
       ]
     },
     {
-      "title": "datasette-charts 0.2a0",
-      "url": "https://simonwillison.net/2026/Nov/24/datasette-charts/",
-      "date": "2026-11-24T04:24:29.000Z",
-      "summary": "Release: datasette-charts 0.2a0 I introduced this new charting plugin for Datasette yesterday . Today it's gained integration with Datasette Agent , so now you can ask chat for a chart and it will create one for you using the same underlying chart suggestion and generation tools.",
-      "kind": "post",
-      "source": "Simon Willison",
-      "sourceId": "rss-simon",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "google-gemini/gemini-cli Release v0.71.1",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.1",
       "date": "2026-11-24T03:50:24Z",
@@ -572,32 +598,6 @@
       "tier": "official",
       "tags": [
         "open"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code Qwen Code Desktop v0.28.4",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.28.4",
-      "date": "2026-11-22T12:52:42Z",
-      "summary": "<! Release notes generated using configuration in .github/release.yml at e8424c88ddd463c56602063efde57c328b917cd4 What's Changed test(managed agent): observe a real scheduled /loop fire in the full stack E2E by @wenshao in https://github.com/QwenLM/qwen code/pull/17506 fix(verify",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code Release v0.28.4",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.28.4",
-      "date": "2026-11-22T12:04:21Z",
-      "summary": "<! qwen release notes:v2 Highlights Web Shell local daemon mode adds a workspace artifact library page with progressive scanning and streaming updates. ([ 18071](https://github.com/QwenLM/qwen code/pull/18071)) Web Shell chat adds a shared ChatSurface, Continue badges, suggestion",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
       ]
     },
     {
@@ -925,19 +925,6 @@
       "source": "Hugging Face blog",
       "sourceId": "rss-hf",
       "tier": "official",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "ogulcancelik/herdr v0.9.5",
-      "url": "https://github.com/herdrdev/herdr/releases/tag/v0.9.5",
-      "date": "2026-10-14T16:07:28Z",
-      "summary": "This is a hotfix release for v0.9.4. See the v0.9.4 notes for the full feature release: https://github.com/herdrdev/herdr/releases/tag/v0.9.4 Fixed Prefix shortcuts work again when the terminal sends the next key as plain text. This affected Tern, Chinese, Japanese and Korean inp",
-      "kind": "release",
-      "source": "herdr releases",
-      "sourceId": "gh-herdr",
-      "tier": "author",
       "tags": [
         "open"
       ]
