@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T07:34:04.297Z",
+  "generatedAt": "2026-11-29T20:36:29.672Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -93,6 +93,58 @@
     }
   ],
   "items": [
+    {
+      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.41",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.41",
+      "date": "2026-11-29T19:14:12Z",
+      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.29.1 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code Qwen Code Desktop v0.29.1",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.1",
+      "date": "2026-11-29T18:57:14Z",
+      "summary": "<! Release notes generated using configuration in .github/release.yml at 07d45cb769f552e7ed338208aa10860d8a7b65d2 What's Changed docs(design): mark verify pr adversarial & guard gates merged ( 18549) and align zh CN wording by @wenshao in https://github.com/QwenLM/qwen code/pull/",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code Release v0.29.1",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1",
+      "date": "2026-11-29T17:43:37Z",
+      "summary": "<! qwen release notes:v2 Highlights Hosted Harness can now claim released Sessions over a work poll instead of round robin placement, with hardened polling and an opt in setting off by default. ([ 18592](https://github.com/QwenLM/qwen code/pull/18592), [ 18624](https://github.com",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: to-tickets: omit the Parent section when there is no parent issue (#1505)",
+      "url": "https://github.com/mattpocock/skills/commit/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
+      "date": "2026-11-29T14:31:56Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
     {
       "title": "can1357/oh-my-pi v19.3.0",
       "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.3.0",
@@ -211,19 +263,6 @@
       ]
     },
     {
-      "title": "QwenLM/qwen-code SDK TypeScript Release sdk-typescript-v0.1.39",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.39",
-      "date": "2026-11-27T08:06:02Z",
-      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.28.7 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.28.6 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
       "title": "datasette-mcp 0.4",
       "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
       "date": "2026-11-27T00:26:17.000Z",
@@ -234,19 +273,6 @@
       "tier": "author",
       "tags": [
         "open"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code Release v0.28.7",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.28.7",
-      "date": "2026-11-26T18:04:26Z",
-      "summary": "<! qwen release notes:v2 Highlights Qwen Code CLI is now available on the Harness kernel, with usage statistics off by default unless privacy.usageStatisticsEnabled is true. ([ 18351](https://github.com/QwenLM/qwen code/pull/18351)) Repeated tool call rejections now explain the c",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
       ]
     },
     {
@@ -273,19 +299,6 @@
       "tier": "lead",
       "tags": [
         "open"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code Release v0.28.6",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.28.6",
-      "date": "2026-11-26T05:51:04Z",
-      "summary": "<! qwen release notes:v2 Highlights Managed sessions can now suspend while awaiting tool approvals, questions, or background work, and resume after Harness crashes via cold recovery. ([ 17953](https://github.com/QwenLM/qwen code/pull/17953), [ 18115](https://github.com/QwenLM/qwe",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
       ]
     },
     {
@@ -335,19 +348,6 @@
       "kind": "release",
       "source": "omp releases",
       "sourceId": "gh-omp",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "mattpocock/skills: Merge pull request #1485 from mattpocock/glossary-bold-terms",
-      "url": "https://github.com/mattpocock/skills/commit/6f7f7831a625f040a8e06a0e7954826b87ce775a",
-      "date": "2026-11-25T12:08:23Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
       "tier": "author",
       "tags": [
         "open"
@@ -747,7 +747,7 @@
       "title": "Show HN: Mastra Factory, the open-source software factory we use to build Mastra",
       "url": "https://news.ycombinator.com/item?id=50548660",
       "date": "2026-11-18T16:53:42Z",
-      "summary": "159 points on Hacker News",
+      "summary": "160 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
