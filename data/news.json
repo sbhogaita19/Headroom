@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T20:10:25.648Z",
+  "generatedAt": "2026-11-29T07:34:04.297Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -93,6 +93,19 @@
     }
   ],
   "items": [
+    {
+      "title": "can1357/oh-my-pi v19.3.0",
+      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.3.0",
+      "date": "2026-11-29T00:31:19Z",
+      "summary": "@oh my pi/pi agent core Added Added Agent.inheritToolDescriptions() and Agent.normalizedTools() so forked agents can reuse their parent’s prompt cache when tool descriptions differ only in wording. Added CompactionSettings.summaryMaxTokens to control the output token budget for r",
+      "kind": "release",
+      "source": "omp releases",
+      "sourceId": "gh-omp",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
     {
       "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
       "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
@@ -715,19 +728,6 @@
       "tier": "official",
       "tags": [
         "claude"
-      ]
-    },
-    {
-      "title": "can1357/oh-my-pi v19.0.0",
-      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.0.0",
-      "date": "2026-11-19T00:02:14Z",
-      "summary": "@oh my pi/pi agent core Added Added support for excluding custom messages from model context and compaction or branch summaries, while allowing queued steering and follow up messages to continue correctly after excluded messages. @oh my pi/pi ai Added Added a prewarm stream optio",
-      "kind": "release",
-      "source": "omp releases",
-      "sourceId": "gh-omp",
-      "tier": "author",
-      "tags": [
-        "open"
       ]
     },
     {
