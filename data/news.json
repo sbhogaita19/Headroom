@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T08:31:10.462Z",
+  "generatedAt": "2026-11-30T20:05:26.289Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -17,7 +17,7 @@
       "id": "gh-gemini-cli",
       "name": "Gemini CLI releases",
       "ok": true,
-      "count": 3
+      "count": 2
     },
     {
       "id": "gh-qwen-code",
@@ -71,7 +71,7 @@
       "id": "rss-ghchangelog",
       "name": "GitHub Changelog",
       "ok": true,
-      "count": 2
+      "count": 3
     },
     {
       "id": "rss-hf",
@@ -93,6 +93,97 @@
     }
   ],
   "items": [
+    {
+      "title": "Automation and more in GitHub Copilot for JetBrains",
+      "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+      "date": "2026-11-30T19:59:59.000Z",
+      "summary": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable. What’s new… The post Automation and more in GitHub Copilot for JetBrains appeared first on The",
+      "kind": "post",
+      "source": "GitHub Changelog",
+      "sourceId": "rss-ghchangelog",
+      "tier": "official",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "title": "can1357/oh-my-pi v19.4.0",
+      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.0",
+      "date": "2026-11-30T14:24:48Z",
+      "summary": "@oh my pi/pi agent core Changed Improved context size estimates by using model specific tokenizers instead of the OpenAI fallback for supported Gemini models, Gemini 4 Argon, Hydrogen, Carbon and Neon (with conservative hard budget checks), Xiaomi MiMo, MiniMax, Meta Muse and Lla",
+      "kind": "release",
+      "source": "omp releases",
+      "sourceId": "gh-omp",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: perfect-docs: a quick start for each mode of use (#1511)",
+      "url": "https://github.com/mattpocock/skills/commit/adadb05629fd2a12717e1db6b4aa698116b6c3c9",
+      "date": "2026-11-30T13:48:39Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: perfect-docs: in-progress skill for the target state of a docs site (#1510)",
+      "url": "https://github.com/mattpocock/skills/commit/4bf7591fb2a5645c31b01f8035037f02d2631acb",
+      "date": "2026-11-30T13:27:31Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: setup-matt-pocock-skills: GitHub frontier query reads the map's sub-issues (#1508)",
+      "url": "https://github.com/mattpocock/skills/commit/9d775f407fb793553675fbe2c12749c89263825d",
+      "date": "2026-11-30T09:30:05Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: domain-modeling: say what happens to an ADR when the code moves on (#1507)",
+      "url": "https://github.com/mattpocock/skills/commit/8755a4c96542ff9da36645553da16948ca9f77f1",
+      "date": "2026-11-30T09:27:15Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "date": "2026-11-30T08:00:00.000Z",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "kind": "post",
+      "source": "OpenAI News",
+      "sourceId": "rss-openai",
+      "tier": "official",
+      "tags": [
+        "openai"
+      ]
+    },
     {
       "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
       "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
@@ -143,19 +234,6 @@
       "tier": "official",
       "tags": [
         "qwen"
-      ]
-    },
-    {
-      "title": "mattpocock/skills: to-tickets: omit the Parent section when there is no parent issue (#1505)",
-      "url": "https://github.com/mattpocock/skills/commit/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
-      "date": "2026-11-29T14:31:56Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
       ]
     },
     {
@@ -237,45 +315,6 @@
       ]
     },
     {
-      "title": "mattpocock/skills: Merge pull request #1495 from mattpocock/to-tickets-parent-title",
-      "url": "https://github.com/mattpocock/skills/commit/bbadaa631c37af594e5a05c9cefacd9956136b18",
-      "date": "2026-11-27T17:07:41Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "mattpocock/skills: Apply suggestion from @mattpocock",
-      "url": "https://github.com/mattpocock/skills/commit/70c7fbbbe3a8cdf2cc193aa29f0a1b3a0f852c2d",
-      "date": "2026-11-27T17:07:29Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "mattpocock/skills: to-tickets: name the parent issue's title in a ticket's Parent section",
-      "url": "https://github.com/mattpocock/skills/commit/9223538ac5d57e33b35e5a5198168c59b12f7fa4",
-      "date": "2026-11-27T17:06:15Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "datasette-mcp 0.4",
       "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
       "date": "2026-11-27T00:26:17.000Z",
@@ -305,7 +344,7 @@
       "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
       "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
       "date": "2026-11-26T09:44:23Z",
-      "summary": "426 points on Hacker News",
+      "summary": "427 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -338,19 +377,6 @@
       "tier": "official",
       "tags": [
         "tools"
-      ]
-    },
-    {
-      "title": "Where scientists draw the line on AI agents",
-      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "date": "2026-11-25T18:52:55.000Z",
-      "summary": "",
-      "kind": "post",
-      "source": "Hugging Face blog",
-      "sourceId": "rss-hf",
-      "tier": "official",
-      "tags": [
-        "open"
       ]
     },
     {
@@ -497,10 +523,10 @@
       ]
     },
     {
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
       "date": "2026-11-24T00:00:00.000Z",
-      "summary": "",
+      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
       "kind": "post",
       "source": "OpenAI News",
       "sourceId": "rss-openai",
@@ -510,10 +536,10 @@
       ]
     },
     {
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "url": "https://openai.com/business/customer-stories/ifood",
       "date": "2026-11-24T00:00:00.000Z",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "summary": "",
       "kind": "post",
       "source": "OpenAI News",
       "sourceId": "rss-openai",
@@ -614,19 +640,6 @@
       ]
     },
     {
-      "title": "Perplexity and Intelligence",
-      "url": "https://openai.com/index/perplexity-and-intelligence",
-      "date": "2026-11-22T00:00:00.000Z",
-      "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-      "kind": "post",
-      "source": "OpenAI News",
-      "sourceId": "rss-openai",
-      "tier": "official",
-      "tags": [
-        "openai"
-      ]
-    },
-    {
       "title": "can1357/oh-my-pi v19.1.0",
       "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.1.0",
       "date": "2026-11-21T14:32:16Z",
@@ -666,19 +679,6 @@
       ]
     },
     {
-      "title": "can1357/oh-my-pi v19.0.1",
-      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.0.1",
-      "date": "2026-11-19T22:54:41Z",
-      "summary": "@oh my pi/pi ai Fixed Fixed GIF images failing Liquid AI judgments with HTTP 422; they are now sent as PNG ([ 19757](https://github.com/can1357/oh my pi/pull/19757) by [@alphastorm](https://github.com/alphastorm)) Anthropic strict tool fallback now treats a Vertex org policy reje",
-      "kind": "release",
-      "source": "omp releases",
-      "sourceId": "gh-omp",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "anthropics/claude-code v2.1.329",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.329",
       "date": "2026-11-19T22:14:41Z",
@@ -689,19 +689,6 @@
       "tier": "official",
       "tags": [
         "claude"
-      ]
-    },
-    {
-      "title": "google-gemini/gemini-cli Release v0.70.0",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.70.0",
-      "date": "2026-11-19T21:08:05Z",
-      "summary": "What's Changed Changelog for v0.69.0 preview.0 by @gemini cli robot in https://github.com/google gemini/gemini cli/pull/30222 Changelog for v0.68.0 by @gemini cli robot in https://github.com/google gemini/gemini cli/pull/30224 chore(release): bump version to 0.70.0 nightly.202611",
-      "kind": "release",
-      "source": "Gemini CLI releases",
-      "sourceId": "gh-gemini-cli",
-      "tier": "official",
-      "tags": [
-        "google"
       ]
     },
     {
