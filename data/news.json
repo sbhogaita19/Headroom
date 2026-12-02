@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T02:17:37.470Z",
+  "generatedAt": "2026-12-02T02:44:36.384Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -11,7 +11,7 @@
       "id": "gh-codex",
       "name": "Codex CLI releases",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "id": "gh-gemini-cli",
@@ -23,7 +23,7 @@
       "id": "gh-qwen-code",
       "name": "Qwen Code releases",
       "ok": true,
-      "count": 6
+      "count": 5
     },
     {
       "id": "gh-omp",
@@ -94,6 +94,111 @@
   ],
   "items": [
     {
+      "title": "openai/codex 0.173.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
+      "date": "2026-12-02T02:16:28Z",
+      "summary": "New Features Custom status lines can align items left, center, or right, or spread them across the terminal width. ( 62569, 62637) Terminal Markdown now renders multiline labels on Mermaid flowchart arrows, labeled underbraces in display equations, and \\widetilde over a single ch",
+      "kind": "release",
+      "source": "Codex CLI releases",
+      "sourceId": "gh-codex",
+      "tier": "official",
+      "tags": [
+        "openai"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code Release v0.29.2",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2",
+      "date": "2026-12-02T00:53:22Z",
+      "summary": "<! qwen release notes:v2 Highlights New read only API GET /v1/agents/sessions/{sessionId}/skills returns ordered names and descriptions of user invocable Session Skills. ([ 18674](https://github.com/QwenLM/qwen code/pull/18674)) Web Shell Settings → Models now supports per model ",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "anthropics/skills: Update claude-api skill: Claude Fable 5.2, API version 2026-10-21, and new guides (#2327)",
+      "url": "https://github.com/anthropics/skills/commit/6e83444ffacecd38b93d1be8381967de84a427f6",
+      "date": "2026-12-01T23:11:23Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "anthropics/skills commits",
+      "sourceId": "gh-anth-skills",
+      "tier": "official",
+      "tags": [
+        "claude",
+        "open"
+      ]
+    },
+    {
+      "title": "anthropics/claude-code v2.1.334",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+      "date": "2026-12-01T22:12:28Z",
+      "summary": "What's changed Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys (anthropics/claude code 99239) (anthropics/claude code 107237) Windows: Added /desktop and claude desktop on Arm computers Added an Auto ",
+      "kind": "release",
+      "source": "Claude Code releases",
+      "sourceId": "gh-claude-code",
+      "tier": "official",
+      "tags": [
+        "claude"
+      ]
+    },
+    {
+      "title": "Targeted organization model rules are closing down",
+      "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
+      "date": "2026-12-01T22:10:45.000Z",
+      "summary": "We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. Support for Copilot targeted model rules ends on January 12… The post Targeted organization model rules are closing down appeared first on T",
+      "kind": "post",
+      "source": "GitHub Changelog",
+      "sourceId": "rss-ghchangelog",
+      "tier": "official",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "title": "can1357/oh-my-pi v19.4.1",
+      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.1",
+      "date": "2026-12-01T18:40:58Z",
+      "summary": "@oh my pi/pi agent core Fixed Fixed Codex remote compaction dropping earlier reasoning context for GPT 6.2 and missing the prompt cache. Compacted turns now keep both, the same as a normal turn ([ 20995](https://github.com/can1357/oh my pi/issues/20995), [ 21228](https://github.c",
+      "kind": "release",
+      "source": "omp releases",
+      "sourceId": "gh-omp",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "date": "2026-12-01T15:56:55.000Z",
+      "summary": "",
+      "kind": "post",
+      "source": "Hugging Face blog",
+      "sourceId": "rss-hf",
+      "tier": "official",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "Show HN: A GUI for polishing the text your coding agent writes",
+      "url": "https://draftmux.raine.dev/",
+      "date": "2026-12-01T11:29:50Z",
+      "summary": "199 points on Hacker News",
+      "kind": "discussion",
+      "source": "Hacker News",
+      "sourceId": "hn-agents",
+      "tier": "lead",
+      "tags": [
+        "open"
+      ]
+    },
+    {
       "title": "mattpocock/skills: implement: commit before calling code-review (#1478)",
       "url": "https://github.com/mattpocock/skills/commit/fe3b143d813e0d9f0b22531e4e4c5f239745d643",
       "date": "2026-11-30T22:42:01Z",
@@ -121,9 +226,9 @@
     },
     {
       "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-      "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+      "url": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
       "date": "2026-11-30T21:12:27.000Z",
-      "summary": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).… The post Claude Opus 4.8 (fast) deprecated on November 30, 2026 appeared first on Th",
+      "summary": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post Claude Opus 4.8 (fast) deprecated on November 30, 2026 appeared first on The",
       "kind": "post",
       "source": "GitHub Changelog",
       "sourceId": "rss-ghchangelog",
@@ -134,9 +239,9 @@
     },
     {
       "title": "Automation and more in GitHub Copilot for JetBrains",
-      "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+      "url": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
       "date": "2026-11-30T19:59:59.000Z",
-      "summary": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable. What’s new… The post Automation and more in GitHub Copilot for JetBrains appeared first on The",
+      "summary": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable. The post Automation and more in GitHub Copilot for JetBrains appeared first on The GitHub Blog",
       "kind": "post",
       "source": "GitHub Changelog",
       "sourceId": "rss-ghchangelog",
@@ -237,10 +342,10 @@
       ]
     },
     {
-      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do?",
       "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
       "date": "2026-11-29T23:58:09.000Z",
-      "summary": "Lenny&#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engine",
+      "summary": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding a",
       "kind": "post",
       "source": "Simon Willison",
       "sourceId": "rss-simon",
@@ -312,32 +417,6 @@
       "tier": "author",
       "tags": [
         "open"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code Qwen Code Desktop v0.29.0",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.0",
-      "date": "2026-11-28T11:24:42Z",
-      "summary": "<! Release notes generated using configuration in .github/release.yml at e67a8f7b94b64da65c7a81b3d55d1962a2e91a86 What's Changed test(channels): correct two DingTalk witness descriptions that read against the code by @wenshao in https://github.com/QwenLM/qwen code/pull/18046 docs",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.40",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.40",
-      "date": "2026-11-28T10:41:24Z",
-      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.29.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.28.7 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
       ]
     },
     {
@@ -420,9 +499,9 @@
     },
     {
       "title": "Copilot code review billing will default to the organization",
-      "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
+      "url": "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/",
       "date": "2026-11-25T22:18:03.000Z",
-      "summary": "If you haven’t chosen how to bill Copilot code review for members with a Copilot license, those reviews will be billed to your organization starting December 30, 2026. To keep… The post Copilot code review billing will default to the organization appeared first on The GitHub Blog",
+      "summary": "If you haven’t chosen how to bill Copilot code review for members with a Copilot license, those reviews will be billed to your organization starting December 30, 2026. To keep billing unchanged, sele… The post Copilot code review billing will default to the organization appeared ",
       "kind": "post",
       "source": "GitHub Changelog",
       "sourceId": "rss-ghchangelog",
@@ -440,19 +519,6 @@
       "source": "omp releases",
       "sourceId": "gh-omp",
       "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "An Indic Voice Agent with CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "date": "2026-11-25T10:22:09.000Z",
-      "summary": "",
-      "kind": "post",
-      "source": "Hugging Face blog",
-      "sourceId": "rss-hf",
-      "tier": "official",
       "tags": [
         "open"
       ]
@@ -588,19 +654,6 @@
       ]
     },
     {
-      "title": "Issue statuses and repository boards are in public preview",
-      "url": "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview",
-      "date": "2026-11-23T20:37:11.000Z",
-      "summary": "Open or closed doesn’t always tell you where an issue stands. You can now use more specific statuses to give your team and agents shared context about what’s in flight… The post Issue statuses and repository boards are in public preview appeared first on The GitHub Blog .",
-      "kind": "post",
-      "source": "GitHub Changelog",
-      "sourceId": "rss-ghchangelog",
-      "tier": "official",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
       "title": "A more tailored Google Search that’s uniquely yours",
       "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
       "date": "2026-11-23T17:00:00.000Z",
@@ -661,19 +714,6 @@
       "source": "Hugging Face blog",
       "sourceId": "rss-hf",
       "tier": "official",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "can1357/oh-my-pi v19.1.0",
-      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.1.0",
-      "date": "2026-11-21T14:32:16Z",
-      "summary": "@oh my pi/pi agent core Added Added standby tools support through Agent.setStandbyTools() and AgentContext.standbyTools , allowing tools to remain inactive until a request explicitly enables tool use. @oh my pi/pi ai Added Added provider hooks ( setProviderHooks in @oh my pi/pi a",
-      "kind": "release",
-      "source": "omp releases",
-      "sourceId": "gh-omp",
-      "tier": "author",
       "tags": [
         "open"
       ]
@@ -744,19 +784,6 @@
       ]
     },
     {
-      "title": "anthropics/claude-code v2.1.328",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.328",
-      "date": "2026-11-19T01:14:04Z",
-      "summary": "What's changed Added auto mode for Claude Opus 4.6 and Sonnet 4.6 on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude apps gateway; interactive sessions with no permission mode start in it Added \"onFailure\": \"block\" for mcp tool hooks, as for command an",
-      "kind": "release",
-      "source": "Claude Code releases",
-      "sourceId": "gh-claude-code",
-      "tier": "official",
-      "tags": [
-        "claude"
-      ]
-    },
-    {
       "title": "The Gemini app is now available on lower-memory Android devices.",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
       "date": "2026-11-18T17:00:00.000Z",
@@ -774,19 +801,6 @@
       "url": "https://news.ycombinator.com/item?id=50548660",
       "date": "2026-11-18T16:53:42Z",
       "summary": "160 points on Hacker News",
-      "kind": "discussion",
-      "source": "Hacker News",
-      "sourceId": "hn-agents",
-      "tier": "lead",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "Harvard researchers find AI coding agents shifted the bottleneck to code review",
-      "url": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/",
-      "date": "2026-11-17T21:16:12Z",
-      "summary": "334 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -886,20 +900,6 @@
       "sourceId": "gh-agentskills",
       "tier": "official",
       "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "anthropics/skills: Update mcp-builder skill: teach v2 of the MCP TypeScript SDK (#2087)",
-      "url": "https://github.com/anthropics/skills/commit/ca45fc496a3436251f191354091d557da31c15b5",
-      "date": "2026-10-28T19:20:38Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "anthropics/skills commits",
-      "sourceId": "gh-anth-skills",
-      "tier": "official",
-      "tags": [
-        "claude",
         "open"
       ]
     },
