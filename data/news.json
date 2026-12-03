@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T02:44:36.384Z",
+  "generatedAt": "2026-12-03T07:32:34.418Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -17,7 +17,7 @@
       "id": "gh-gemini-cli",
       "name": "Gemini CLI releases",
       "ok": true,
-      "count": 2
+      "count": 3
     },
     {
       "id": "gh-qwen-code",
@@ -71,7 +71,7 @@
       "id": "rss-ghchangelog",
       "name": "GitHub Changelog",
       "ok": true,
-      "count": 4
+      "count": 3
     },
     {
       "id": "rss-hf",
@@ -93,6 +93,84 @@
     }
   ],
   "items": [
+    {
+      "title": "QwenLM/qwen-code Release v0.29.3",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.3",
+      "date": "2026-12-03T04:05:06Z",
+      "summary": "<! qwen release notes:v2 Highlights Web Shell streaming status line adds an estimate tooltip, clickable stop button, clearer Esc cancel hints, and localized elapsed time in all four locales. ([ 18703](https://github.com/QwenLM/qwen code/pull/18703)) Web Shell fills Chinese locali",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "anthropics/claude-code v2.1.335",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+      "date": "2026-12-03T00:17:36Z",
+      "summary": "What's changed Added claude mcp add web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans Added Tab completion for /model , /effort , /mcp , /advisor , /tui and /color arguments; in these and the /plugin and /config menus, Enter runs what you t",
+      "kind": "release",
+      "source": "Claude Code releases",
+      "sourceId": "gh-claude-code",
+      "tier": "official",
+      "tags": [
+        "claude"
+      ]
+    },
+    {
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "date": "2026-12-02T20:00:00.000Z",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "kind": "post",
+      "source": "OpenAI News",
+      "sourceId": "rss-openai",
+      "tier": "official",
+      "tags": [
+        "openai"
+      ]
+    },
+    {
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "date": "2026-12-02T15:59:23.000Z",
+      "summary": "",
+      "kind": "post",
+      "source": "Hugging Face blog",
+      "sourceId": "rss-hf",
+      "tier": "official",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.43",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.43",
+      "date": "2026-12-02T08:13:35Z",
+      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.29.2 Source: latest stable CLI from npm See commit history for changes.",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "google-gemini/gemini-cli Release v0.72.0",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0",
+      "date": "2026-12-02T05:40:47Z",
+      "summary": "What's Changed Changelog for v0.70.0 by @gemini cli robot in https://github.com/google gemini/gemini cli/pull/30380 fix(core): handle nested .gitignore negations under dir/ patterns by @urielefrenvirtusa in https://github.com/google gemini/gemini cli/pull/30370 fix(cli): expand W",
+      "kind": "release",
+      "source": "Gemini CLI releases",
+      "sourceId": "gh-gemini-cli",
+      "tier": "official",
+      "tags": [
+        "google"
+      ]
+    },
     {
       "title": "openai/codex 0.173.0",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
@@ -117,6 +195,19 @@
       "tier": "official",
       "tags": [
         "qwen"
+      ]
+    },
+    {
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "date": "2026-12-02T00:00:00.000Z",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "kind": "post",
+      "source": "OpenAI News",
+      "sourceId": "rss-openai",
+      "tier": "official",
+      "tags": [
+        "openai"
       ]
     },
     {
@@ -173,23 +264,10 @@
       ]
     },
     {
-      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "date": "2026-12-01T15:56:55.000Z",
-      "summary": "",
-      "kind": "post",
-      "source": "Hugging Face blog",
-      "sourceId": "rss-hf",
-      "tier": "official",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "Show HN: A GUI for polishing the text your coding agent writes",
       "url": "https://draftmux.raine.dev/",
       "date": "2026-12-01T11:29:50Z",
-      "summary": "199 points on Hacker News",
+      "summary": "227 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -368,19 +446,6 @@
       ]
     },
     {
-      "title": "QwenLM/qwen-code Qwen Code Desktop v0.29.1",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.1",
-      "date": "2026-11-29T18:57:14Z",
-      "summary": "<! Release notes generated using configuration in .github/release.yml at 07d45cb769f552e7ed338208aa10860d8a7b65d2 What's Changed docs(design): mark verify pr adversarial & guard gates merged ( 18549) and align zh CN wording by @wenshao in https://github.com/QwenLM/qwen code/pull/",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
       "title": "QwenLM/qwen-code Release v0.29.1",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1",
       "date": "2026-11-29T17:43:37Z",
@@ -420,19 +485,6 @@
       ]
     },
     {
-      "title": "QwenLM/qwen-code Release v0.29.0",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0",
-      "date": "2026-11-28T10:00:05Z",
-      "summary": "<! qwen release notes:v2 Highlights Hosted Harness now recovers interrupted Turns after Broker failover, resuming the original Turn once its result and checkpoint are verified. ([ 18455](https://github.com/QwenLM/qwen code/pull/18455), [ 18463](https://github.com/QwenLM/qwen code",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
       "title": "datasette-charts 0.4a0",
       "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
       "date": "2026-11-27T23:57:17.000Z",
@@ -441,6 +493,19 @@
       "source": "Simon Willison",
       "sourceId": "rss-simon",
       "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
+      "url": "https://sessiongraph.ai/",
+      "date": "2026-11-27T21:07:34Z",
+      "summary": "81 points on Hacker News",
+      "kind": "discussion",
+      "source": "Hacker News",
+      "sourceId": "hn-agents",
+      "tier": "lead",
       "tags": [
         "open"
       ]
@@ -475,7 +540,7 @@
       "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
       "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
       "date": "2026-11-26T09:44:23Z",
-      "summary": "427 points on Hacker News",
+      "summary": "429 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -495,19 +560,6 @@
       "tier": "official",
       "tags": [
         "open"
-      ]
-    },
-    {
-      "title": "Copilot code review billing will default to the organization",
-      "url": "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/",
-      "date": "2026-11-25T22:18:03.000Z",
-      "summary": "If you haven’t chosen how to bill Copilot code review for members with a Copilot license, those reviews will be billed to your organization starting December 30, 2026. To keep billing unchanged, sele… The post Copilot code review billing will default to the organization appeared ",
-      "kind": "post",
-      "source": "GitHub Changelog",
-      "sourceId": "rss-ghchangelog",
-      "tier": "official",
-      "tags": [
-        "tools"
       ]
     },
     {
@@ -615,19 +667,6 @@
       ]
     },
     {
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "date": "2026-11-24T00:00:00.000Z",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "kind": "post",
-      "source": "OpenAI News",
-      "sourceId": "rss-openai",
-      "tier": "official",
-      "tags": [
-        "openai"
-      ]
-    },
-    {
       "title": "How iFood scales coding agents across 15,000 repositories",
       "url": "https://openai.com/business/customer-stories/ifood",
       "date": "2026-11-24T00:00:00.000Z",
@@ -670,26 +709,13 @@
       "title": "Show HN: An agent skill that optimizes code with falsifiable hypotheses",
       "url": "https://chszlab.github.io/AgenticAlgorithmEngineering/",
       "date": "2026-11-23T14:02:15Z",
-      "summary": "136 points on Hacker News",
+      "summary": "137 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
       "tier": "lead",
       "tags": [
         "open"
-      ]
-    },
-    {
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "date": "2026-11-23T08:00:00.000Z",
-      "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-      "kind": "post",
-      "source": "OpenAI News",
-      "sourceId": "rss-openai",
-      "tier": "official",
-      "tags": [
-        "openai"
       ]
     },
     {
@@ -758,19 +784,6 @@
       ]
     },
     {
-      "title": "anthropics/claude-code v2.1.329",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.329",
-      "date": "2026-11-19T22:14:41Z",
-      "summary": "What's changed Added a trust dialog warning that says where a folder's hooks are declared Added a warning in the conversation, in Claude Desktop and other non interactive hosts, when hooks in managed settings fail to load Added this session's scheduled tasks, /loop wakeups, the g",
-      "kind": "release",
-      "source": "Claude Code releases",
-      "sourceId": "gh-claude-code",
-      "tier": "official",
-      "tags": [
-        "claude"
-      ]
-    },
-    {
       "title": "Introducing Tool Retrieval in the Gemini API",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
       "date": "2026-11-19T18:00:00.000Z",
@@ -794,19 +807,6 @@
       "tier": "official",
       "tags": [
         "google"
-      ]
-    },
-    {
-      "title": "Show HN: Mastra Factory, the open-source software factory we use to build Mastra",
-      "url": "https://news.ycombinator.com/item?id=50548660",
-      "date": "2026-11-18T16:53:42Z",
-      "summary": "160 points on Hacker News",
-      "kind": "discussion",
-      "source": "Hacker News",
-      "sourceId": "hn-agents",
-      "tier": "lead",
-      "tags": [
-        "open"
       ]
     },
     {
