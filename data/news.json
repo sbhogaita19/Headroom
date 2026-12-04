@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:32:34.418Z",
+  "generatedAt": "2026-12-04T07:58:39.134Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -17,13 +17,13 @@
       "id": "gh-gemini-cli",
       "name": "Gemini CLI releases",
       "ok": true,
-      "count": 3
+      "count": 2
     },
     {
       "id": "gh-qwen-code",
       "name": "Qwen Code releases",
       "ok": true,
-      "count": 5
+      "count": 6
     },
     {
       "id": "gh-omp",
@@ -94,6 +94,227 @@
   ],
   "items": [
     {
+      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.45",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.45",
+      "date": "2026-12-04T02:19:42Z",
+      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.29.4 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI 0.29.3 , built from the v0.29.3 source tag. The package was published to [npm](https://www.npmjs.com/package/@q",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "openai/codex 0.174.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+      "date": "2026-12-04T02:05:06Z",
+      "summary": "New Features Start a Cloud chat with codex cloud , or reopen one with codex resume cloud . Use env <ENV ID to choose an environment for a new chat. The terminal also remembers the environment you select for each project. ( 65063, 65033) Browse local and connected Cloud tasks toge",
+      "kind": "release",
+      "source": "Codex CLI releases",
+      "sourceId": "gh-codex",
+      "tier": "official",
+      "tags": [
+        "openai"
+      ]
+    },
+    {
+      "title": "can1357/oh-my-pi v19.4.3",
+      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.3",
+      "date": "2026-12-04T01:50:21Z",
+      "summary": "@oh my pi/pi ai Added Capture output tokens details.thinking tokens (and reasoning tokens ) from Anthropic compatible usage payloads such as MiniMax into usage.reasoningTokens , and omit tools / tool choice for toolChoice: \"none\" on Anthropic endpoints that declare supportsNoneTo",
+      "kind": "release",
+      "source": "omp releases",
+      "sourceId": "gh-omp",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "GitHub Copilot server-to-server authentication is now generally available",
+      "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+      "date": "2026-12-04T01:29:34.000Z",
+      "summary": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-l… The post GitHub Copilot server-to-server authentication is now generally availa",
+      "kind": "post",
+      "source": "GitHub Changelog",
+      "sourceId": "rss-ghchangelog",
+      "tier": "official",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code Release v0.29.4",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.4",
+      "date": "2026-12-04T01:10:38Z",
+      "summary": "<! qwen release notes:v2 Highlights Managed Agent internal listener supports native TLS and optional mutual TLS via named SSL bundles, with in place certificate rotation and fail closed validation. ([ 19009](https://github.com/QwenLM/qwen code/pull/19009)) Web Shell adds opt in t",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "date": "2026-12-04T00:55:48Z",
+      "summary": "489 points on Hacker News",
+      "kind": "discussion",
+      "source": "Hacker News",
+      "sourceId": "hn-agents",
+      "tier": "lead",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "Copilot code review: Dependency vulnerability and license compliance scans",
+      "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+      "date": "2026-12-03T23:47:58.000Z",
+      "summary": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change. The post Copilot code review: Dependency vulnerability and license compliance scans appeared first on ",
+      "kind": "post",
+      "source": "GitHub Changelog",
+      "sourceId": "rss-ghchangelog",
+      "tier": "official",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "title": "anthropics/claude-code v2.1.336",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+      "date": "2026-12-03T20:16:11Z",
+      "summary": "What's changed Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Pl",
+      "kind": "release",
+      "source": "Claude Code releases",
+      "sourceId": "gh-claude-code",
+      "tier": "official",
+      "tags": [
+        "claude"
+      ]
+    },
+    {
+      "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+      "date": "2026-12-03T20:05:47.000Z",
+      "summary": "You can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers. The new connectors are available in public preview and join more than 30 services you c… The post Connect Azure DevOps, Trello, Cypress, and more to Copilot appeared fi",
+      "kind": "post",
+      "source": "GitHub Changelog",
+      "sourceId": "rss-ghchangelog",
+      "tier": "official",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "date": "2026-12-03T18:00:00.000Z",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "kind": "post",
+      "source": "Google AI blog",
+      "sourceId": "rss-google",
+      "tier": "official",
+      "tags": [
+        "google"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: implement-spec: comment the review reports on the PR (#1537)",
+      "url": "https://github.com/mattpocock/skills/commit/58af1d77d729302e277e034758973e42561a63f8",
+      "date": "2026-12-03T17:58:02Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "can1357/oh-my-pi v19.4.2",
+      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.2",
+      "date": "2026-12-03T16:21:04Z",
+      "summary": "@oh my pi/pi agent core Breaking Changes Tool calls in the same assistant message now start concurrently. AgentTool.concurrency and resolveToolConcurrency have been removed. Tools that depend on earlier calls should replace ctx.toolCall.earlierEffectsSettled with ctx.toolCall.ear",
+      "kind": "release",
+      "source": "omp releases",
+      "sourceId": "gh-omp",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: setup-matt-pocock-skills: stop listing the skills that read the config (#1535)",
+      "url": "https://github.com/mattpocock/skills/commit/1f8d61cb8488f474a657391d7d7bdb78a36642d7",
+      "date": "2026-12-03T14:31:24Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "date": "2026-12-03T14:00:00.000Z",
+      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "kind": "post",
+      "source": "Google AI blog",
+      "sourceId": "rss-google",
+      "tier": "official",
+      "tags": [
+        "google"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.44",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.44",
+      "date": "2026-12-03T12:36:39Z",
+      "summary": "Bundled CLI Version This SDK release bundles CLI 0.29.3 , built from the v0.29.3 source tag. The package was published to [npm](https://www.npmjs.com/package/@qwen code/sdk/v/0.1.44) by the [original release run](https://github.com/QwenLM/qwen code/actions/runs/47032562401). This",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: code-review: review uncommitted work too (#1532)",
+      "url": "https://github.com/mattpocock/skills/commit/793bb190af8077b579b3d0e1b6dcfc5f41c21f6f",
+      "date": "2026-12-03T11:38:32Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: setup-matt-pocock-skills: point GitLab repos at pr for merge requests (#1530)",
+      "url": "https://github.com/mattpocock/skills/commit/12634f63ac25e60a32869116a6e3c06032cf1e17",
+      "date": "2026-12-03T11:21:54Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
       "title": "QwenLM/qwen-code Release v0.29.3",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.3",
       "date": "2026-12-03T04:05:06Z",
@@ -133,19 +354,6 @@
       ]
     },
     {
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "url": "https://huggingface.co/blog/allenai/molmoweb2",
-      "date": "2026-12-02T15:59:23.000Z",
-      "summary": "",
-      "kind": "post",
-      "source": "Hugging Face blog",
-      "sourceId": "rss-hf",
-      "tier": "official",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.43",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.43",
       "date": "2026-12-02T08:13:35Z",
@@ -169,19 +377,6 @@
       "tier": "official",
       "tags": [
         "google"
-      ]
-    },
-    {
-      "title": "openai/codex 0.173.0",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
-      "date": "2026-12-02T02:16:28Z",
-      "summary": "New Features Custom status lines can align items left, center, or right, or spread them across the terminal width. ( 62569, 62637) Terminal Markdown now renders multiline labels on Mermaid flowchart arrows, labeled underbraces in display equations, and \\widetilde over a single ch",
-      "kind": "release",
-      "source": "Codex CLI releases",
-      "sourceId": "gh-codex",
-      "tier": "official",
-      "tags": [
-        "openai"
       ]
     },
     {
@@ -238,19 +433,6 @@
       ]
     },
     {
-      "title": "Targeted organization model rules are closing down",
-      "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
-      "date": "2026-12-01T22:10:45.000Z",
-      "summary": "We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. Support for Copilot targeted model rules ends on January 12… The post Targeted organization model rules are closing down appeared first on T",
-      "kind": "post",
-      "source": "GitHub Changelog",
-      "sourceId": "rss-ghchangelog",
-      "tier": "official",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
       "title": "can1357/oh-my-pi v19.4.1",
       "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.1",
       "date": "2026-12-01T18:40:58Z",
@@ -267,24 +449,11 @@
       "title": "Show HN: A GUI for polishing the text your coding agent writes",
       "url": "https://draftmux.raine.dev/",
       "date": "2026-12-01T11:29:50Z",
-      "summary": "227 points on Hacker News",
+      "summary": "233 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
       "tier": "lead",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "mattpocock/skills: implement: commit before calling code-review (#1478)",
-      "url": "https://github.com/mattpocock/skills/commit/fe3b143d813e0d9f0b22531e4e4c5f239745d643",
-      "date": "2026-11-30T22:42:01Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
       "tags": [
         "open"
       ]
@@ -300,32 +469,6 @@
       "tier": "official",
       "tags": [
         "claude"
-      ]
-    },
-    {
-      "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-      "url": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
-      "date": "2026-11-30T21:12:27.000Z",
-      "summary": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post Claude Opus 4.8 (fast) deprecated on November 30, 2026 appeared first on The",
-      "kind": "post",
-      "source": "GitHub Changelog",
-      "sourceId": "rss-ghchangelog",
-      "tier": "official",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "title": "Automation and more in GitHub Copilot for JetBrains",
-      "url": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
-      "date": "2026-11-30T19:59:59.000Z",
-      "summary": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable. The post Automation and more in GitHub Copilot for JetBrains appeared first on The GitHub Blog",
-      "kind": "post",
-      "source": "GitHub Changelog",
-      "sourceId": "rss-ghchangelog",
-      "tier": "official",
-      "tags": [
-        "tools"
       ]
     },
     {
@@ -368,45 +511,6 @@
       ]
     },
     {
-      "title": "mattpocock/skills: perfect-docs: a quick start for each mode of use (#1511)",
-      "url": "https://github.com/mattpocock/skills/commit/adadb05629fd2a12717e1db6b4aa698116b6c3c9",
-      "date": "2026-11-30T13:48:39Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "mattpocock/skills: perfect-docs: in-progress skill for the target state of a docs site (#1510)",
-      "url": "https://github.com/mattpocock/skills/commit/4bf7591fb2a5645c31b01f8035037f02d2631acb",
-      "date": "2026-11-30T13:27:31Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "mattpocock/skills: setup-matt-pocock-skills: GitHub frontier query reads the map's sub-issues (#1508)",
-      "url": "https://github.com/mattpocock/skills/commit/9d775f407fb793553675fbe2c12749c89263825d",
-      "date": "2026-11-30T09:30:05Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "Netomi unlocks the agentic web for the enterprise",
       "url": "https://openai.com/business/customer-stories/netomi-2026",
       "date": "2026-11-30T08:00:00.000Z",
@@ -430,32 +534,6 @@
       "tier": "author",
       "tags": [
         "open"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.41",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.41",
-      "date": "2026-11-29T19:14:12Z",
-      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.29.1 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code Release v0.29.1",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1",
-      "date": "2026-11-29T17:43:37Z",
-      "summary": "<! qwen release notes:v2 Highlights Hosted Harness can now claim released Sessions over a work poll instead of round robin placement, with hardened polling and an opt in setting off by default. ([ 18592](https://github.com/QwenLM/qwen code/pull/18592), [ 18624](https://github.com",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
       ]
     },
     {
@@ -485,6 +563,19 @@
       ]
     },
     {
+      "title": "Evaluating agents entirely on the Hub",
+      "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+      "date": "2026-11-28T00:00:00.000Z",
+      "summary": "",
+      "kind": "post",
+      "source": "Hugging Face blog",
+      "sourceId": "rss-hf",
+      "tier": "official",
+      "tags": [
+        "open"
+      ]
+    },
+    {
       "title": "datasette-charts 0.4a0",
       "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
       "date": "2026-11-27T23:57:17.000Z",
@@ -493,19 +584,6 @@
       "source": "Simon Willison",
       "sourceId": "rss-simon",
       "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
-      "url": "https://sessiongraph.ai/",
-      "date": "2026-11-27T21:07:34Z",
-      "summary": "81 points on Hacker News",
-      "kind": "discussion",
-      "source": "Hacker News",
-      "sourceId": "hn-agents",
-      "tier": "lead",
       "tags": [
         "open"
       ]
@@ -567,19 +645,6 @@
       "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.2.1",
       "date": "2026-11-25T17:10:03Z",
       "summary": "@oh my pi/pi agent core Added Added Agent.peekDeliveringMessages(queue?) for queued input on its way into the next request that the transcript has not recorded yet; queue listeners hear when it lands. Added Agent.continue(signal, { queuedOnly: true }) to start an idle turn using ",
-      "kind": "release",
-      "source": "omp releases",
-      "sourceId": "gh-omp",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "can1357/oh-my-pi v19.2.0",
-      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.2.0",
-      "date": "2026-11-25T08:32:28Z",
-      "summary": "@oh my pi/pi agent core Added Added customizable notices for unmet soft tool requirements, allowing hosts to specify the text shown when a required tool call does not satisfy its requirement. Added AgentLoopError and turn level error metadata so hosts can distinguish an agent loo",
       "kind": "release",
       "source": "omp releases",
       "sourceId": "gh-omp",
@@ -654,23 +719,10 @@
       ]
     },
     {
-      "title": "google-gemini/gemini-cli Release v0.71.0",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0",
-      "date": "2026-11-24T01:16:44Z",
-      "summary": "What's Changed Changelog for v0.70.0 preview.0 by @gemini cli robot in https://github.com/google gemini/gemini cli/pull/30361 chore(release): bump version to 0.71.0 nightly.20261118.g615d6bc8c by @gemini cli robot in https://github.com/google gemini/gemini cli/pull/30366 Changelo",
-      "kind": "release",
-      "source": "Gemini CLI releases",
-      "sourceId": "gh-gemini-cli",
-      "tier": "official",
-      "tags": [
-        "google"
-      ]
-    },
-    {
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
       "date": "2026-11-24T00:00:00.000Z",
-      "summary": "",
+      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
       "kind": "post",
       "source": "OpenAI News",
       "sourceId": "rss-openai",
@@ -719,19 +771,6 @@
       ]
     },
     {
-      "title": "can1357/oh-my-pi v19.1.1",
-      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.1.1",
-      "date": "2026-11-23T05:37:29Z",
-      "summary": "@oh my pi/pi agent core Fixed Prevented oversized handoffs from reaching the provider by detecting when prepared context exceeds the target model’s context window. Preserved provider error status, error identifiers, retry classification, and cancellation markers on failed or canc",
-      "kind": "release",
-      "source": "omp releases",
-      "sourceId": "gh-omp",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "How to build and maintain an agentic evaluation",
       "url": "https://huggingface.co/blog/agentic-evals",
       "date": "2026-11-23T00:00:00.000Z",
@@ -758,19 +797,6 @@
       ]
     },
     {
-      "title": "anthropics/claude-code v2.1.330",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330",
-      "date": "2026-11-20T22:32:56Z",
-      "summary": "What's changed Added sign in to organizations managed in Anthropic's Enterprise Admin Console: after claude auth login , Claude Code applies the organization's settings and uses its cloud provider or gateway Added easel, a built in mod that draws charts when asked and under MCP m",
-      "kind": "release",
-      "source": "Claude Code releases",
-      "sourceId": "gh-claude-code",
-      "tier": "official",
-      "tags": [
-        "claude"
-      ]
-    },
-    {
       "title": "Show HN: OpenComputer – an open source alternative to Devin",
       "url": "https://github.com/diggerhq/opencomputer",
       "date": "2026-11-20T20:19:56Z",
@@ -788,32 +814,6 @@
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
       "date": "2026-11-19T18:00:00.000Z",
       "summary": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
-      "kind": "post",
-      "source": "Google AI blog",
-      "sourceId": "rss-google",
-      "tier": "official",
-      "tags": [
-        "google"
-      ]
-    },
-    {
-      "title": "The Gemini app is now available on lower-memory Android devices.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-      "date": "2026-11-18T17:00:00.000Z",
-      "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
-      "kind": "post",
-      "source": "Google AI blog",
-      "sourceId": "rss-google",
-      "tier": "official",
-      "tags": [
-        "google"
-      ]
-    },
-    {
-      "title": "Put Gemini to work for you",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-      "date": "2026-11-17T17:00:00.000Z",
-      "summary": "Tasks in Gemini is now free of charge in six countries, with new features starting in the U.S. and deeper Google Workspace integration to get things done on your behalf.",
       "kind": "post",
       "source": "Google AI blog",
       "sourceId": "rss-google",
