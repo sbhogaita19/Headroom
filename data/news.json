@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T07:58:39.134Z",
+  "generatedAt": "2026-12-04T20:55:03.881Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -94,6 +94,124 @@
   ],
   "items": [
     {
+      "title": "mattpocock/skills: grilling: stop asking questions while sub-agents explore (#1553)",
+      "url": "https://github.com/mattpocock/skills/commit/72188b29f453b07d5759c56e303e1542cb1cea92",
+      "date": "2026-12-04T20:12:06Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "anthropics/claude-code v2.1.337",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "date": "2026-12-04T19:25:32Z",
+      "summary": "What's changed Added overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key , a spinner for a running Progress , and clickable file paths in a mod's Markdown Added /plugin install <git address in the terminal: type or paste a git@ , https:// or owner/repo address to instal",
+      "kind": "release",
+      "source": "Claude Code releases",
+      "sourceId": "gh-claude-code",
+      "tier": "official",
+      "tags": [
+        "claude"
+      ]
+    },
+    {
+      "title": "can1357/oh-my-pi v19.4.4",
+      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.4",
+      "date": "2026-12-04T19:07:14Z",
+      "summary": "@oh my pi/pi agent core Added AgentLoopConfig.getPruneToolDescriptions resolves description pruning for each provider call ([ 21651](https://github.com/can1357/oh my pi/pull/21651) by [@akhosravian](https://github.com/akhosravian)) Fixed Setting Agent.pruneToolDescriptions during",
+      "kind": "release",
+      "source": "omp releases",
+      "sourceId": "gh-omp",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "November sponsors-only newsletter",
+      "url": "https://simonwillison.net/2026/Dec/4/november/",
+      "date": "2026-12-04T18:48:52.000Z",
+      "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 Ext",
+      "kind": "post",
+      "source": "Simon Willison",
+      "sourceId": "rss-simon",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "anthropics/skills: Update claude-api skill: harness audit, vision, and SDK examples (#2335)",
+      "url": "https://github.com/anthropics/skills/commit/c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "date": "2026-12-04T17:28:56Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "anthropics/skills commits",
+      "sourceId": "gh-anth-skills",
+      "tier": "official",
+      "tags": [
+        "claude",
+        "open"
+      ]
+    },
+    {
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "url": "https://github.com/weavon/weavon",
+      "date": "2026-12-04T16:03:19Z",
+      "summary": "154 points on Hacker News",
+      "kind": "discussion",
+      "source": "Hacker News",
+      "sourceId": "hn-agents",
+      "tier": "lead",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: docs: say when to use a GLOSSARY-MAP (#1552)",
+      "url": "https://github.com/mattpocock/skills/commit/5da0a4333732cf4228a9a8cdb3559d0032ae96ef",
+      "date": "2026-12-04T15:40:46Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: domain-modeling, setup: link to Fowler's bounded context page (#1551)",
+      "url": "https://github.com/mattpocock/skills/commit/64dedfb8f9e7fa11ecdac4d0a3d11f26feabb390",
+      "date": "2026-12-04T15:28:14Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: setup-matt-pocock-skills: offer GLOSSARY-MAP by bounded context (#1550)",
+      "url": "https://github.com/mattpocock/skills/commit/3de4df8e14780aa3dfac669b27d0cc432766d1ef",
+      "date": "2026-12-04T15:26:32Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
       "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.45",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.45",
       "date": "2026-12-04T02:19:42Z",
@@ -162,7 +280,7 @@
       "title": "I quit big tech to build with AI",
       "url": "https://drawsolve.com/blog/building-with-ai",
       "date": "2026-12-04T00:55:48Z",
-      "summary": "489 points on Hacker News",
+      "summary": "822 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -224,19 +342,6 @@
       ]
     },
     {
-      "title": "mattpocock/skills: implement-spec: comment the review reports on the PR (#1537)",
-      "url": "https://github.com/mattpocock/skills/commit/58af1d77d729302e277e034758973e42561a63f8",
-      "date": "2026-12-03T17:58:02Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "can1357/oh-my-pi v19.4.2",
       "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.2",
       "date": "2026-12-03T16:21:04Z",
@@ -244,19 +349,6 @@
       "kind": "release",
       "source": "omp releases",
       "sourceId": "gh-omp",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "mattpocock/skills: setup-matt-pocock-skills: stop listing the skills that read the config (#1535)",
-      "url": "https://github.com/mattpocock/skills/commit/1f8d61cb8488f474a657391d7d7bdb78a36642d7",
-      "date": "2026-12-03T14:31:24Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
       "tier": "author",
       "tags": [
         "open"
@@ -286,32 +378,6 @@
       "tier": "official",
       "tags": [
         "qwen"
-      ]
-    },
-    {
-      "title": "mattpocock/skills: code-review: review uncommitted work too (#1532)",
-      "url": "https://github.com/mattpocock/skills/commit/793bb190af8077b579b3d0e1b6dcfc5f41c21f6f",
-      "date": "2026-12-03T11:38:32Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "mattpocock/skills: setup-matt-pocock-skills: point GitLab repos at pr for merge requests (#1530)",
-      "url": "https://github.com/mattpocock/skills/commit/12634f63ac25e60a32869116a6e3c06032cf1e17",
-      "date": "2026-12-03T11:21:54Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
       ]
     },
     {
@@ -602,23 +668,10 @@
       ]
     },
     {
-      "title": "Quoting Jack Despain Zhou",
-      "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-      "date": "2026-11-26T15:09:31.000Z",
-      "summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostens",
-      "kind": "post",
-      "source": "Simon Willison",
-      "sourceId": "rss-simon",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
       "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
       "date": "2026-11-26T09:44:23Z",
-      "summary": "429 points on Hacker News",
+      "summary": "430 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -636,19 +689,6 @@
       "source": "Hugging Face blog",
       "sourceId": "rss-hf",
       "tier": "official",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "can1357/oh-my-pi v19.2.1",
-      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.2.1",
-      "date": "2026-11-25T17:10:03Z",
-      "summary": "@oh my pi/pi agent core Added Added Agent.peekDeliveringMessages(queue?) for queued input on its way into the next request that the transcript has not recorded yet; queue listeners hear when it lands. Added Agent.continue(signal, { queuedOnly: true }) to start an idle turn using ",
-      "kind": "release",
-      "source": "omp releases",
-      "sourceId": "gh-omp",
-      "tier": "author",
       "tags": [
         "open"
       ]
@@ -719,29 +759,16 @@
       ]
     },
     {
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "url": "https://openai.com/business/customer-stories/ifood",
       "date": "2026-11-24T00:00:00.000Z",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "summary": "",
       "kind": "post",
       "source": "OpenAI News",
       "sourceId": "rss-openai",
       "tier": "official",
       "tags": [
         "openai"
-      ]
-    },
-    {
-      "title": "anthropics/claude-code v2.1.331",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
-      "date": "2026-11-23T21:34:41Z",
-      "summary": "What's changed Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS Added oidc.groups jsonpath to the Claude apps gateway, to read groups from the matching entries of a list of objects with a s",
-      "kind": "release",
-      "source": "Claude Code releases",
-      "sourceId": "gh-claude-code",
-      "tier": "official",
-      "tags": [
-        "claude"
       ]
     },
     {
@@ -788,19 +815,6 @@
       "url": "http://ricapar.net/ClawDOS/",
       "date": "2026-11-21T05:38:01Z",
       "summary": "176 points on Hacker News",
-      "kind": "discussion",
-      "source": "Hacker News",
-      "sourceId": "hn-agents",
-      "tier": "lead",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "Show HN: OpenComputer – an open source alternative to Devin",
-      "url": "https://github.com/diggerhq/opencomputer",
-      "date": "2026-11-20T20:19:56Z",
-      "summary": "131 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -860,20 +874,6 @@
       "sourceId": "rss-hf",
       "tier": "official",
       "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "anthropics/skills: Move Office skills to the Apache 2.0 license (#2146)",
-      "url": "https://github.com/anthropics/skills/commit/2c5958ecac7cee2b583967a2c4981d0f4a75c579",
-      "date": "2026-11-06T22:32:28Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "anthropics/skills commits",
-      "sourceId": "gh-anth-skills",
-      "tier": "official",
-      "tags": [
-        "claude",
         "open"
       ]
     },
