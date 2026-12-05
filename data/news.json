@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T07:54:20.919Z",
+  "generatedAt": "2026-12-05T20:34:41.514Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -93,6 +93,45 @@
     }
   ],
   "items": [
+    {
+      "title": "can1357/oh-my-pi v19.4.5",
+      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.5",
+      "date": "2026-12-05T20:09:08Z",
+      "summary": "@oh my pi/pi ai Added Added AuthStorage.usage.setRefreshInterval() : sets how long fetched usage reports stay fresh, or turns background usage polling off with null ([ 21208](https://github.com/can1357/oh my pi/issues/21208), [ 20812](https://github.com/can1357/oh my pi/issues/20",
+      "kind": "release",
+      "source": "omp releases",
+      "sourceId": "gh-omp",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "date": "2026-12-05T15:38:36Z",
+      "summary": "206 points on Hacker News",
+      "kind": "discussion",
+      "source": "Hacker News",
+      "sourceId": "hn-agents",
+      "tier": "lead",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: implement-spec: delegate all hands-on work, including debugging (#1556)",
+      "url": "https://github.com/mattpocock/skills/commit/f72828b1963140a33111a18bb3c4c64ebac305bc",
+      "date": "2026-12-05T12:04:54Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
     {
       "title": "mattpocock/skills: handoff: date the document and warn that its claims may be stale (#1554)",
       "url": "https://github.com/mattpocock/skills/commit/4536c43243015826ff5a107fa6379f3f2419ae6c",
@@ -215,7 +254,7 @@
       "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
       "url": "https://github.com/weavon/weavon",
       "date": "2026-12-04T16:03:19Z",
-      "summary": "277 points on Hacker News",
+      "summary": "335 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -228,19 +267,6 @@
       "title": "mattpocock/skills: docs: say when to use a GLOSSARY-MAP (#1552)",
       "url": "https://github.com/mattpocock/skills/commit/5da0a4333732cf4228a9a8cdb3559d0032ae96ef",
       "date": "2026-12-04T15:40:46Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "mattpocock/skills: domain-modeling, setup: link to Fowler's bounded context page (#1551)",
-      "url": "https://github.com/mattpocock/skills/commit/64dedfb8f9e7fa11ecdac4d0a3d11f26feabb390",
-      "date": "2026-12-04T15:28:14Z",
       "summary": "",
       "kind": "commit",
       "source": "mattpocock/skills commits",
@@ -319,7 +345,7 @@
       "title": "I quit big tech to build with AI",
       "url": "https://drawsolve.com/blog/building-with-ai",
       "date": "2026-12-04T00:55:48Z",
-      "summary": "850 points on Hacker News",
+      "summary": "865 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -554,7 +580,7 @@
       "title": "Show HN: A GUI for polishing the text your coding agent writes",
       "url": "https://draftmux.raine.dev/",
       "date": "2026-12-01T11:29:50Z",
-      "summary": "234 points on Hacker News",
+      "summary": "235 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -642,19 +668,6 @@
       ]
     },
     {
-      "title": "can1357/oh-my-pi v19.3.0",
-      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.3.0",
-      "date": "2026-11-29T00:31:19Z",
-      "summary": "@oh my pi/pi agent core Added Added Agent.inheritToolDescriptions() and Agent.normalizedTools() so forked agents can reuse their parent’s prompt cache when tool descriptions differ only in wording. Added CompactionSettings.summaryMaxTokens to control the output token budget for r",
-      "kind": "release",
-      "source": "omp releases",
-      "sourceId": "gh-omp",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
       "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
       "date": "2026-11-28T17:45:40.000Z",
@@ -689,19 +702,6 @@
       "source": "Simon Willison",
       "sourceId": "rss-simon",
       "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
-      "url": "https://sessiongraph.ai/",
-      "date": "2026-11-27T21:07:34Z",
-      "summary": "81 points on Hacker News",
-      "kind": "discussion",
-      "source": "Hacker News",
-      "sourceId": "hn-agents",
-      "tier": "lead",
       "tags": [
         "open"
       ]
