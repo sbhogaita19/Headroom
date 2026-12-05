@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T20:55:03.881Z",
+  "generatedAt": "2026-12-05T07:54:20.919Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -17,7 +17,7 @@
       "id": "gh-gemini-cli",
       "name": "Gemini CLI releases",
       "ok": true,
-      "count": 2
+      "count": 1
     },
     {
       "id": "gh-qwen-code",
@@ -71,7 +71,7 @@
       "id": "rss-ghchangelog",
       "name": "GitHub Changelog",
       "ok": true,
-      "count": 3
+      "count": 4
     },
     {
       "id": "rss-hf",
@@ -93,6 +93,58 @@
     }
   ],
   "items": [
+    {
+      "title": "mattpocock/skills: handoff: date the document and warn that its claims may be stale (#1554)",
+      "url": "https://github.com/mattpocock/skills/commit/4536c43243015826ff5a107fa6379f3f2419ae6c",
+      "date": "2026-12-05T07:40:37Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "date": "2026-12-04T23:54:46.000Z",
+      "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python",
+      "kind": "post",
+      "source": "Simon Willison",
+      "sourceId": "rss-simon",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "Copilot usage metrics API adds user pull request activity",
+      "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
+      "date": "2026-12-04T22:38:42.000Z",
+      "summary": "The user-level 1-day and 28-day reports in the Copilot usage metrics API now include pull request activity for enterprises and organizations. Each user row includes a pull_requests object showing how… The post Copilot usage metrics API adds user pull request activity appeared fir",
+      "kind": "post",
+      "source": "GitHub Changelog",
+      "sourceId": "rss-ghchangelog",
+      "tier": "official",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "title": "GitHub Copilot in VS Code, November 2026 releases",
+      "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+      "date": "2026-12-04T20:53:47.000Z",
+      "summary": "This changelog highlights key updates from VS Code v1.145, v1.146, v1.147, and v1.148, shipped throughout November 2026. The post GitHub Copilot in VS Code, November 2026 releases appeared first on The GitHub Blog .",
+      "kind": "post",
+      "source": "GitHub Changelog",
+      "sourceId": "rss-ghchangelog",
+      "tier": "official",
+      "tags": [
+        "tools"
+      ]
+    },
     {
       "title": "mattpocock/skills: grilling: stop asking questions while sub-agents explore (#1553)",
       "url": "https://github.com/mattpocock/skills/commit/72188b29f453b07d5759c56e303e1542cb1cea92",
@@ -163,7 +215,7 @@
       "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
       "url": "https://github.com/weavon/weavon",
       "date": "2026-12-04T16:03:19Z",
-      "summary": "154 points on Hacker News",
+      "summary": "277 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -189,19 +241,6 @@
       "title": "mattpocock/skills: domain-modeling, setup: link to Fowler's bounded context page (#1551)",
       "url": "https://github.com/mattpocock/skills/commit/64dedfb8f9e7fa11ecdac4d0a3d11f26feabb390",
       "date": "2026-12-04T15:28:14Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "mattpocock/skills: setup-matt-pocock-skills: offer GLOSSARY-MAP by bounded context (#1550)",
-      "url": "https://github.com/mattpocock/skills/commit/3de4df8e14780aa3dfac669b27d0cc432766d1ef",
-      "date": "2026-12-04T15:26:32Z",
       "summary": "",
       "kind": "commit",
       "source": "mattpocock/skills commits",
@@ -280,13 +319,26 @@
       "title": "I quit big tech to build with AI",
       "url": "https://drawsolve.com/blog/building-with-ai",
       "date": "2026-12-04T00:55:48Z",
-      "summary": "822 points on Hacker News",
+      "summary": "850 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
       "tier": "lead",
       "tags": [
         "open"
+      ]
+    },
+    {
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "date": "2026-12-04T00:00:00.000Z",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "kind": "post",
+      "source": "OpenAI News",
+      "sourceId": "rss-openai",
+      "tier": "official",
+      "tags": [
+        "openai"
       ]
     },
     {
@@ -313,19 +365,6 @@
       "tier": "official",
       "tags": [
         "claude"
-      ]
-    },
-    {
-      "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
-      "date": "2026-12-03T20:05:47.000Z",
-      "summary": "You can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers. The new connectors are available in public preview and join more than 30 services you c… The post Connect Azure DevOps, Trello, Cypress, and more to Copilot appeared fi",
-      "kind": "post",
-      "source": "GitHub Changelog",
-      "sourceId": "rss-ghchangelog",
-      "tier": "official",
-      "tags": [
-        "tools"
       ]
     },
     {
@@ -515,7 +554,7 @@
       "title": "Show HN: A GUI for polishing the text your coding agent writes",
       "url": "https://draftmux.raine.dev/",
       "date": "2026-12-01T11:29:50Z",
-      "summary": "233 points on Hacker News",
+      "summary": "234 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -655,14 +694,14 @@
       ]
     },
     {
-      "title": "datasette-mcp 0.4",
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
-      "date": "2026-11-27T00:26:17.000Z",
-      "summary": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette",
-      "kind": "post",
-      "source": "Simon Willison",
-      "sourceId": "rss-simon",
-      "tier": "author",
+      "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
+      "url": "https://sessiongraph.ai/",
+      "date": "2026-11-27T21:07:34Z",
+      "summary": "81 points on Hacker News",
+      "kind": "discussion",
+      "source": "Hacker News",
+      "sourceId": "hn-agents",
+      "tier": "lead",
       "tags": [
         "open"
       ]
@@ -746,32 +785,6 @@
       ]
     },
     {
-      "title": "google-gemini/gemini-cli Release v0.71.1",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.1",
-      "date": "2026-11-24T03:50:24Z",
-      "summary": "What's Changed fix(patch): cherry pick aafdfdf to release/v0.71.0 pr 30420 to patch version v0.71.0 and create version 0.71.1 by @gemini cli robot in https://github.com/google gemini/gemini cli/pull/30429 Full Changelog : https://github.com/google gemini/gemini cli/compare/v0.71.",
-      "kind": "release",
-      "source": "Gemini CLI releases",
-      "sourceId": "gh-gemini-cli",
-      "tier": "official",
-      "tags": [
-        "google"
-      ]
-    },
-    {
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "date": "2026-11-24T00:00:00.000Z",
-      "summary": "",
-      "kind": "post",
-      "source": "OpenAI News",
-      "sourceId": "rss-openai",
-      "tier": "official",
-      "tags": [
-        "openai"
-      ]
-    },
-    {
       "title": "A more tailored Google Search that’s uniquely yours",
       "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
       "date": "2026-11-23T17:00:00.000Z",
@@ -788,7 +801,7 @@
       "title": "Show HN: An agent skill that optimizes code with falsifiable hypotheses",
       "url": "https://chszlab.github.io/AgenticAlgorithmEngineering/",
       "date": "2026-11-23T14:02:15Z",
-      "summary": "137 points on Hacker News",
+      "summary": "138 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -806,19 +819,6 @@
       "source": "Hugging Face blog",
       "sourceId": "rss-hf",
       "tier": "official",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "ClawDOS – An AI coding agent for DOS",
-      "url": "http://ricapar.net/ClawDOS/",
-      "date": "2026-11-21T05:38:01Z",
-      "summary": "176 points on Hacker News",
-      "kind": "discussion",
-      "source": "Hacker News",
-      "sourceId": "hn-agents",
-      "tier": "lead",
       "tags": [
         "open"
       ]
