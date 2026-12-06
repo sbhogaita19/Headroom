@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T07:40:18.849Z",
+  "generatedAt": "2026-12-06T20:36:25.802Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -94,10 +94,101 @@
   ],
   "items": [
     {
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "title": "can1357/oh-my-pi v19.4.7",
+      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.7",
+      "date": "2026-12-06T20:25:48Z",
+      "summary": "@oh my pi/pi agent core Added Added support for a W3C TRACEPARENT environment variable: root telemetry spans now join the launching process's trace instead of starting a separate one ([ 18494](https://github.com/can1357/oh my pi/pull/18494) by [@AlexShum22](https://github.com/Ale",
+      "kind": "release",
+      "source": "omp releases",
+      "sourceId": "gh-omp",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: teach: remove orphaned GLOSSARY-FORMAT.md (#1565)",
+      "url": "https://github.com/mattpocock/skills/commit/3e16bfae7f8810fc16e49adce5e7fe0773c79762",
+      "date": "2026-12-06T19:35:34Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code Qwen Code Desktop v0.29.5",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.5",
+      "date": "2026-12-06T15:40:03Z",
+      "summary": "<! Release notes generated using configuration in .github/release.yml at a0e171c6590aee49c8f4301c77daabe8f466e959 What's Changed fix(ci): route legacy transcript renderer fetches through proxy, npm registry mirror, and verified cache by @wenshao in https://github.com/QwenLM/qwen ",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.46",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.46",
+      "date": "2026-12-06T15:36:43Z",
+      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.29.5 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.4 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code Release v0.29.5",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5",
+      "date": "2026-12-06T15:11:43Z",
+      "summary": "<! qwen release notes:v2 Highlights Session scoped JavaScript REPL Tool Mode shares one QuickJS runtime across calls in the same live session. ([ 18997](https://github.com/QwenLM/qwen code/pull/18997)) Opt in confined Shell profile for Hosted Agent Sessions isolates commands with",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: check-frontmatter: build the repo path with fileURLToPath so it works on Windows (#1562)",
+      "url": "https://github.com/mattpocock/skills/commit/c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "date": "2026-12-06T13:30:00Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "can1357/oh-my-pi v19.4.6",
+      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.6",
+      "date": "2026-12-06T13:07:33Z",
+      "summary": "@oh my pi/pi ai Fixed Fixed SqliteAuthCredentialStore.unlock() and rekey() holding the database write lock while waiting on the OS credential vault, which a pending keyring prompt could stretch indefinitely ([ 21953](https://github.com/can1357/oh my pi/issues/21953)) @oh my pi/pi",
+      "kind": "release",
+      "source": "omp releases",
+      "sourceId": "gh-omp",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
       "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
       "date": "2026-12-05T23:57:34.000Z",
-      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration wi",
+      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration wi",
       "kind": "post",
       "source": "Simon Willison",
       "sourceId": "rss-simon",
@@ -136,7 +227,7 @@
       "title": "Mistral Vibe: The coding agent for chonky codebases",
       "url": "https://mistral.ai/products/vibe/",
       "date": "2026-12-05T15:38:36Z",
-      "summary": "384 points on Hacker News",
+      "summary": "476 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -211,19 +302,6 @@
       ]
     },
     {
-      "title": "mattpocock/skills: grilling: stop asking questions while sub-agents explore (#1553)",
-      "url": "https://github.com/mattpocock/skills/commit/72188b29f453b07d5759c56e303e1542cb1cea92",
-      "date": "2026-12-04T20:12:06Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "anthropics/claude-code v2.1.337",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
       "date": "2026-12-04T19:25:32Z",
@@ -280,24 +358,11 @@
       "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
       "url": "https://github.com/weavon/weavon",
       "date": "2026-12-04T16:03:19Z",
-      "summary": "345 points on Hacker News",
+      "summary": "348 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
       "tier": "lead",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "mattpocock/skills: docs: say when to use a GLOSSARY-MAP (#1552)",
-      "url": "https://github.com/mattpocock/skills/commit/5da0a4333732cf4228a9a8cdb3559d0032ae96ef",
-      "date": "2026-12-04T15:40:46Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
       "tags": [
         "open"
       ]
@@ -358,7 +423,7 @@
       "title": "I quit big tech to build with AI",
       "url": "https://drawsolve.com/blog/building-with-ai",
       "date": "2026-12-04T00:55:48Z",
-      "summary": "872 points on Hacker News",
+      "summary": "875 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -446,19 +511,6 @@
       ]
     },
     {
-      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.44",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.44",
-      "date": "2026-12-03T12:36:39Z",
-      "summary": "Bundled CLI Version This SDK release bundles CLI 0.29.3 , built from the v0.29.3 source tag. The package was published to [npm](https://www.npmjs.com/package/@qwen code/sdk/v/0.1.44) by the [original release run](https://github.com/QwenLM/qwen code/actions/runs/47032562401). This",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
       "title": "QwenLM/qwen-code Release v0.29.3",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.3",
       "date": "2026-12-03T04:05:06Z",
@@ -498,19 +550,6 @@
       ]
     },
     {
-      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.43",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.43",
-      "date": "2026-12-02T08:13:35Z",
-      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.29.2 Source: latest stable CLI from npm See commit history for changes.",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
       "title": "google-gemini/gemini-cli Release v0.72.0",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0",
       "date": "2026-12-02T05:40:47Z",
@@ -521,19 +560,6 @@
       "tier": "official",
       "tags": [
         "google"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code Release v0.29.2",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2",
-      "date": "2026-12-02T00:53:22Z",
-      "summary": "<! qwen release notes:v2 Highlights New read only API GET /v1/agents/sessions/{sessionId}/skills returns ordered names and descriptions of user invocable Session Skills. ([ 18674](https://github.com/QwenLM/qwen code/pull/18674)) Web Shell Settings → Models now supports per model ",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
       ]
     },
     {
@@ -577,23 +603,10 @@
       ]
     },
     {
-      "title": "can1357/oh-my-pi v19.4.1",
-      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.1",
-      "date": "2026-12-01T18:40:58Z",
-      "summary": "@oh my pi/pi agent core Fixed Fixed Codex remote compaction dropping earlier reasoning context for GPT 6.2 and missing the prompt cache. Compacted turns now keep both, the same as a normal turn ([ 20995](https://github.com/can1357/oh my pi/issues/20995), [ 21228](https://github.c",
-      "kind": "release",
-      "source": "omp releases",
-      "sourceId": "gh-omp",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "Show HN: A GUI for polishing the text your coding agent writes",
       "url": "https://draftmux.raine.dev/",
       "date": "2026-12-01T11:29:50Z",
-      "summary": "235 points on Hacker News",
+      "summary": "236 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -639,19 +652,6 @@
       "tier": "official",
       "tags": [
         "google"
-      ]
-    },
-    {
-      "title": "can1357/oh-my-pi v19.4.0",
-      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.0",
-      "date": "2026-11-30T14:24:48Z",
-      "summary": "@oh my pi/pi agent core Changed Improved context size estimates by using model specific tokenizers instead of the OpenAI fallback for supported Gemini models, Gemini 4 Argon, Hydrogen, Carbon and Neon (with conservative hard budget checks), Xiaomi MiMo, MiniMax, Meta Muse and Lla",
-      "kind": "release",
-      "source": "omp releases",
-      "sourceId": "gh-omp",
-      "tier": "author",
-      "tags": [
-        "open"
       ]
     },
     {
