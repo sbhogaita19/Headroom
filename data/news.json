@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T20:34:41.514Z",
+  "generatedAt": "2026-12-06T07:40:18.849Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -11,7 +11,7 @@
       "id": "gh-codex",
       "name": "Codex CLI releases",
       "ok": true,
-      "count": 1
+      "count": 0
     },
     {
       "id": "gh-gemini-cli",
@@ -94,6 +94,32 @@
   ],
   "items": [
     {
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "date": "2026-12-05T23:57:34.000Z",
+      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration wi",
+      "kind": "post",
+      "source": "Simon Willison",
+      "sourceId": "rss-simon",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "date": "2026-12-05T23:12:52.000Z",
+      "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can config",
+      "kind": "post",
+      "source": "Simon Willison",
+      "sourceId": "rss-simon",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
       "title": "can1357/oh-my-pi v19.4.5",
       "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.5",
       "date": "2026-12-05T20:09:08Z",
@@ -110,7 +136,7 @@
       "title": "Mistral Vibe: The coding agent for chonky codebases",
       "url": "https://mistral.ai/products/vibe/",
       "date": "2026-12-05T15:38:36Z",
-      "summary": "206 points on Hacker News",
+      "summary": "384 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -254,7 +280,7 @@
       "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
       "url": "https://github.com/weavon/weavon",
       "date": "2026-12-04T16:03:19Z",
-      "summary": "335 points on Hacker News",
+      "summary": "345 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -287,19 +313,6 @@
       "tier": "official",
       "tags": [
         "qwen"
-      ]
-    },
-    {
-      "title": "openai/codex 0.174.0",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
-      "date": "2026-12-04T02:05:06Z",
-      "summary": "New Features Start a Cloud chat with codex cloud , or reopen one with codex resume cloud . Use env <ENV ID to choose an environment for a new chat. The terminal also remembers the environment you select for each project. ( 65063, 65033) Browse local and connected Cloud tasks toge",
-      "kind": "release",
-      "source": "Codex CLI releases",
-      "sourceId": "gh-codex",
-      "tier": "official",
-      "tags": [
-        "openai"
       ]
     },
     {
@@ -345,7 +358,7 @@
       "title": "I quit big tech to build with AI",
       "url": "https://drawsolve.com/blog/building-with-ai",
       "date": "2026-12-04T00:55:48Z",
-      "summary": "865 points on Hacker News",
+      "summary": "872 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -668,19 +681,6 @@
       ]
     },
     {
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "date": "2026-11-28T17:45:40.000Z",
-      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously )",
-      "kind": "post",
-      "source": "Simon Willison",
-      "sourceId": "rss-simon",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "Evaluating agents entirely on the Hub",
       "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
       "date": "2026-11-28T00:00:00.000Z",
@@ -689,19 +689,6 @@
       "source": "Hugging Face blog",
       "sourceId": "rss-hf",
       "tier": "official",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "datasette-charts 0.4a0",
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-      "date": "2026-11-27T23:57:17.000Z",
-      "summary": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up wi",
-      "kind": "post",
-      "source": "Simon Willison",
-      "sourceId": "rss-simon",
-      "tier": "author",
       "tags": [
         "open"
       ]
