@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T08:21:29.843Z",
+  "generatedAt": "2026-12-07T20:39:13.292Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -17,7 +17,7 @@
       "id": "gh-gemini-cli",
       "name": "Gemini CLI releases",
       "ok": true,
-      "count": 1
+      "count": 2
     },
     {
       "id": "gh-qwen-code",
@@ -93,6 +93,97 @@
     }
   ],
   "items": [
+    {
+      "title": "QwenLM/qwen-code Qwen Code Desktop v0.29.6",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.6",
+      "date": "2026-12-07T16:51:43Z",
+      "summary": "<! Release notes generated using configuration in .github/release.yml at ada0d5da8ef283a62dc403b99ef5d7cbebd47ad5 What's Changed feat(managed agent): enforce maxTurns for extension subagents by @doudouOUC in https://github.com/QwenLM/qwen code/pull/19280 perf(managed agent): deli",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.47",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.47",
+      "date": "2026-12-07T16:47:03Z",
+      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.29.6 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.5 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code Release v0.29.6",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.6",
+      "date": "2026-12-07T16:11:35Z",
+      "summary": "<! qwen release notes:v2 Highlights Extension subagents can declare a compile time validated maxTurns limit enforced as a per Turn model round cap. ([ 19280](https://github.com/QwenLM/qwen code/pull/19280)) Hosted Harness reliability: dead session holders close queued prompts imm",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: setup-ts-deep-modules: catch type-only deep imports, explain 0-module runs (#1568)",
+      "url": "https://github.com/mattpocock/skills/commit/b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
+      "date": "2026-12-07T11:11:55Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "google-gemini/gemini-cli Release v0.72.1",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1",
+      "date": "2026-12-07T09:17:40Z",
+      "summary": "What's Changed fix(patch): cherry pick d2d10b9 to release/v0.72.0 pr 30415 to patch version v0.72.0 and create version 0.72.1 by @gemini cli robot in https://github.com/google gemini/gemini cli/pull/30593 Full Changelog : https://github.com/google gemini/gemini cli/compare/v0.72.",
+      "kind": "release",
+      "source": "Gemini CLI releases",
+      "sourceId": "gh-gemini-cli",
+      "tier": "official",
+      "tags": [
+        "google"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: docs: recommend disableBundledSkills for harness name collisions (#1567)",
+      "url": "https://github.com/mattpocock/skills/commit/3744ea927a04433bce380acf70dcb4e7aa18c217",
+      "date": "2026-12-07T09:13:31Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: setup-matt-pocock-skills: drop \"don't raise it\" from the request-surface line (#1566)",
+      "url": "https://github.com/mattpocock/skills/commit/0cd50ebe0d89e84c0473c6f01a7874c44305149a",
+      "date": "2026-12-07T09:04:33Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
     {
       "title": "can1357/oh-my-pi v19.4.8",
       "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.8",
@@ -185,19 +276,6 @@
       ]
     },
     {
-      "title": "mattpocock/skills: check-frontmatter: build the repo path with fileURLToPath so it works on Windows (#1562)",
-      "url": "https://github.com/mattpocock/skills/commit/c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
-      "date": "2026-12-06T13:30:00Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "can1357/oh-my-pi v19.4.6",
       "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.6",
       "date": "2026-12-06T13:07:33Z",
@@ -253,37 +331,11 @@
       "title": "Mistral Vibe: The coding agent for chonky codebases",
       "url": "https://mistral.ai/products/vibe/",
       "date": "2026-12-05T15:38:36Z",
-      "summary": "484 points on Hacker News",
+      "summary": "486 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
       "tier": "lead",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "mattpocock/skills: implement-spec: delegate all hands-on work, including debugging (#1556)",
-      "url": "https://github.com/mattpocock/skills/commit/f72828b1963140a33111a18bb3c4c64ebac305bc",
-      "date": "2026-12-05T12:04:54Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "mattpocock/skills: handoff: date the document and warn that its claims may be stale (#1554)",
-      "url": "https://github.com/mattpocock/skills/commit/4536c43243015826ff5a107fa6379f3f2419ae6c",
-      "date": "2026-12-05T07:40:37Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
       "tags": [
         "open"
       ]
@@ -394,19 +446,6 @@
       ]
     },
     {
-      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.45",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.45",
-      "date": "2026-12-04T02:19:42Z",
-      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.29.4 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI 0.29.3 , built from the v0.29.3 source tag. The package was published to [npm](https://www.npmjs.com/package/@q",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
       "title": "can1357/oh-my-pi v19.4.3",
       "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.3",
       "date": "2026-12-04T01:50:21Z",
@@ -433,23 +472,10 @@
       ]
     },
     {
-      "title": "QwenLM/qwen-code Release v0.29.4",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.4",
-      "date": "2026-12-04T01:10:38Z",
-      "summary": "<! qwen release notes:v2 Highlights Managed Agent internal listener supports native TLS and optional mutual TLS via named SSL bundles, with in place certificate rotation and fail closed validation. ([ 19009](https://github.com/QwenLM/qwen code/pull/19009)) Web Shell adds opt in t",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
       "title": "I quit big tech to build with AI",
       "url": "https://drawsolve.com/blog/building-with-ai",
       "date": "2026-12-04T00:55:48Z",
-      "summary": "880 points on Hacker News",
+      "summary": "884 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -521,19 +547,6 @@
       "tier": "official",
       "tags": [
         "google"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code Release v0.29.3",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.3",
-      "date": "2026-12-03T04:05:06Z",
-      "summary": "<! qwen release notes:v2 Highlights Web Shell streaming status line adds an estimate tooltip, clickable stop button, clearer Esc cancel hints, and localized elapsed time in all four locales. ([ 18703](https://github.com/QwenLM/qwen code/pull/18703)) Web Shell fills Chinese locali",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
       ]
     },
     {
@@ -619,7 +632,7 @@
       "title": "Show HN: A GUI for polishing the text your coding agent writes",
       "url": "https://draftmux.raine.dev/",
       "date": "2026-12-01T11:29:50Z",
-      "summary": "237 points on Hacker News",
+      "summary": "238 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -694,10 +707,23 @@
       ]
     },
     {
+      "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
+      "url": "https://sessiongraph.ai/",
+      "date": "2026-11-27T21:07:34Z",
+      "summary": "81 points on Hacker News",
+      "kind": "discussion",
+      "source": "Hacker News",
+      "sourceId": "hn-agents",
+      "tier": "lead",
+      "tags": [
+        "open"
+      ]
+    },
+    {
       "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
       "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
       "date": "2026-11-26T09:44:23Z",
-      "summary": "430 points on Hacker News",
+      "summary": "431 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -782,19 +808,6 @@
       "tier": "official",
       "tags": [
         "google"
-      ]
-    },
-    {
-      "title": "Show HN: An agent skill that optimizes code with falsifiable hypotheses",
-      "url": "https://chszlab.github.io/AgenticAlgorithmEngineering/",
-      "date": "2026-11-23T14:02:15Z",
-      "summary": "138 points on Hacker News",
-      "kind": "discussion",
-      "source": "Hacker News",
-      "sourceId": "hn-agents",
-      "tier": "lead",
-      "tags": [
-        "open"
       ]
     },
     {
