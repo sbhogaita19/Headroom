@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T20:36:25.802Z",
+  "generatedAt": "2026-12-07T08:21:29.843Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -93,6 +93,32 @@
     }
   ],
   "items": [
+    {
+      "title": "can1357/oh-my-pi v19.4.8",
+      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.8",
+      "date": "2026-12-07T05:56:19Z",
+      "summary": "@oh my pi/pi agent core Fixed Fixed an issue where background job completion notifications and other updates could be lost if a queued follow up failed to load or was canceled as the agent was stopping ([ 22050](https://github.com/can1357/oh my pi/pull/22050) by [@jorgoose](https",
+      "kind": "release",
+      "source": "omp releases",
+      "sourceId": "gh-omp",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "LLM UI Smells & How to Avoid Them",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "date": "2026-12-07T05:33:18.000Z",
+      "summary": "LLM UI Smells &amp; How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in th",
+      "kind": "post",
+      "source": "Simon Willison",
+      "sourceId": "rss-simon",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
     {
       "title": "can1357/oh-my-pi v19.4.7",
       "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.7",
@@ -227,7 +253,7 @@
       "title": "Mistral Vibe: The coding agent for chonky codebases",
       "url": "https://mistral.ai/products/vibe/",
       "date": "2026-12-05T15:38:36Z",
-      "summary": "476 points on Hacker News",
+      "summary": "484 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -423,7 +449,7 @@
       "title": "I quit big tech to build with AI",
       "url": "https://drawsolve.com/blog/building-with-ai",
       "date": "2026-12-04T00:55:48Z",
-      "summary": "875 points on Hacker News",
+      "summary": "880 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -482,19 +508,6 @@
       "tier": "official",
       "tags": [
         "google"
-      ]
-    },
-    {
-      "title": "can1357/oh-my-pi v19.4.2",
-      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.2",
-      "date": "2026-12-03T16:21:04Z",
-      "summary": "@oh my pi/pi agent core Breaking Changes Tool calls in the same assistant message now start concurrently. AgentTool.concurrency and resolveToolConcurrency have been removed. Tools that depend on earlier calls should replace ctx.toolCall.earlierEffectsSettled with ctx.toolCall.ear",
-      "kind": "release",
-      "source": "omp releases",
-      "sourceId": "gh-omp",
-      "tier": "author",
-      "tags": [
-        "open"
       ]
     },
     {
@@ -606,7 +619,7 @@
       "title": "Show HN: A GUI for polishing the text your coding agent writes",
       "url": "https://draftmux.raine.dev/",
       "date": "2026-12-01T11:29:50Z",
-      "summary": "236 points on Hacker News",
+      "summary": "237 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -665,19 +678,6 @@
       "tier": "official",
       "tags": [
         "openai"
-      ]
-    },
-    {
-      "title": "Lenny's Podcast: Coding is solved—now what do we do?",
-      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-      "date": "2026-11-29T23:58:09.000Z",
-      "summary": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding a",
-      "kind": "post",
-      "source": "Simon Willison",
-      "sourceId": "rss-simon",
-      "tier": "author",
-      "tags": [
-        "open"
       ]
     },
     {
@@ -885,19 +885,6 @@
       "kind": "commit",
       "source": "agentskills/agentskills commits",
       "sourceId": "gh-agentskills",
-      "tier": "official",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox",
-      "url": "https://huggingface.co/blog/microsoft/thinkingbox-training",
-      "date": "2026-10-22T22:24:34.000Z",
-      "summary": "",
-      "kind": "post",
-      "source": "Hugging Face blog",
-      "sourceId": "rss-hf",
       "tier": "official",
       "tags": [
         "open"
