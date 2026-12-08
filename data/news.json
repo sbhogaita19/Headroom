@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T02:07:43.041Z",
+  "generatedAt": "2026-12-08T18:36:32.849Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -93,6 +93,110 @@
     }
   ],
   "items": [
+    {
+      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.48",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.48",
+      "date": "2026-12-08T17:29:27Z",
+      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.29.7 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.6 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "date": "2026-12-08T17:00:00.000Z",
+      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "kind": "post",
+      "source": "Google AI blog",
+      "sourceId": "rss-google",
+      "tier": "official",
+      "tags": [
+        "google"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code Release v0.29.7",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.7",
+      "date": "2026-12-08T16:49:56Z",
+      "summary": "<! qwen release notes:v2 Highlights Hosted Hook inputs over 60 KiB are chunked or externally referenced, with combined input and message snapshots capped at 8 MiB. ([ 19393](https://github.com/QwenLM/qwen code/pull/19393)) The ephemeral runner manager can control a remote Docker ",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "Ask HN: I'm Burned Out",
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "date": "2026-12-08T14:25:02Z",
+      "summary": "254 points on Hacker News",
+      "kind": "discussion",
+      "source": "Hacker News",
+      "sourceId": "hn-agents",
+      "tier": "lead",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: plugin: declare the version in marketplace.json and sync it on release (#1571)",
+      "url": "https://github.com/mattpocock/skills/commit/9169c92c5e536f285f006f878095963b4afc675e",
+      "date": "2026-12-08T09:19:44Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "date": "2026-12-08T08:00:00.000Z",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "kind": "post",
+      "source": "OpenAI News",
+      "sourceId": "rss-openai",
+      "tier": "official",
+      "tags": [
+        "openai"
+      ]
+    },
+    {
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "date": "2026-12-08T05:00:00.000Z",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "kind": "post",
+      "source": "OpenAI News",
+      "sourceId": "rss-openai",
+      "tier": "official",
+      "tags": [
+        "openai"
+      ]
+    },
+    {
+      "title": "can1357/oh-my-pi v19.4.9",
+      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.9",
+      "date": "2026-12-08T03:24:50Z",
+      "summary": "@oh my pi/pi agent core Fixed Fixed an issue where background job completions and other notifications could be lost if a queued follow up failed to load just before the agent stopped ([ 22050](https://github.com/can1357/oh my pi/pull/22050) by [@jorgoose](https://github.com/jorgo",
+      "kind": "release",
+      "source": "omp releases",
+      "sourceId": "gh-omp",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
     {
       "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
       "url": "https://simonwillison.net/2026/Dec/7/llm/",
@@ -276,45 +380,6 @@
       ]
     },
     {
-      "title": "mattpocock/skills: teach: remove orphaned GLOSSARY-FORMAT.md (#1565)",
-      "url": "https://github.com/mattpocock/skills/commit/3e16bfae7f8810fc16e49adce5e7fe0773c79762",
-      "date": "2026-12-06T19:35:34Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code Qwen Code Desktop v0.29.5",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.5",
-      "date": "2026-12-06T15:40:03Z",
-      "summary": "<! Release notes generated using configuration in .github/release.yml at a0e171c6590aee49c8f4301c77daabe8f466e959 What's Changed fix(ci): route legacy transcript renderer fetches through proxy, npm registry mirror, and verified cache by @wenshao in https://github.com/QwenLM/qwen ",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.46",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.46",
-      "date": "2026-12-06T15:36:43Z",
-      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.29.5 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.4 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
       "title": "QwenLM/qwen-code Release v0.29.5",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5",
       "date": "2026-12-06T15:11:43Z",
@@ -383,7 +448,7 @@
       "title": "Mistral Vibe: The coding agent for chonky codebases",
       "url": "https://mistral.ai/products/vibe/",
       "date": "2026-12-05T15:38:36Z",
-      "summary": "487 points on Hacker News",
+      "summary": "489 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -462,24 +527,11 @@
       "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
       "url": "https://github.com/weavon/weavon",
       "date": "2026-12-04T16:03:19Z",
-      "summary": "349 points on Hacker News",
+      "summary": "350 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
       "tier": "lead",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "can1357/oh-my-pi v19.4.3",
-      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.3",
-      "date": "2026-12-04T01:50:21Z",
-      "summary": "@oh my pi/pi ai Added Capture output tokens details.thinking tokens (and reasoning tokens ) from Anthropic compatible usage payloads such as MiniMax into usage.reasoningTokens , and omit tools / tool choice for toolChoice: \"none\" on Anthropic endpoints that declare supportsNoneTo",
-      "kind": "release",
-      "source": "omp releases",
-      "sourceId": "gh-omp",
-      "tier": "author",
       "tags": [
         "open"
       ]
@@ -501,7 +553,7 @@
       "title": "I quit big tech to build with AI",
       "url": "https://drawsolve.com/blog/building-with-ai",
       "date": "2026-12-04T00:55:48Z",
-      "summary": "885 points on Hacker News",
+      "summary": "889 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -720,19 +772,6 @@
       ]
     },
     {
-      "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
-      "url": "https://sessiongraph.ai/",
-      "date": "2026-11-27T21:07:34Z",
-      "summary": "81 points on Hacker News",
-      "kind": "discussion",
-      "source": "Hacker News",
-      "sourceId": "hn-agents",
-      "tier": "lead",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
       "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
       "date": "2026-11-26T09:44:23Z",
@@ -772,32 +811,6 @@
       ]
     },
     {
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "date": "2026-11-24T13:00:00.000Z",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "kind": "post",
-      "source": "OpenAI News",
-      "sourceId": "rss-openai",
-      "tier": "official",
-      "tags": [
-        "openai"
-      ]
-    },
-    {
-      "title": "Searching for distant planets with Astra",
-      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "date": "2026-11-24T11:00:00.000Z",
-      "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "kind": "post",
-      "source": "OpenAI News",
-      "sourceId": "rss-openai",
-      "tier": "official",
-      "tags": [
-        "openai"
-      ]
-    },
-    {
       "title": "A more tailored Google Search that’s uniquely yours",
       "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
       "date": "2026-11-23T17:00:00.000Z",
@@ -821,19 +834,6 @@
       "tier": "official",
       "tags": [
         "open"
-      ]
-    },
-    {
-      "title": "Introducing Tool Retrieval in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-      "date": "2026-11-19T18:00:00.000Z",
-      "summary": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
-      "kind": "post",
-      "source": "Google AI blog",
-      "sourceId": "rss-google",
-      "tier": "official",
-      "tags": [
-        "google"
       ]
     },
     {
