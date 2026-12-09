@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:36:32.849Z",
+  "generatedAt": "2026-12-09T11:32:21.145Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -11,7 +11,7 @@
       "id": "gh-codex",
       "name": "Codex CLI releases",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "id": "gh-gemini-cli",
@@ -71,7 +71,7 @@
       "id": "rss-ghchangelog",
       "name": "GitHub Changelog",
       "ok": true,
-      "count": 4
+      "count": 2
     },
     {
       "id": "rss-hf",
@@ -93,6 +93,84 @@
     }
   ],
   "items": [
+    {
+      "title": "mattpocock/skills: grilling: done means every fact looked up (#1574)",
+      "url": "https://github.com/mattpocock/skills/commit/1fffdf0c54d934d4cde43044cdf7477ec5284dfd",
+      "date": "2026-12-09T09:28:51Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "openai/codex 0.175.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+      "date": "2026-12-09T01:53:45Z",
+      "summary": "New Features Run Cloud tasks from scripts with codex exec cloud , resume existing Cloud threads, and stream results as JSON. ( 65586) /diff now shows staged, unstaged, and untracked changes across the entire worktree, even from a subdirectory. ( 65094, 65211) Set tui.max conversa",
+      "kind": "release",
+      "source": "Codex CLI releases",
+      "sourceId": "gh-codex",
+      "tier": "official",
+      "tags": [
+        "openai"
+      ]
+    },
+    {
+      "title": "google-gemini/gemini-cli Release v0.73.0",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0",
+      "date": "2026-12-08T22:45:44Z",
+      "summary": "What's Changed Changelog for v0.71.0 by @gemini cli robot in https://github.com/google gemini/gemini cli/pull/30426 chore(release): bump version to 0.73.0 nightly.20261123.gaafdfdfb5 by @gemini cli robot in https://github.com/google gemini/gemini cli/pull/30428 fix(core): quote I",
+      "kind": "release",
+      "source": "Gemini CLI releases",
+      "sourceId": "gh-gemini-cli",
+      "tier": "official",
+      "tags": [
+        "google"
+      ]
+    },
+    {
+      "title": "anthropics/claude-code v2.1.340",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "date": "2026-12-08T22:05:51Z",
+      "summary": "What's changed Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization Added Google sign in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud",
+      "kind": "release",
+      "source": "Claude Code releases",
+      "sourceId": "gh-claude-code",
+      "tier": "official",
+      "tags": [
+        "claude"
+      ]
+    },
+    {
+      "title": "Quoting Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "date": "2026-12-08T19:17:25.000Z",
+      "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. &mdash; Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "kind": "post",
+      "source": "Simon Willison",
+      "sourceId": "rss-simon",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "date": "2026-12-08T18:00:00.000Z",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "kind": "post",
+      "source": "OpenAI News",
+      "sourceId": "rss-openai",
+      "tier": "official",
+      "tags": [
+        "openai"
+      ]
+    },
     {
       "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.48",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.48",
@@ -133,10 +211,10 @@
       ]
     },
     {
-      "title": "Ask HN: I'm Burned Out",
+      "title": "Ask HN: I'm burned out",
       "url": "https://news.ycombinator.com/item?id=50808749",
       "date": "2026-12-08T14:25:02Z",
-      "summary": "254 points on Hacker News",
+      "summary": "924 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -315,19 +393,6 @@
       ]
     },
     {
-      "title": "mattpocock/skills: setup-matt-pocock-skills: drop \"don't raise it\" from the request-surface line (#1566)",
-      "url": "https://github.com/mattpocock/skills/commit/0cd50ebe0d89e84c0473c6f01a7874c44305149a",
-      "date": "2026-12-07T09:04:33Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "datasette-llm 0.3a0",
       "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
       "date": "2026-12-07T07:03:41.000Z",
@@ -410,19 +475,6 @@
       "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
       "date": "2026-12-05T23:57:34.000Z",
       "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration wi",
-      "kind": "post",
-      "source": "Simon Willison",
-      "sourceId": "rss-simon",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "datasette-llm 0.2a0",
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-      "date": "2026-12-05T23:12:52.000Z",
-      "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can config",
       "kind": "post",
       "source": "Simon Willison",
       "sourceId": "rss-simon",
@@ -527,7 +579,7 @@
       "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
       "url": "https://github.com/weavon/weavon",
       "date": "2026-12-04T16:03:19Z",
-      "summary": "350 points on Hacker News",
+      "summary": "351 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -537,23 +589,10 @@
       ]
     },
     {
-      "title": "GitHub Copilot server-to-server authentication is now generally available",
-      "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
-      "date": "2026-12-04T01:29:34.000Z",
-      "summary": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-l… The post GitHub Copilot server-to-server authentication is now generally availa",
-      "kind": "post",
-      "source": "GitHub Changelog",
-      "sourceId": "rss-ghchangelog",
-      "tier": "official",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
       "title": "I quit big tech to build with AI",
       "url": "https://drawsolve.com/blog/building-with-ai",
       "date": "2026-12-04T00:55:48Z",
-      "summary": "889 points on Hacker News",
+      "summary": "890 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -573,19 +612,6 @@
       "tier": "official",
       "tags": [
         "openai"
-      ]
-    },
-    {
-      "title": "Copilot code review: Dependency vulnerability and license compliance scans",
-      "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
-      "date": "2026-12-03T23:47:58.000Z",
-      "summary": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change. The post Copilot code review: Dependency vulnerability and license compliance scans appeared first on ",
-      "kind": "post",
-      "source": "GitHub Changelog",
-      "sourceId": "rss-ghchangelog",
-      "tier": "official",
-      "tags": [
-        "tools"
       ]
     },
     {
@@ -654,19 +680,6 @@
       ]
     },
     {
-      "title": "google-gemini/gemini-cli Release v0.72.0",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0",
-      "date": "2026-12-02T05:40:47Z",
-      "summary": "What's Changed Changelog for v0.70.0 by @gemini cli robot in https://github.com/google gemini/gemini cli/pull/30380 fix(core): handle nested .gitignore negations under dir/ patterns by @urielefrenvirtusa in https://github.com/google gemini/gemini cli/pull/30370 fix(cli): expand W",
-      "kind": "release",
-      "source": "Gemini CLI releases",
-      "sourceId": "gh-gemini-cli",
-      "tier": "official",
-      "tags": [
-        "google"
-      ]
-    },
-    {
       "title": "Momentic builds software tests that adapt as products change",
       "url": "https://openai.com/business/customer-stories/momentic",
       "date": "2026-12-02T00:00:00.000Z",
@@ -720,19 +733,6 @@
       ]
     },
     {
-      "title": "anthropics/claude-code v2.1.333",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
-      "date": "2026-11-30T22:30:49Z",
-      "summary": "What's changed Added REVIEW.md support to /code review : local reviews now follow the root REVIEW.md on your repository's default branch Added the ability for Claude to stop one running agent of a workflow while the others continue Gateway: Added error.details.error code: spend l",
-      "kind": "release",
-      "source": "Claude Code releases",
-      "sourceId": "gh-claude-code",
-      "tier": "official",
-      "tags": [
-        "claude"
-      ]
-    },
-    {
       "title": "How agents are reshaping software engineering",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
       "date": "2026-11-30T17:00:00.000Z",
@@ -743,19 +743,6 @@
       "tier": "official",
       "tags": [
         "google"
-      ]
-    },
-    {
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "date": "2026-11-30T08:00:00.000Z",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "kind": "post",
-      "source": "OpenAI News",
-      "sourceId": "rss-openai",
-      "tier": "official",
-      "tags": [
-        "openai"
       ]
     },
     {
