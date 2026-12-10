@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T11:32:21.145Z",
+  "generatedAt": "2026-12-10T03:11:30.157Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -71,7 +71,7 @@
       "id": "rss-ghchangelog",
       "name": "GitHub Changelog",
       "ok": true,
-      "count": 2
+      "count": 3
     },
     {
       "id": "rss-hf",
@@ -94,6 +94,136 @@
   ],
   "items": [
     {
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "date": "2026-12-09T23:56:27.000Z",
+      "summary": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Ag",
+      "kind": "post",
+      "source": "Simon Willison",
+      "sourceId": "rss-simon",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "datasette-llama-server-mac 1.1.1a0",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+      "date": "2026-12-09T22:58:54.000Z",
+      "summary": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datasette Agent + llama-se",
+      "kind": "post",
+      "source": "Simon Willison",
+      "sourceId": "rss-simon",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "Severity filters for GitHub Copilot code review",
+      "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+      "date": "2026-12-09T22:36:10.000Z",
+      "summary": "You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting. The post Severity filters for GitHub Copilot code review appeared first on The GitHub Blog .",
+      "kind": "post",
+      "source": "GitHub Changelog",
+      "sourceId": "rss-ghchangelog",
+      "tier": "official",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "date": "2026-12-09T22:30:00.000Z",
+      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "kind": "post",
+      "source": "Google AI blog",
+      "sourceId": "rss-google",
+      "tier": "official",
+      "tags": [
+        "google"
+      ]
+    },
+    {
+      "title": "can1357/oh-my-pi v19.4.10",
+      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.10",
+      "date": "2026-12-09T20:41:51Z",
+      "summary": "@oh my pi/pi agent core Added Set ShakeConfig.thinkingSavings to let context reduction drop whole assistant thinking blocks rather than compact them. ProgressiveShakePlan.thinkingBlocksDropped reports how many blocks were dropped. Fixed Agent turns now report errorInternal when a",
+      "kind": "release",
+      "source": "omp releases",
+      "sourceId": "gh-omp",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "anthropics/claude-code v2.1.341",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "date": "2026-12-09T20:25:55Z",
+      "summary": "What's changed Added customHeadersHelper , a setting for a command that adds HTTP headers to model requests, for gateways that need a short lived token Fixed sessions starting in auto mode when \"defaultMode\": \"default\" is at the top level of your managed or user settings; they no",
+      "kind": "release",
+      "source": "Claude Code releases",
+      "sourceId": "gh-claude-code",
+      "tier": "official",
+      "tags": [
+        "claude"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.49",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.49",
+      "date": "2026-12-09T17:45:50Z",
+      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.29.8 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.7 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "date": "2026-12-09T17:04:49.000Z",
+      "summary": "",
+      "kind": "post",
+      "source": "Hugging Face blog",
+      "sourceId": "rss-hf",
+      "tier": "official",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code Release v0.29.8",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.8",
+      "date": "2026-12-09T17:04:10Z",
+      "summary": "<! qwen release notes:v2 Highlights Web Shell PR badges and session details now show unresolved review thread counts, merge readiness, and draft state without extra GitHub API requests. ([ 19564](https://github.com/QwenLM/qwen code/pull/19564)) PR watch views add failure backoff,",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "date": "2026-12-09T16:00:00.000Z",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "kind": "post",
+      "source": "OpenAI News",
+      "sourceId": "rss-openai",
+      "tier": "official",
+      "tags": [
+        "openai"
+      ]
+    },
+    {
       "title": "mattpocock/skills: grilling: done means every fact looked up (#1574)",
       "url": "https://github.com/mattpocock/skills/commit/1fffdf0c54d934d4cde43044cdf7477ec5284dfd",
       "date": "2026-12-09T09:28:51Z",
@@ -107,6 +237,19 @@
       ]
     },
     {
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "date": "2026-12-09T09:00:00.000Z",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "kind": "post",
+      "source": "OpenAI News",
+      "sourceId": "rss-openai",
+      "tier": "official",
+      "tags": [
+        "openai"
+      ]
+    },
+    {
       "title": "openai/codex 0.175.0",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
       "date": "2026-12-09T01:53:45Z",
@@ -117,6 +260,19 @@
       "tier": "official",
       "tags": [
         "openai"
+      ]
+    },
+    {
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "date": "2026-12-09T00:00:00.000Z",
+      "summary": "",
+      "kind": "post",
+      "source": "Hugging Face blog",
+      "sourceId": "rss-hf",
+      "tier": "official",
+      "tags": [
+        "open"
       ]
     },
     {
@@ -214,7 +370,7 @@
       "title": "Ask HN: I'm burned out",
       "url": "https://news.ycombinator.com/item?id=50808749",
       "date": "2026-12-08T14:25:02Z",
-      "summary": "924 points on Hacker News",
+      "summary": "1110 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -289,6 +445,19 @@
       ]
     },
     {
+      "title": "GitHub Copilot in Visual Studio — November update",
+      "url": "https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/",
+      "date": "2026-12-07T23:47:58.000Z",
+      "summary": "You can now customize GitHub Copilot in Visual Studio with more control over context, permissions, and tools in the November 2026 update. The post GitHub Copilot in Visual Studio — November update appeared first on The GitHub Blog .",
+      "kind": "post",
+      "source": "GitHub Changelog",
+      "sourceId": "rss-ghchangelog",
+      "tier": "official",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
       "title": "A web app for running live transcription through Cohere Transcribe 2",
       "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
       "date": "2026-12-07T21:46:56.000Z",
@@ -312,19 +481,6 @@
       "tier": "official",
       "tags": [
         "claude"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code Qwen Code Desktop v0.29.6",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.6",
-      "date": "2026-12-07T16:51:43Z",
-      "summary": "<! Release notes generated using configuration in .github/release.yml at ada0d5da8ef283a62dc403b99ef5d7cbebd47ad5 What's Changed feat(managed agent): enforce maxTurns for extension subagents by @doudouOUC in https://github.com/QwenLM/qwen code/pull/19280 perf(managed agent): deli",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
       ]
     },
     {
@@ -419,19 +575,6 @@
       ]
     },
     {
-      "title": "LLM UI Smells & How to Avoid Them",
-      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-      "date": "2026-12-07T05:33:18.000Z",
-      "summary": "LLM UI Smells &amp; How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in th",
-      "kind": "post",
-      "source": "Simon Willison",
-      "sourceId": "rss-simon",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "can1357/oh-my-pi v19.4.7",
       "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.7",
       "date": "2026-12-06T20:25:48Z",
@@ -445,19 +588,6 @@
       ]
     },
     {
-      "title": "QwenLM/qwen-code Release v0.29.5",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5",
-      "date": "2026-12-06T15:11:43Z",
-      "summary": "<! qwen release notes:v2 Highlights Session scoped JavaScript REPL Tool Mode shares one QuickJS runtime across calls in the same live session. ([ 18997](https://github.com/QwenLM/qwen code/pull/18997)) Opt in confined Shell profile for Hosted Agent Sessions isolates commands with",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
       "title": "can1357/oh-my-pi v19.4.6",
       "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.6",
       "date": "2026-12-06T13:07:33Z",
@@ -465,19 +595,6 @@
       "kind": "release",
       "source": "omp releases",
       "sourceId": "gh-omp",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-      "date": "2026-12-05T23:57:34.000Z",
-      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration wi",
-      "kind": "post",
-      "source": "Simon Willison",
-      "sourceId": "rss-simon",
       "tier": "author",
       "tags": [
         "open"
@@ -523,19 +640,6 @@
       ]
     },
     {
-      "title": "GitHub Copilot in VS Code, November 2026 releases",
-      "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
-      "date": "2026-12-04T20:53:47.000Z",
-      "summary": "This changelog highlights key updates from VS Code v1.145, v1.146, v1.147, and v1.148, shipped throughout November 2026. The post GitHub Copilot in VS Code, November 2026 releases appeared first on The GitHub Blog .",
-      "kind": "post",
-      "source": "GitHub Changelog",
-      "sourceId": "rss-ghchangelog",
-      "tier": "official",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
       "title": "anthropics/claude-code v2.1.337",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
       "date": "2026-12-04T19:25:32Z",
@@ -546,19 +650,6 @@
       "tier": "official",
       "tags": [
         "claude"
-      ]
-    },
-    {
-      "title": "can1357/oh-my-pi v19.4.4",
-      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.4",
-      "date": "2026-12-04T19:07:14Z",
-      "summary": "@oh my pi/pi agent core Added AgentLoopConfig.getPruneToolDescriptions resolves description pruning for each provider call ([ 21651](https://github.com/can1357/oh my pi/pull/21651) by [@akhosravian](https://github.com/akhosravian)) Fixed Setting Agent.pruneToolDescriptions during",
-      "kind": "release",
-      "source": "omp releases",
-      "sourceId": "gh-omp",
-      "tier": "author",
-      "tags": [
-        "open"
       ]
     },
     {
@@ -667,32 +758,6 @@
       ]
     },
     {
-      "title": "The demand for frontier intelligence",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "date": "2026-12-02T20:00:00.000Z",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "kind": "post",
-      "source": "OpenAI News",
-      "sourceId": "rss-openai",
-      "tier": "official",
-      "tags": [
-        "openai"
-      ]
-    },
-    {
-      "title": "Momentic builds software tests that adapt as products change",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "date": "2026-12-02T00:00:00.000Z",
-      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "kind": "post",
-      "source": "OpenAI News",
-      "sourceId": "rss-openai",
-      "tier": "official",
-      "tags": [
-        "openai"
-      ]
-    },
-    {
       "title": "anthropics/skills: Update claude-api skill: Claude Fable 5.2, API version 2026-10-21, and new guides (#2327)",
       "url": "https://github.com/anthropics/skills/commit/6e83444ffacecd38b93d1be8381967de84a427f6",
       "date": "2026-12-01T23:11:23Z",
@@ -704,19 +769,6 @@
       "tags": [
         "claude",
         "open"
-      ]
-    },
-    {
-      "title": "anthropics/claude-code v2.1.334",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
-      "date": "2026-12-01T22:12:28Z",
-      "summary": "What's changed Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys (anthropics/claude code 99239) (anthropics/claude code 107237) Windows: Added /desktop and claude desktop on Arm computers Added an Auto ",
-      "kind": "release",
-      "source": "Claude Code releases",
-      "sourceId": "gh-claude-code",
-      "tier": "official",
-      "tags": [
-        "claude"
       ]
     },
     {
@@ -789,19 +841,6 @@
       "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
       "date": "2026-11-24T16:00:00.000Z",
       "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-      "kind": "post",
-      "source": "Google AI blog",
-      "sourceId": "rss-google",
-      "tier": "official",
-      "tags": [
-        "google"
-      ]
-    },
-    {
-      "title": "A more tailored Google Search that’s uniquely yours",
-      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-      "date": "2026-11-23T17:00:00.000Z",
-      "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
       "kind": "post",
       "source": "Google AI blog",
       "sourceId": "rss-google",
