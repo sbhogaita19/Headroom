@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T22:53:42.491Z",
+  "generatedAt": "2026-12-11T15:14:34.777Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -11,7 +11,7 @@
       "id": "gh-codex",
       "name": "Codex CLI releases",
       "ok": true,
-      "count": 1
+      "count": 3
     },
     {
       "id": "gh-gemini-cli",
@@ -94,6 +94,84 @@
   ],
   "items": [
     {
+      "title": "mattpocock/skills: Make AGENTS.md the instructions file, drop the CLAUDE.md symlink (#1583)",
+      "url": "https://github.com/mattpocock/skills/commit/26fa27ad68141638ee4bc87a99b37dbca79a13da",
+      "date": "2026-12-11T13:49:46Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: tdd: mock drift anti-pattern (#1580)",
+      "url": "https://github.com/mattpocock/skills/commit/5bcbabacf49c8158152a05ce361e0b5b846dd888",
+      "date": "2026-12-11T12:10:06Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "can1357/oh-my-pi v19.5.0",
+      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.5.0",
+      "date": "2026-12-11T11:23:29Z",
+      "summary": "@oh my pi/pi agent core Added Agent.continue() now accepts firstRequestEffort to override the configured effort for the first inference request only. Subsequent tool rounds still use the configured effort. Fixed Improved Shake planning performance in long sessions by skipping old",
+      "kind": "release",
+      "source": "omp releases",
+      "sourceId": "gh-omp",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "openai/codex 0.177.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
+      "date": "2026-12-11T05:52:49Z",
+      "summary": "Changelog Full Changelog: https://github.com/openai/codex/compare/rust v0.177.0...rust v0.177.1",
+      "kind": "release",
+      "source": "Codex CLI releases",
+      "sourceId": "gh-codex",
+      "tier": "official",
+      "tags": [
+        "openai"
+      ]
+    },
+    {
+      "title": "openai/codex 0.176.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.1",
+      "date": "2026-12-11T04:46:14Z",
+      "summary": "Changelog Full Changelog: https://github.com/openai/codex/compare/rust v0.176.0...rust v0.176.1",
+      "kind": "release",
+      "source": "Codex CLI releases",
+      "sourceId": "gh-codex",
+      "tier": "official",
+      "tags": [
+        "openai"
+      ]
+    },
+    {
+      "title": "openai/codex 0.177.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+      "date": "2026-12-11T00:32:06Z",
+      "summary": "New Features Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete. ( 66558, 66567, 66589) Switch between conversations, side chats, and Command Center tasks while preserving live output and editor state. ( 66555, 66565, 66586, 66599) Use num",
+      "kind": "release",
+      "source": "Codex CLI releases",
+      "sourceId": "gh-codex",
+      "tier": "official",
+      "tags": [
+        "openai"
+      ]
+    },
+    {
       "title": "anthropics/claude-code v2.1.345",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
       "date": "2026-12-10T22:04:55Z",
@@ -110,7 +188,7 @@
       "title": "Programmatic tool calling in GitHub Copilot",
       "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
       "date": "2026-12-10T19:34:24.000Z",
-      "summary": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, and the Copilot SDK, available in public preview. The post Programmatic tool calling in GitHub Copilot appeared first on The GitHub Blog .",
+      "summary": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK, available in public preview. The post Programmatic tool calling in GitHub Copilot appeared first on The GitHub Blog .",
       "kind": "post",
       "source": "GitHub Changelog",
       "sourceId": "rss-ghchangelog",
@@ -227,19 +305,6 @@
       "title": "mattpocock/skills: domain-modeling: commit an ADR with the code it explains (#1577)",
       "url": "https://github.com/mattpocock/skills/commit/acb2bcfcc4f6d60c10aef9f329eb1995db62a07a",
       "date": "2026-12-10T09:14:41Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "mattpocock/skills: ask-matt: three on-ramps, not two (#1480)",
-      "url": "https://github.com/mattpocock/skills/commit/e8b5b03b815e17fd51f0f57119fecc01928f5c22",
-      "date": "2026-12-10T09:10:03Z",
       "summary": "",
       "kind": "commit",
       "source": "mattpocock/skills commits",
@@ -419,19 +484,6 @@
       ]
     },
     {
-      "title": "mattpocock/skills: grilling: done means every fact looked up (#1574)",
-      "url": "https://github.com/mattpocock/skills/commit/1fffdf0c54d934d4cde43044cdf7477ec5284dfd",
-      "date": "2026-12-09T09:28:51Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "How much water and electricity does AI use?",
       "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
       "date": "2026-12-09T09:00:00.000Z",
@@ -439,19 +491,6 @@
       "kind": "post",
       "source": "OpenAI News",
       "sourceId": "rss-openai",
-      "tier": "official",
-      "tags": [
-        "openai"
-      ]
-    },
-    {
-      "title": "openai/codex 0.175.0",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
-      "date": "2026-12-09T01:53:45Z",
-      "summary": "New Features Run Cloud tasks from scripts with codex exec cloud , resume existing Cloud threads, and stream results as JSON. ( 65586) /diff now shows staged, unstaged, and untracked changes across the entire worktree, even from a subdirectory. ( 65094, 65211) Set tui.max conversa",
-      "kind": "release",
-      "source": "Codex CLI releases",
-      "sourceId": "gh-codex",
       "tier": "official",
       "tags": [
         "openai"
@@ -526,7 +565,7 @@
       "title": "Copilot Fusion",
       "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
       "date": "2026-12-08T17:50:55Z",
-      "summary": "225 points on Hacker News",
+      "summary": "226 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -565,7 +604,7 @@
       "title": "Ask HN: I'm burned out",
       "url": "https://news.ycombinator.com/item?id=50808749",
       "date": "2026-12-08T14:25:02Z",
-      "summary": "1137 points on Hacker News",
+      "summary": "1145 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -683,19 +722,6 @@
       "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.7",
       "date": "2026-12-06T20:25:48Z",
       "summary": "@oh my pi/pi agent core Added Added support for a W3C TRACEPARENT environment variable: root telemetry spans now join the launching process's trace instead of starting a separate one ([ 18494](https://github.com/can1357/oh my pi/pull/18494) by [@AlexShum22](https://github.com/Ale",
-      "kind": "release",
-      "source": "omp releases",
-      "sourceId": "gh-omp",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "can1357/oh-my-pi v19.4.6",
-      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.6",
-      "date": "2026-12-06T13:07:33Z",
-      "summary": "@oh my pi/pi ai Fixed Fixed SqliteAuthCredentialStore.unlock() and rekey() holding the database write lock while waiting on the OS credential vault, which a pending keyring prompt could stretch indefinitely ([ 21953](https://github.com/can1357/oh my pi/issues/21953)) @oh my pi/pi",
       "kind": "release",
       "source": "omp releases",
       "sourceId": "gh-omp",
