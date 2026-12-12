@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:14:34.777Z",
+  "generatedAt": "2026-12-12T09:40:11.864Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -11,7 +11,7 @@
       "id": "gh-codex",
       "name": "Codex CLI releases",
       "ok": true,
-      "count": 3
+      "count": 4
     },
     {
       "id": "gh-gemini-cli",
@@ -93,6 +93,175 @@
     }
   ],
   "items": [
+    {
+      "title": "mattpocock/skills: wayfinder: add resolved decisions under the Decisions so far heading (#1585)",
+      "url": "https://github.com/mattpocock/skills/commit/8497ce434abe59d36dc159ef47d46b4f84912c4f",
+      "date": "2026-12-12T09:20:57Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code Qwen Code Desktop v0.29.10",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.10",
+      "date": "2026-12-12T06:09:45Z",
+      "summary": "<! Release notes generated using configuration in .github/release.yml at 86ea6cbe6eae27867350a5a0c10bd837ba559d1e What's Changed test(managed agent): queue a message before checking the claim's Turn plan by @doudouOUC in https://github.com/QwenLM/qwen code/pull/19894 fix(managed ",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.51",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.51",
+      "date": "2026-12-12T05:56:50Z",
+      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.29.10 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.9 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bu",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code Release v0.29.10",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10",
+      "date": "2026-12-12T05:17:57Z",
+      "summary": "<! qwen release notes:v1 Highlights See the complete change list below. Breaking Changes No known breaking changes. Complete Change List Features Web Shell now lists active pull requests before merged or closed ones and promotes the newest active PR in summary badges across the s",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "GPT-6.3 Astra in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+      "date": "2026-12-12T00:36:06.000Z",
+      "summary": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra sol… The post GPT-6.3 Astra in GitHub Copilot appeared first on The GitHub Blog .",
+      "kind": "post",
+      "source": "GitHub Changelog",
+      "sourceId": "rss-ghchangelog",
+      "tier": "official",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "title": "Improvements to GitHub Copilot usage reporting",
+      "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+      "date": "2026-12-12T00:11:13.000Z",
+      "summary": "We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once. You may see lower cloud agent co… The post Improvements to GitHub Copilot usage reporting appeared first on The G",
+      "kind": "post",
+      "source": "GitHub Changelog",
+      "sourceId": "rss-ghchangelog",
+      "tier": "official",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "date": "2026-12-11T23:52:35.000Z",
+      "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datas",
+      "kind": "post",
+      "source": "Simon Willison",
+      "sourceId": "rss-simon",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "openai/codex 0.177.3",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+      "date": "2026-12-11T23:26:08Z",
+      "summary": "New Features GPT 6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. ( 67276) Bug Fixes Hide unsupported Persistent reasoning options on Bedrock and Vertex AI, and Fast mode on Vertex AI. ( 67276) Changelog Full Chang",
+      "kind": "release",
+      "source": "Codex CLI releases",
+      "sourceId": "gh-codex",
+      "tier": "official",
+      "tags": [
+        "openai"
+      ]
+    },
+    {
+      "title": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "date": "2026-12-11T22:30:41.000Z",
+      "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per tas",
+      "kind": "post",
+      "source": "Simon Willison",
+      "sourceId": "rss-simon",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "datasette-graphql 3.2a0",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "date": "2026-12-11T21:16:05.000Z",
+      "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
+      "kind": "post",
+      "source": "Simon Willison",
+      "sourceId": "rss-simon",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "anthropics/claude-code v2.1.346",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "date": "2026-12-11T19:54:56Z",
+      "summary": "What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude plugin uninstall and /plugin when a plugin's saved options or secrets may not have been deleted, with wha",
+      "kind": "release",
+      "source": "Claude Code releases",
+      "sourceId": "gh-claude-code",
+      "tier": "official",
+      "tags": [
+        "claude"
+      ]
+    },
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "date": "2026-12-11T19:00:00.000Z",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "kind": "post",
+      "source": "OpenAI News",
+      "sourceId": "rss-openai",
+      "tier": "official",
+      "tags": [
+        "openai"
+      ]
+    },
+    {
+      "title": "can1357/oh-my-pi v19.5.1",
+      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.5.1",
+      "date": "2026-12-11T18:01:07Z",
+      "summary": "@oh my pi/pi agent core Added onTurnEnd hooks now receive a continuesTurn flag that indicates whether the next request resumes the current turn or starts a new one ([ 22363](https://github.com/can1357/oh my pi/pull/22363) by [@sjawhar](https://github.com/sjawhar)). Fixed When a w",
+      "kind": "release",
+      "source": "omp releases",
+      "sourceId": "gh-omp",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
     {
       "title": "mattpocock/skills: Make AGENTS.md the instructions file, drop the CLAUDE.md symlink (#1583)",
       "url": "https://github.com/mattpocock/skills/commit/26fa27ad68141638ee4bc87a99b37dbca79a13da",
@@ -302,19 +471,6 @@
       ]
     },
     {
-      "title": "mattpocock/skills: domain-modeling: commit an ADR with the code it explains (#1577)",
-      "url": "https://github.com/mattpocock/skills/commit/acb2bcfcc4f6d60c10aef9f329eb1995db62a07a",
-      "date": "2026-12-10T09:14:41Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "Quoting Claude Model 4",
       "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
       "date": "2026-12-10T07:35:15.000Z",
@@ -325,19 +481,6 @@
       "tier": "author",
       "tags": [
         "open"
-      ]
-    },
-    {
-      "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
-      "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
-      "date": "2026-12-10T06:51:01.000Z",
-      "summary": "Not all your work happens in code, and now you can work with Word, Excel, and PowerPoint files without leaving the GitHub Copilot app. Draft a product plan, build a release presentation, or analyze p… The post Work with Word, Excel and PowerPoint files in the GitHub Copilot app a",
-      "kind": "post",
-      "source": "GitHub Changelog",
-      "sourceId": "rss-ghchangelog",
-      "tier": "official",
-      "tags": [
-        "tools"
       ]
     },
     {
@@ -380,19 +523,6 @@
       ]
     },
     {
-      "title": "Severity filters for GitHub Copilot code review",
-      "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
-      "date": "2026-12-09T22:36:10.000Z",
-      "summary": "You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting. The post Severity filters for GitHub Copilot code review appeared first on The GitHub Blog .",
-      "kind": "post",
-      "source": "GitHub Changelog",
-      "sourceId": "rss-ghchangelog",
-      "tier": "official",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
       "title": "Try your Google AI Ultra plan in eligible coding agents",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
       "date": "2026-12-09T22:30:00.000Z",
@@ -432,19 +562,6 @@
       ]
     },
     {
-      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.49",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.49",
-      "date": "2026-12-09T17:45:50Z",
-      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.29.8 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.7 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
       "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
       "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
       "date": "2026-12-09T17:04:49.000Z",
@@ -455,19 +572,6 @@
       "tier": "official",
       "tags": [
         "open"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code Release v0.29.8",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.8",
-      "date": "2026-12-09T17:04:10Z",
-      "summary": "<! qwen release notes:v2 Highlights Web Shell PR badges and session details now show unresolved review thread counts, merge readiness, and draft state without extra GitHub API requests. ([ 19564](https://github.com/QwenLM/qwen code/pull/19564)) PR watch views add failure backoff,",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
       ]
     },
     {
@@ -536,19 +640,6 @@
       ]
     },
     {
-      "title": "Quoting Anthropic",
-      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
-      "date": "2026-12-08T19:17:25.000Z",
-      "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. &mdash; Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis",
-      "kind": "post",
-      "source": "Simon Willison",
-      "sourceId": "rss-simon",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "Scaling a coordinated response to critical vulnerabilities",
       "url": "https://openai.com/index/vulnerability-response-with-ai",
       "date": "2026-12-08T18:00:00.000Z",
@@ -588,23 +679,10 @@
       ]
     },
     {
-      "title": "QwenLM/qwen-code Release v0.29.7",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.7",
-      "date": "2026-12-08T16:49:56Z",
-      "summary": "<! qwen release notes:v2 Highlights Hosted Hook inputs over 60 KiB are chunked or externally referenced, with combined input and message snapshots capped at 8 MiB. ([ 19393](https://github.com/QwenLM/qwen code/pull/19393)) The ephemeral runner manager can control a remote Docker ",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
       "title": "Ask HN: I'm burned out",
       "url": "https://news.ycombinator.com/item?id=50808749",
       "date": "2026-12-08T14:25:02Z",
-      "summary": "1145 points on Hacker News",
+      "summary": "1155 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -653,32 +731,6 @@
       ]
     },
     {
-      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-      "url": "https://simonwillison.net/2026/Dec/7/llm/",
-      "date": "2026-12-07T23:57:32.000Z",
-      "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two bigges",
-      "kind": "post",
-      "source": "Simon Willison",
-      "sourceId": "rss-simon",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "A web app for running live transcription through Cohere Transcribe 2",
-      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-      "date": "2026-12-07T21:46:56.000Z",
-      "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live tran",
-      "kind": "post",
-      "source": "Simon Willison",
-      "sourceId": "rss-simon",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "anthropics/claude-code v2.1.339",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
       "date": "2026-12-07T21:23:46Z",
@@ -709,19 +761,6 @@
       "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.8",
       "date": "2026-12-07T05:56:19Z",
       "summary": "@oh my pi/pi agent core Fixed Fixed an issue where background job completion notifications and other updates could be lost if a queued follow up failed to load or was canceled as the agent was stopping ([ 22050](https://github.com/can1357/oh my pi/pull/22050) by [@jorgoose](https",
-      "kind": "release",
-      "source": "omp releases",
-      "sourceId": "gh-omp",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "can1357/oh-my-pi v19.4.7",
-      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.7",
-      "date": "2026-12-06T20:25:48Z",
-      "summary": "@oh my pi/pi agent core Added Added support for a W3C TRACEPARENT environment variable: root telemetry spans now join the launching process's trace instead of starting a separate one ([ 18494](https://github.com/can1357/oh my pi/pull/18494) by [@AlexShum22](https://github.com/Ale",
       "kind": "release",
       "source": "omp releases",
       "sourceId": "gh-omp",
@@ -794,32 +833,6 @@
       "tier": "lead",
       "tags": [
         "open"
-      ]
-    },
-    {
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "date": "2026-12-04T00:00:00.000Z",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "kind": "post",
-      "source": "OpenAI News",
-      "sourceId": "rss-openai",
-      "tier": "official",
-      "tags": [
-        "openai"
-      ]
-    },
-    {
-      "title": "anthropics/claude-code v2.1.336",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
-      "date": "2026-12-03T20:16:11Z",
-      "summary": "What's changed Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Pl",
-      "kind": "release",
-      "source": "Claude Code releases",
-      "sourceId": "gh-claude-code",
-      "tier": "official",
-      "tags": [
-        "claude"
       ]
     },
     {
