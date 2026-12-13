@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T09:40:11.864Z",
+  "generatedAt": "2026-12-13T04:32:41.052Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -11,7 +11,7 @@
       "id": "gh-codex",
       "name": "Codex CLI releases",
       "ok": true,
-      "count": 4
+      "count": 5
     },
     {
       "id": "gh-gemini-cli",
@@ -93,6 +93,45 @@
     }
   ],
   "items": [
+    {
+      "title": "can1357/oh-my-pi v19.6.0",
+      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.6.0",
+      "date": "2026-12-13T02:12:50Z",
+      "summary": "@oh my pi/pi agent core Added ThinkingLevel.Persistent selects long running reasoning on models that offer it. Fixed Shake no longer rewrites tool call arguments with placeholders or compacted excerpts, which models copied into new calls; an oversized call input is reclaimed by c",
+      "kind": "release",
+      "source": "omp releases",
+      "sourceId": "gh-omp",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "openai/codex 0.177.4",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+      "date": "2026-12-12T21:59:07Z",
+      "summary": "Changelog Full Changelog: https://github.com/openai/codex/compare/rust v0.177.3...rust v0.177.4",
+      "kind": "release",
+      "source": "Codex CLI releases",
+      "sourceId": "gh-codex",
+      "tier": "official",
+      "tags": [
+        "openai"
+      ]
+    },
+    {
+      "title": "Decision models in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "date": "2026-12-12T20:14:56.000Z",
+      "summary": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog .",
+      "kind": "post",
+      "source": "GitHub Changelog",
+      "sourceId": "rss-ghchangelog",
+      "tier": "official",
+      "tags": [
+        "tools"
+      ]
+    },
     {
       "title": "mattpocock/skills: wayfinder: add resolved decisions under the Decisions so far heading (#1585)",
       "url": "https://github.com/mattpocock/skills/commit/8497ce434abe59d36dc159ef47d46b4f84912c4f",
@@ -432,19 +471,6 @@
       ]
     },
     {
-      "title": "Image generation in GitHub Copilot is generally available",
-      "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
-      "date": "2026-12-10T17:42:01.000Z",
-      "summary": "You can describe the image you need in chat and get a file you can use in your project now that this feature is generally available. The post Image generation in GitHub Copilot is generally available appeared first on The GitHub Blog .",
-      "kind": "post",
-      "source": "GitHub Changelog",
-      "sourceId": "rss-ghchangelog",
-      "tier": "official",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
       "title": "New updates to SynthID Detector",
       "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
       "date": "2026-12-10T17:00:00.000Z",
@@ -682,7 +708,7 @@
       "title": "Ask HN: I'm burned out",
       "url": "https://news.ycombinator.com/item?id=50808749",
       "date": "2026-12-08T14:25:02Z",
-      "summary": "1155 points on Hacker News",
+      "summary": "1161 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -754,19 +780,6 @@
       "tier": "official",
       "tags": [
         "google"
-      ]
-    },
-    {
-      "title": "can1357/oh-my-pi v19.4.8",
-      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.8",
-      "date": "2026-12-07T05:56:19Z",
-      "summary": "@oh my pi/pi agent core Fixed Fixed an issue where background job completion notifications and other updates could be lost if a queued follow up failed to load or was canceled as the agent was stopping ([ 22050](https://github.com/can1357/oh my pi/pull/22050) by [@jorgoose](https",
-      "kind": "release",
-      "source": "omp releases",
-      "sourceId": "gh-omp",
-      "tier": "author",
-      "tags": [
-        "open"
       ]
     },
     {
