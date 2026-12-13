@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T04:32:41.052Z",
+  "generatedAt": "2026-12-13T21:45:17.939Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -93,6 +93,71 @@
     }
   ],
   "items": [
+    {
+      "title": "mattpocock/skills: setup-matt-pocock-skills: don't rename an agent-context CONTEXT.md; edit symlinks through their target (#1598)",
+      "url": "https://github.com/mattpocock/skills/commit/dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf",
+      "date": "2026-12-13T20:52:04Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code Qwen Code Desktop v0.30.0",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.0",
+      "date": "2026-12-13T20:01:25Z",
+      "summary": "<! Release notes generated using configuration in .github/release.yml at 3f562bcce7ecc95052c95df5db58cab09c91e7fb What's Changed test: retry web shell smoke boots and pin the in band retraction assertion by @yiliang114 in https://github.com/QwenLM/qwen code/pull/20061 ci(release)",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.52",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.52",
+      "date": "2026-12-13T19:42:07Z",
+      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.30.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.10 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bu",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code Release v0.30.0",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0",
+      "date": "2026-12-13T18:52:48Z",
+      "summary": "<! qwen release notes:v1 Highlights Web Shell sidebar rename adds an on demand AI title generation button that fills the draft for review without overwriting existing titles. ([ 19845](https://github.com/QwenLM/qwen code/pull/19845)) Hooks gain persistent per hook disabling, sess",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: README: install one skill at a pinned commit (#1589)",
+      "url": "https://github.com/mattpocock/skills/commit/7dd7987c1ed67ba8703b93955830fc755546ec21",
+      "date": "2026-12-13T08:56:45Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
     {
       "title": "can1357/oh-my-pi v19.6.0",
       "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.6.0",
@@ -315,19 +380,6 @@
       ]
     },
     {
-      "title": "mattpocock/skills: tdd: mock drift anti-pattern (#1580)",
-      "url": "https://github.com/mattpocock/skills/commit/5bcbabacf49c8158152a05ce361e0b5b846dd888",
-      "date": "2026-12-11T12:10:06Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "can1357/oh-my-pi v19.5.0",
       "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.5.0",
       "date": "2026-12-11T11:23:29Z",
@@ -419,32 +471,6 @@
       ]
     },
     {
-      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.50",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.50",
-      "date": "2026-12-10T18:31:35Z",
-      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.29.9 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.8 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code Qwen Code Desktop v0.29.9",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.9",
-      "date": "2026-12-10T18:26:42Z",
-      "summary": "<! Release notes generated using configuration in .github/release.yml at ac1e0c8e26e91133d3c8bf8fa01ced7d8561c742 What's Changed fix(managed agent): chunk Hosted Hook inputs above 60 KiB within the 8 MiB budget by @doudouOUC in https://github.com/QwenLM/qwen code/pull/19393 feat(",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
       "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
       "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
       "date": "2026-12-10T17:56:49.000Z",
@@ -458,19 +484,6 @@
       ]
     },
     {
-      "title": "QwenLM/qwen-code Release v0.29.9",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.9",
-      "date": "2026-12-10T17:55:12Z",
-      "summary": "<! qwen release notes:v2 Highlights Web Shell now warns about low or critical disk space for the daemon data directory, local workspaces, and temp directory, checked every 30 seconds. ([ 19842](https://github.com/QwenLM/qwen code/pull/19842)) Sessions gain server owned recencyAt ",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
       "title": "New updates to SynthID Detector",
       "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
       "date": "2026-12-10T17:00:00.000Z",
@@ -481,19 +494,6 @@
       "tier": "official",
       "tags": [
         "google"
-      ]
-    },
-    {
-      "title": "mattpocock/skills: Revert #1577; out-of-scope entry for when docs land relative to code (#1578)",
-      "url": "https://github.com/mattpocock/skills/commit/de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
-      "date": "2026-12-10T09:15:58Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
       ]
     },
     {
@@ -708,7 +708,7 @@
       "title": "Ask HN: I'm burned out",
       "url": "https://news.ycombinator.com/item?id=50808749",
       "date": "2026-12-08T14:25:02Z",
-      "summary": "1161 points on Hacker News",
+      "summary": "1162 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -839,7 +839,7 @@
       "title": "I quit big tech to build with AI",
       "url": "https://drawsolve.com/blog/building-with-ai",
       "date": "2026-12-04T00:55:48Z",
-      "summary": "890 points on Hacker News",
+      "summary": "891 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
