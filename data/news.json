@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T21:45:17.939Z",
+  "generatedAt": "2026-12-14T14:16:57.602Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -17,7 +17,7 @@
       "id": "gh-gemini-cli",
       "name": "Gemini CLI releases",
       "ok": true,
-      "count": 2
+      "count": 1
     },
     {
       "id": "gh-qwen-code",
@@ -93,6 +93,32 @@
     }
   ],
   "items": [
+    {
+      "title": "can1357/oh-my-pi v19.6.1",
+      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.6.1",
+      "date": "2026-12-14T07:13:31Z",
+      "summary": "@oh my pi/pi agent core Fixed Fixed append only context syncing so requests no longer reuse stale conversation content and tool definitions are resent when their deferLoading or native settings change ([ 22811](https://github.com/can1357/oh my pi/pull/22811) by [@JustasMasiulis](",
+      "kind": "release",
+      "source": "omp releases",
+      "sourceId": "gh-omp",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "date": "2026-12-13T23:45:15.000Z",
+      "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML form",
+      "kind": "post",
+      "source": "Simon Willison",
+      "sourceId": "rss-simon",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
     {
       "title": "mattpocock/skills: setup-matt-pocock-skills: don't rename an agent-context CONTEXT.md; edit symlinks through their target (#1598)",
       "url": "https://github.com/mattpocock/skills/commit/dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf",
@@ -536,19 +562,6 @@
       ]
     },
     {
-      "title": "datasette-llama-server-mac 1.1.1a0",
-      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
-      "date": "2026-12-09T22:58:54.000Z",
-      "summary": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datasette Agent + llama-se",
-      "kind": "post",
-      "source": "Simon Willison",
-      "sourceId": "rss-simon",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "Try your Google AI Ultra plan in eligible coding agents",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
       "date": "2026-12-09T22:30:00.000Z",
@@ -708,7 +721,7 @@
       "title": "Ask HN: I'm burned out",
       "url": "https://news.ycombinator.com/item?id=50808749",
       "date": "2026-12-08T14:25:02Z",
-      "summary": "1162 points on Hacker News",
+      "summary": "1164 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -744,19 +757,6 @@
       ]
     },
     {
-      "title": "can1357/oh-my-pi v19.4.9",
-      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.9",
-      "date": "2026-12-08T03:24:50Z",
-      "summary": "@oh my pi/pi agent core Fixed Fixed an issue where background job completions and other notifications could be lost if a queued follow up failed to load just before the agent stopped ([ 22050](https://github.com/can1357/oh my pi/pull/22050) by [@jorgoose](https://github.com/jorgo",
-      "kind": "release",
-      "source": "omp releases",
-      "sourceId": "gh-omp",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "anthropics/claude-code v2.1.339",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
       "date": "2026-12-07T21:23:46Z",
@@ -770,23 +770,10 @@
       ]
     },
     {
-      "title": "google-gemini/gemini-cli Release v0.72.1",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1",
-      "date": "2026-12-07T09:17:40Z",
-      "summary": "What's Changed fix(patch): cherry pick d2d10b9 to release/v0.72.0 pr 30415 to patch version v0.72.0 and create version 0.72.1 by @gemini cli robot in https://github.com/google gemini/gemini cli/pull/30593 Full Changelog : https://github.com/google gemini/gemini cli/compare/v0.72.",
-      "kind": "release",
-      "source": "Gemini CLI releases",
-      "sourceId": "gh-gemini-cli",
-      "tier": "official",
-      "tags": [
-        "google"
-      ]
-    },
-    {
       "title": "Mistral Vibe: The coding agent for chonky codebases",
       "url": "https://mistral.ai/products/vibe/",
       "date": "2026-12-05T15:38:36Z",
-      "summary": "489 points on Hacker News",
+      "summary": "490 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
