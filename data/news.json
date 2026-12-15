@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T14:16:57.602Z",
+  "generatedAt": "2026-12-15T03:24:14.654Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -11,7 +11,7 @@
       "id": "gh-codex",
       "name": "Codex CLI releases",
       "ok": true,
-      "count": 5
+      "count": 4
     },
     {
       "id": "gh-gemini-cli",
@@ -94,6 +94,84 @@
   ],
   "items": [
     {
+      "title": "anthropics/claude-code v2.1.347",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "date": "2026-12-14T19:55:28Z",
+      "summary": "What's changed Added /eval builder (beta on paid Claude plans) to test /code review on your past pull requests and see if a REVIEW.md change helps Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press ct",
+      "kind": "release",
+      "source": "Claude Code releases",
+      "sourceId": "gh-claude-code",
+      "tier": "official",
+      "tags": [
+        "claude"
+      ]
+    },
+    {
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "date": "2026-12-14T18:00:00.000Z",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "kind": "post",
+      "source": "OpenAI News",
+      "sourceId": "rss-openai",
+      "tier": "official",
+      "tags": [
+        "openai"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: code-review: drop the 400-word cap on sub-agent reports (#1605)",
+      "url": "https://github.com/mattpocock/skills/commit/665a2d04a818b88e57e5f535f958794134857c25",
+      "date": "2026-12-14T16:37:26Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: improve-codebase-architecture: name the codebase-design skill, not a slash command (#1604)",
+      "url": "https://github.com/mattpocock/skills/commit/257dd28df846e3efef340922a6053963467a3d1f",
+      "date": "2026-12-14T16:37:01Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: teach: only cite URLs opened this session (#1603)",
+      "url": "https://github.com/mattpocock/skills/commit/6227b3e6ec195c38463dce2f11b1ad15a4c7d383",
+      "date": "2026-12-14T16:36:32Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: Remove the setup-pre-commit skill (#1602)",
+      "url": "https://github.com/mattpocock/skills/commit/1320975ca8826bf14b81e57e8368199f49b639f0",
+      "date": "2026-12-14T16:35:32Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
       "title": "can1357/oh-my-pi v19.6.1",
       "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.6.1",
       "date": "2026-12-14T07:13:31Z",
@@ -107,6 +185,45 @@
       ]
     },
     {
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "date": "2026-12-14T00:00:00.000Z",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "kind": "post",
+      "source": "OpenAI News",
+      "sourceId": "rss-openai",
+      "tier": "official",
+      "tags": [
+        "openai"
+      ]
+    },
+    {
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "date": "2026-12-14T00:00:00.000Z",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "kind": "post",
+      "source": "OpenAI News",
+      "sourceId": "rss-openai",
+      "tier": "official",
+      "tags": [
+        "openai"
+      ]
+    },
+    {
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "date": "2026-12-14T00:00:00.000Z",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "kind": "post",
+      "source": "OpenAI News",
+      "sourceId": "rss-openai",
+      "tier": "official",
+      "tags": [
+        "openai"
+      ]
+    },
+    {
       "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
       "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
       "date": "2026-12-13T23:45:15.000Z",
@@ -114,19 +231,6 @@
       "kind": "post",
       "source": "Simon Willison",
       "sourceId": "rss-simon",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "mattpocock/skills: setup-matt-pocock-skills: don't rename an agent-context CONTEXT.md; edit symlinks through their target (#1598)",
-      "url": "https://github.com/mattpocock/skills/commit/dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf",
-      "date": "2026-12-13T20:52:04Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
       "tier": "author",
       "tags": [
         "open"
@@ -172,19 +276,6 @@
       ]
     },
     {
-      "title": "mattpocock/skills: README: install one skill at a pinned commit (#1589)",
-      "url": "https://github.com/mattpocock/skills/commit/7dd7987c1ed67ba8703b93955830fc755546ec21",
-      "date": "2026-12-13T08:56:45Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "can1357/oh-my-pi v19.6.0",
       "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.6.0",
       "date": "2026-12-13T02:12:50Z",
@@ -221,19 +312,6 @@
       "tier": "official",
       "tags": [
         "tools"
-      ]
-    },
-    {
-      "title": "mattpocock/skills: wayfinder: add resolved decisions under the Decisions so far heading (#1585)",
-      "url": "https://github.com/mattpocock/skills/commit/8497ce434abe59d36dc159ef47d46b4f84912c4f",
-      "date": "2026-12-12T09:20:57Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
       ]
     },
     {
@@ -393,19 +471,6 @@
       ]
     },
     {
-      "title": "mattpocock/skills: Make AGENTS.md the instructions file, drop the CLAUDE.md symlink (#1583)",
-      "url": "https://github.com/mattpocock/skills/commit/26fa27ad68141638ee4bc87a99b37dbca79a13da",
-      "date": "2026-12-11T13:49:46Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "can1357/oh-my-pi v19.5.0",
       "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.5.0",
       "date": "2026-12-11T11:23:29Z",
@@ -436,19 +501,6 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.1",
       "date": "2026-12-11T04:46:14Z",
       "summary": "Changelog Full Changelog: https://github.com/openai/codex/compare/rust v0.176.0...rust v0.176.1",
-      "kind": "release",
-      "source": "Codex CLI releases",
-      "sourceId": "gh-codex",
-      "tier": "official",
-      "tags": [
-        "openai"
-      ]
-    },
-    {
-      "title": "openai/codex 0.177.0",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
-      "date": "2026-12-11T00:32:06Z",
-      "summary": "New Features Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete. ( 66558, 66567, 66589) Switch between conversations, side chats, and Command Center tasks while preserving live output and editor state. ( 66555, 66565, 66586, 66599) Use num",
       "kind": "release",
       "source": "Codex CLI releases",
       "sourceId": "gh-codex",
@@ -601,36 +653,10 @@
       ]
     },
     {
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "date": "2026-12-09T17:04:49.000Z",
-      "summary": "",
-      "kind": "post",
-      "source": "Hugging Face blog",
-      "sourceId": "rss-hf",
-      "tier": "official",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
       "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
       "date": "2026-12-09T16:00:00.000Z",
       "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "kind": "post",
-      "source": "OpenAI News",
-      "sourceId": "rss-openai",
-      "tier": "official",
-      "tags": [
-        "openai"
-      ]
-    },
-    {
-      "title": "How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "date": "2026-12-09T09:00:00.000Z",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
       "kind": "post",
       "source": "OpenAI News",
       "sourceId": "rss-openai",
@@ -679,19 +705,6 @@
       ]
     },
     {
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "date": "2026-12-08T18:00:00.000Z",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "kind": "post",
-      "source": "OpenAI News",
-      "sourceId": "rss-openai",
-      "tier": "official",
-      "tags": [
-        "openai"
-      ]
-    },
-    {
       "title": "Copilot Fusion",
       "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
       "date": "2026-12-08T17:50:55Z",
@@ -721,39 +734,13 @@
       "title": "Ask HN: I'm burned out",
       "url": "https://news.ycombinator.com/item?id=50808749",
       "date": "2026-12-08T14:25:02Z",
-      "summary": "1164 points on Hacker News",
+      "summary": "1167 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
       "tier": "lead",
       "tags": [
         "open"
-      ]
-    },
-    {
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "date": "2026-12-08T08:00:00.000Z",
-      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-      "kind": "post",
-      "source": "OpenAI News",
-      "sourceId": "rss-openai",
-      "tier": "official",
-      "tags": [
-        "openai"
-      ]
-    },
-    {
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "date": "2026-12-08T05:00:00.000Z",
-      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "kind": "post",
-      "source": "OpenAI News",
-      "sourceId": "rss-openai",
-      "tier": "official",
-      "tags": [
-        "openai"
       ]
     },
     {
@@ -780,19 +767,6 @@
       "tier": "lead",
       "tags": [
         "open"
-      ]
-    },
-    {
-      "title": "anthropics/claude-code v2.1.337",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
-      "date": "2026-12-04T19:25:32Z",
-      "summary": "What's changed Added overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key , a spinner for a running Progress , and clickable file paths in a mod's Markdown Added /plugin install <git address in the terminal: type or paste a git@ , https:// or owner/repo address to instal",
-      "kind": "release",
-      "source": "Claude Code releases",
-      "sourceId": "gh-claude-code",
-      "tier": "official",
-      "tags": [
-        "claude"
       ]
     },
     {
