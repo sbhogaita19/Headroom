@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T03:24:14.654Z",
+  "generatedAt": "2026-12-15T13:59:49.253Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -11,7 +11,7 @@
       "id": "gh-codex",
       "name": "Codex CLI releases",
       "ok": true,
-      "count": 4
+      "count": 2
     },
     {
       "id": "gh-gemini-cli",
@@ -94,6 +94,97 @@
   ],
   "items": [
     {
+      "title": "mattpocock/skills: Rename the chief-of-staff skill to ea (#1612)",
+      "url": "https://github.com/mattpocock/skills/commit/4cf254eb8ad1036500595515332f8b3030c25cce",
+      "date": "2026-12-15T12:10:43Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: out-of-scope: list #1386 under grilling question metadata (#1609)",
+      "url": "https://github.com/mattpocock/skills/commit/295a2de07ad67c3a37665d2784377a030dcffac4",
+      "date": "2026-12-15T09:21:24Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: implement: review all commits made in this session (#1608)",
+      "url": "https://github.com/mattpocock/skills/commit/830563b137a12139f022e76a3cdea95617620e44",
+      "date": "2026-12-15T09:12:27Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: out-of-scope: metadata on grilling questions (#1607)",
+      "url": "https://github.com/mattpocock/skills/commit/c3674cb29712e7ba0d9786212cf51b464bcad33e",
+      "date": "2026-12-15T09:11:32Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.53",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.53",
+      "date": "2026-12-15T05:54:20Z",
+      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.30.1 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.30.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code Qwen Code Desktop v0.30.1",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.1",
+      "date": "2026-12-15T05:53:45Z",
+      "summary": "<! Release notes generated using configuration in .github/release.yml at e893912bda0c4f6e48b91789255e1da5cf28116c What's Changed feat(managed agent): align approval mode capabilities and rejection details by @yiliang114 in https://github.com/QwenLM/qwen code/pull/20341 test(core)",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code Release v0.30.1",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.1",
+      "date": "2026-12-15T05:10:06Z",
+      "summary": "<! qwen release notes:v1 Highlights Managed Agent approval modes are now consistent across session creation, readback, and policy changes, with unsupported modes returning the available list. ([ 20341](https://github.com/QwenLM/qwen code/pull/20341), [ 20371](https://github.com/Q",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
       "title": "anthropics/claude-code v2.1.347",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
       "date": "2026-12-14T19:55:28Z",
@@ -117,58 +208,6 @@
       "tier": "official",
       "tags": [
         "openai"
-      ]
-    },
-    {
-      "title": "mattpocock/skills: code-review: drop the 400-word cap on sub-agent reports (#1605)",
-      "url": "https://github.com/mattpocock/skills/commit/665a2d04a818b88e57e5f535f958794134857c25",
-      "date": "2026-12-14T16:37:26Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "mattpocock/skills: improve-codebase-architecture: name the codebase-design skill, not a slash command (#1604)",
-      "url": "https://github.com/mattpocock/skills/commit/257dd28df846e3efef340922a6053963467a3d1f",
-      "date": "2026-12-14T16:37:01Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "mattpocock/skills: teach: only cite URLs opened this session (#1603)",
-      "url": "https://github.com/mattpocock/skills/commit/6227b3e6ec195c38463dce2f11b1ad15a4c7d383",
-      "date": "2026-12-14T16:36:32Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "mattpocock/skills: Remove the setup-pre-commit skill (#1602)",
-      "url": "https://github.com/mattpocock/skills/commit/1320975ca8826bf14b81e57e8368199f49b639f0",
-      "date": "2026-12-14T16:35:32Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
       ]
     },
     {
@@ -315,42 +354,16 @@
       ]
     },
     {
-      "title": "QwenLM/qwen-code Qwen Code Desktop v0.29.10",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.10",
-      "date": "2026-12-12T06:09:45Z",
-      "summary": "<! Release notes generated using configuration in .github/release.yml at 86ea6cbe6eae27867350a5a0c10bd837ba559d1e What's Changed test(managed agent): queue a message before checking the claim's Turn plan by @doudouOUC in https://github.com/QwenLM/qwen code/pull/19894 fix(managed ",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
+      "title": "Show HN: No Slop UI",
+      "url": "https://no-slop-ui.dev/",
+      "date": "2026-12-12T12:34:40Z",
+      "summary": "212 points on Hacker News",
+      "kind": "discussion",
+      "source": "Hacker News",
+      "sourceId": "hn-agents",
+      "tier": "lead",
       "tags": [
-        "qwen"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.51",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.51",
-      "date": "2026-12-12T05:56:50Z",
-      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.29.10 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.9 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bu",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code Release v0.29.10",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10",
-      "date": "2026-12-12T05:17:57Z",
-      "summary": "<! qwen release notes:v1 Highlights See the complete change list below. Breaking Changes No known breaking changes. Complete Change List Features Web Shell now lists active pull requests before merged or closed ones and promotes the newest active PR in summary badges across the s",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
+        "open"
       ]
     },
     {
@@ -481,32 +494,6 @@
       "tier": "author",
       "tags": [
         "open"
-      ]
-    },
-    {
-      "title": "openai/codex 0.177.1",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
-      "date": "2026-12-11T05:52:49Z",
-      "summary": "Changelog Full Changelog: https://github.com/openai/codex/compare/rust v0.177.0...rust v0.177.1",
-      "kind": "release",
-      "source": "Codex CLI releases",
-      "sourceId": "gh-codex",
-      "tier": "official",
-      "tags": [
-        "openai"
-      ]
-    },
-    {
-      "title": "openai/codex 0.176.1",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.1",
-      "date": "2026-12-11T04:46:14Z",
-      "summary": "Changelog Full Changelog: https://github.com/openai/codex/compare/rust v0.176.0...rust v0.176.1",
-      "kind": "release",
-      "source": "Codex CLI releases",
-      "sourceId": "gh-codex",
-      "tier": "official",
-      "tags": [
-        "openai"
       ]
     },
     {
@@ -846,19 +833,6 @@
       "tier": "official",
       "tags": [
         "claude",
-        "open"
-      ]
-    },
-    {
-      "title": "Show HN: A GUI for polishing the text your coding agent writes",
-      "url": "https://draftmux.raine.dev/",
-      "date": "2026-12-01T11:29:50Z",
-      "summary": "238 points on Hacker News",
-      "kind": "discussion",
-      "source": "Hacker News",
-      "sourceId": "hn-agents",
-      "tier": "lead",
-      "tags": [
         "open"
       ]
     },
