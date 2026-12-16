@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T13:59:49.253Z",
+  "generatedAt": "2026-12-16T08:38:05.833Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -11,7 +11,7 @@
       "id": "gh-codex",
       "name": "Codex CLI releases",
       "ok": true,
-      "count": 2
+      "count": 1
     },
     {
       "id": "gh-gemini-cli",
@@ -94,6 +94,292 @@
   ],
   "items": [
     {
+      "title": "mattpocock/skills: setup-matt-pocock-skills: remove the symlink line (#1616)",
+      "url": "https://github.com/mattpocock/skills/commit/0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "date": "2026-12-16T08:07:20Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "On-demand secret scanning expands to VS Code Chat",
+      "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+      "date": "2026-12-16T02:12:13.000Z",
+      "summary": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in… The post On-demand secret scanning expands to VS Code Chat appeared first on Th",
+      "kind": "post",
+      "source": "GitHub Changelog",
+      "sourceId": "rss-ghchangelog",
+      "tier": "official",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "date": "2026-12-15T23:54:07.000Z",
+      "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed co",
+      "kind": "post",
+      "source": "Simon Willison",
+      "sourceId": "rss-simon",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+      "date": "2026-12-15T22:58:14.000Z",
+      "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
+      "kind": "post",
+      "source": "Simon Willison",
+      "sourceId": "rss-simon",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "datasette-agent-sandbox 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+      "date": "2026-12-15T22:50:58.000Z",
+      "summary": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
+      "kind": "post",
+      "source": "Simon Willison",
+      "sourceId": "rss-simon",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "openai/codex 0.178.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
+      "date": "2026-12-15T22:13:51Z",
+      "summary": "New Features New chats default to GPT 6.3 Astra for eligible consumer and business accounts with no model configured. Choose Try in this thread to switch without changing your saved default. ( 67276, 67370, 67380) In supported chats, run /goal on its own, then send your task. Use",
+      "kind": "release",
+      "source": "Codex CLI releases",
+      "sourceId": "gh-codex",
+      "tier": "official",
+      "tags": [
+        "openai"
+      ]
+    },
+    {
+      "title": "GitHub Copilot models deprecated on December 14, 2026",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+      "date": "2026-12-15T21:59:30.000Z",
+      "summary": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku… The post GitHub Copilot models deprecated on December 14, 2026 appeared first on",
+      "kind": "post",
+      "source": "GitHub Changelog",
+      "sourceId": "rss-ghchangelog",
+      "tier": "official",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+      "date": "2026-12-15T21:31:11.000Z",
+      "summary": "Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot. The post Kimi K3.1 Pro is now available in GitHub Copilot appeared first on The GitHub Blog .",
+      "kind": "post",
+      "source": "GitHub Changelog",
+      "sourceId": "rss-ghchangelog",
+      "tier": "official",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "title": "google-gemini/gemini-cli Release v0.74.0",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0",
+      "date": "2026-12-15T21:16:30Z",
+      "summary": "What's Changed fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in https://github.com/google gemini/gemini cli/pull/30415 refactor(docker): ship bundled CLI on clean multi stage Node 22 runtime by @DavidAPierce in https://github.com/google g",
+      "kind": "release",
+      "source": "Gemini CLI releases",
+      "sourceId": "gh-gemini-cli",
+      "tier": "official",
+      "tags": [
+        "google"
+      ]
+    },
+    {
+      "title": "can1357/oh-my-pi v19.7.0",
+      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.7.0",
+      "date": "2026-12-15T20:31:17Z",
+      "summary": "@oh my pi/pi agent core Breaking Changes Removed AppendOnlyContextManager and InheritedToolDescriptions . Use Agent.commitWireTools() to pin the tool definitions sent to model providers. Added Added WireTools to manage the tool definitions sent with model requests. Use the Agent ",
+      "kind": "release",
+      "source": "omp releases",
+      "sourceId": "gh-omp",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.55",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.55",
+      "date": "2026-12-15T20:26:20Z",
+      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.30.3 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.30.2 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "anthropics/claude-code v2.1.348",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+      "date": "2026-12-15T20:07:02Z",
+      "summary": "What's changed Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image Added keys to select text and open links in fullscreen mode: Shift+Left at an empty prompt shows a cursor to select from, and Ct",
+      "kind": "release",
+      "source": "Claude Code releases",
+      "sourceId": "gh-claude-code",
+      "tier": "official",
+      "tags": [
+        "claude"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code Release v0.30.3",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.3",
+      "date": "2026-12-15T19:20:46Z",
+      "summary": "<! qwen release notes:v2 Highlights Session PR detail cards gain Update branch and Dismiss requested changes actions, plus single PR refresh in the conversation header PR entry. ([ 20346](https://github.com/QwenLM/qwen code/pull/20346)) Sessions auto compact once and retry the pe",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "date": "2026-12-15T18:00:00.000Z",
+      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "kind": "post",
+      "source": "Google AI blog",
+      "sourceId": "rss-google",
+      "tier": "official",
+      "tags": [
+        "google"
+      ]
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "date": "2026-12-15T17:30:00.000Z",
+      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "kind": "post",
+      "source": "Google AI blog",
+      "sourceId": "rss-google",
+      "tier": "official",
+      "tags": [
+        "google"
+      ]
+    },
+    {
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "date": "2026-12-15T15:47:52.000Z",
+      "summary": "",
+      "kind": "post",
+      "source": "Hugging Face blog",
+      "sourceId": "rss-hf",
+      "tier": "official",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "GitHub Copilot now supports computer use in cloud sessions",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+      "date": "2026-12-15T15:42:40.000Z",
+      "summary": "You can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine. The post GitHub Copilot now supports computer use in cloud sessions appeared first on The GitHub Blog .",
+      "kind": "post",
+      "source": "GitHub Changelog",
+      "sourceId": "rss-ghchangelog",
+      "tier": "official",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "title": "Pull request artifacts are now in public preview",
+      "url": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/",
+      "date": "2026-12-15T15:42:40.000Z",
+      "summary": "Pull requests now have an Artifacts tab, a dedicated place for people, apps, and agents to attach analysis, demos, and other kinds of interactive evidence about a change. Pull request artifacts are n… The post Pull request artifacts are now in public preview appeared first on The",
+      "kind": "post",
+      "source": "GitHub Changelog",
+      "sourceId": "rss-ghchangelog",
+      "tier": "official",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "title": "Agent Merge in the cloud adds review fixes and easier rollout",
+      "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
+      "date": "2026-12-15T15:42:40.000Z",
+      "summary": "With Agent Merge, Copilot watches your pull request and automatically fixes blockers that stand in the way of merging, so pull requests merge more quickly. Agent Merge is available in the cloud, and… The post Agent Merge in the cloud adds review fixes and easier rollout appeared ",
+      "kind": "post",
+      "source": "GitHub Changelog",
+      "sourceId": "rss-ghchangelog",
+      "tier": "official",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "title": "Ask HN: How do I stop getting dumber",
+      "url": "https://news.ycombinator.com/item?id=50906074",
+      "date": "2026-12-15T15:26:14Z",
+      "summary": "608 points on Hacker News",
+      "kind": "discussion",
+      "source": "Hacker News",
+      "sourceId": "hn-agents",
+      "tier": "lead",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.54",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.54",
+      "date": "2026-12-15T15:20:00Z",
+      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.30.2 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.30.1 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code Release v0.30.2",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.2",
+      "date": "2026-12-15T14:28:08Z",
+      "summary": "<! qwen release notes:v2 Highlights Goal verifier feedback is retained until the continuation carrying it reaches the model, so rejected completions keep their reason. ([ 20597](https://github.com/QwenLM/qwen code/pull/20597)) Adds a one click Care Mode preset with high contrast ",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
       "title": "mattpocock/skills: Rename the chief-of-staff skill to ea (#1612)",
       "url": "https://github.com/mattpocock/skills/commit/4cf254eb8ad1036500595515332f8b3030c25cce",
       "date": "2026-12-15T12:10:43Z",
@@ -133,16 +419,29 @@
       ]
     },
     {
-      "title": "mattpocock/skills: out-of-scope: metadata on grilling questions (#1607)",
-      "url": "https://github.com/mattpocock/skills/commit/c3674cb29712e7ba0d9786212cf51b464bcad33e",
-      "date": "2026-12-15T09:11:32Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "date": "2026-12-15T08:00:00.000Z",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "kind": "post",
+      "source": "OpenAI News",
+      "sourceId": "rss-openai",
+      "tier": "official",
       "tags": [
-        "open"
+        "openai"
+      ]
+    },
+    {
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "date": "2026-12-15T06:00:00.000Z",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "kind": "post",
+      "source": "OpenAI News",
+      "sourceId": "rss-openai",
+      "tier": "official",
+      "tags": [
+        "openai"
       ]
     },
     {
@@ -150,19 +449,6 @@
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.53",
       "date": "2026-12-15T05:54:20Z",
       "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.30.1 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.30.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code Qwen Code Desktop v0.30.1",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.1",
-      "date": "2026-12-15T05:53:45Z",
-      "summary": "<! Release notes generated using configuration in .github/release.yml at e893912bda0c4f6e48b91789255e1da5cf28116c What's Changed feat(managed agent): align approval mode capabilities and rejection details by @yiliang114 in https://github.com/QwenLM/qwen code/pull/20341 test(core)",
       "kind": "release",
       "source": "Qwen Code releases",
       "sourceId": "gh-qwen-code",
@@ -224,10 +510,10 @@
       ]
     },
     {
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "date": "2026-12-14T00:00:00.000Z",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
       "kind": "post",
       "source": "OpenAI News",
       "sourceId": "rss-openai",
@@ -250,10 +536,10 @@
       ]
     },
     {
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
       "date": "2026-12-14T00:00:00.000Z",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "kind": "post",
       "source": "OpenAI News",
       "sourceId": "rss-openai",
@@ -276,45 +562,6 @@
       ]
     },
     {
-      "title": "QwenLM/qwen-code Qwen Code Desktop v0.30.0",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.0",
-      "date": "2026-12-13T20:01:25Z",
-      "summary": "<! Release notes generated using configuration in .github/release.yml at 3f562bcce7ecc95052c95df5db58cab09c91e7fb What's Changed test: retry web shell smoke boots and pin the in band retraction assertion by @yiliang114 in https://github.com/QwenLM/qwen code/pull/20061 ci(release)",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.52",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.52",
-      "date": "2026-12-13T19:42:07Z",
-      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.30.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.10 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bu",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code Release v0.30.0",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0",
-      "date": "2026-12-13T18:52:48Z",
-      "summary": "<! qwen release notes:v1 Highlights Web Shell sidebar rename adds an on demand AI title generation button that fills the draft for review without overwriting existing titles. ([ 19845](https://github.com/QwenLM/qwen code/pull/19845)) Hooks gain persistent per hook disabling, sess",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
       "title": "can1357/oh-my-pi v19.6.0",
       "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.6.0",
       "date": "2026-12-13T02:12:50Z",
@@ -325,71 +572,6 @@
       "tier": "author",
       "tags": [
         "open"
-      ]
-    },
-    {
-      "title": "openai/codex 0.177.4",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
-      "date": "2026-12-12T21:59:07Z",
-      "summary": "Changelog Full Changelog: https://github.com/openai/codex/compare/rust v0.177.3...rust v0.177.4",
-      "kind": "release",
-      "source": "Codex CLI releases",
-      "sourceId": "gh-codex",
-      "tier": "official",
-      "tags": [
-        "openai"
-      ]
-    },
-    {
-      "title": "Decision models in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
-      "date": "2026-12-12T20:14:56.000Z",
-      "summary": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog .",
-      "kind": "post",
-      "source": "GitHub Changelog",
-      "sourceId": "rss-ghchangelog",
-      "tier": "official",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "title": "Show HN: No Slop UI",
-      "url": "https://no-slop-ui.dev/",
-      "date": "2026-12-12T12:34:40Z",
-      "summary": "212 points on Hacker News",
-      "kind": "discussion",
-      "source": "Hacker News",
-      "sourceId": "hn-agents",
-      "tier": "lead",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "GPT-6.3 Astra in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
-      "date": "2026-12-12T00:36:06.000Z",
-      "summary": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra sol… The post GPT-6.3 Astra in GitHub Copilot appeared first on The GitHub Blog .",
-      "kind": "post",
-      "source": "GitHub Changelog",
-      "sourceId": "rss-ghchangelog",
-      "tier": "official",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "title": "Improvements to GitHub Copilot usage reporting",
-      "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
-      "date": "2026-12-12T00:11:13.000Z",
-      "summary": "We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once. You may see lower cloud agent co… The post Improvements to GitHub Copilot usage reporting appeared first on The G",
-      "kind": "post",
-      "source": "GitHub Changelog",
-      "sourceId": "rss-ghchangelog",
-      "tier": "official",
-      "tags": [
-        "tools"
       ]
     },
     {
@@ -406,36 +588,10 @@
       ]
     },
     {
-      "title": "openai/codex 0.177.3",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
-      "date": "2026-12-11T23:26:08Z",
-      "summary": "New Features GPT 6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. ( 67276) Bug Fixes Hide unsupported Persistent reasoning options on Bedrock and Vertex AI, and Fast mode on Vertex AI. ( 67276) Changelog Full Chang",
-      "kind": "release",
-      "source": "Codex CLI releases",
-      "sourceId": "gh-codex",
-      "tier": "official",
-      "tags": [
-        "openai"
-      ]
-    },
-    {
       "title": "GPT-6.3 Astra",
       "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
       "date": "2026-12-11T22:30:41.000Z",
       "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per tas",
-      "kind": "post",
-      "source": "Simon Willison",
-      "sourceId": "rss-simon",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "datasette-graphql 3.2a0",
-      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
-      "date": "2026-12-11T21:16:05.000Z",
-      "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
       "kind": "post",
       "source": "Simon Willison",
       "sourceId": "rss-simon",
@@ -455,19 +611,6 @@
       "tier": "official",
       "tags": [
         "claude"
-      ]
-    },
-    {
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "date": "2026-12-11T19:00:00.000Z",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "kind": "post",
-      "source": "OpenAI News",
-      "sourceId": "rss-openai",
-      "tier": "official",
-      "tags": [
-        "openai"
       ]
     },
     {
@@ -510,45 +653,6 @@
       ]
     },
     {
-      "title": "Programmatic tool calling in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
-      "date": "2026-12-10T19:34:24.000Z",
-      "summary": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK, available in public preview. The post Programmatic tool calling in GitHub Copilot appeared first on The GitHub Blog .",
-      "kind": "post",
-      "source": "GitHub Changelog",
-      "sourceId": "rss-ghchangelog",
-      "tier": "official",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "title": "Issue artifacts are now generally available",
-      "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
-      "date": "2026-12-10T18:37:50.000Z",
-      "summary": "Issue artifacts are now generally available, giving you a place to attach agent-generated outputs and other important context directly to an issue. By keeping plans, research, links, and visualizatio… The post Issue artifacts are now generally available appeared first on The GitH",
-      "kind": "post",
-      "source": "GitHub Changelog",
-      "sourceId": "rss-ghchangelog",
-      "tier": "official",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
-      "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
-      "date": "2026-12-10T17:56:49.000Z",
-      "summary": "GitHub Desktop 4.0 is here, with two big changes to how you commit: each account gets its own commit identity, and GitHub Copilot groups your changes into focused commits for you. The post GitHub Desktop 4.0: Copilot-assisted and per-account commits appeared first on The GitHub B",
-      "kind": "post",
-      "source": "GitHub Changelog",
-      "sourceId": "rss-ghchangelog",
-      "tier": "official",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
       "title": "New updates to SynthID Detector",
       "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
       "date": "2026-12-10T17:00:00.000Z",
@@ -562,19 +666,6 @@
       ]
     },
     {
-      "title": "Quoting Claude Model 4",
-      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
-      "date": "2026-12-10T07:35:15.000Z",
-      "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I'II switch to Gaberil, a language nobody else can read, and",
-      "kind": "post",
-      "source": "Simon Willison",
-      "sourceId": "rss-simon",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "can1357/oh-my-pi v19.4.11",
       "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.11",
       "date": "2026-12-10T06:21:57Z",
@@ -582,19 +673,6 @@
       "kind": "release",
       "source": "omp releases",
       "sourceId": "gh-omp",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-      "date": "2026-12-09T23:56:27.000Z",
-      "summary": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Ag",
-      "kind": "post",
-      "source": "Simon Willison",
-      "sourceId": "rss-simon",
       "tier": "author",
       "tags": [
         "open"
@@ -614,19 +692,6 @@
       ]
     },
     {
-      "title": "can1357/oh-my-pi v19.4.10",
-      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.4.10",
-      "date": "2026-12-09T20:41:51Z",
-      "summary": "@oh my pi/pi agent core Added Set ShakeConfig.thinkingSavings to let context reduction drop whole assistant thinking blocks rather than compact them. ProgressiveShakePlan.thinkingBlocksDropped reports how many blocks were dropped. Fixed Agent turns now report errorInternal when a",
-      "kind": "release",
-      "source": "omp releases",
-      "sourceId": "gh-omp",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "anthropics/claude-code v2.1.341",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
       "date": "2026-12-09T20:25:55Z",
@@ -640,19 +705,6 @@
       ]
     },
     {
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "date": "2026-12-09T16:00:00.000Z",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "kind": "post",
-      "source": "OpenAI News",
-      "sourceId": "rss-openai",
-      "tier": "official",
-      "tags": [
-        "openai"
-      ]
-    },
-    {
       "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
       "url": "https://huggingface.co/blog/recall-eval",
       "date": "2026-12-09T00:00:00.000Z",
@@ -663,19 +715,6 @@
       "tier": "official",
       "tags": [
         "open"
-      ]
-    },
-    {
-      "title": "google-gemini/gemini-cli Release v0.73.0",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0",
-      "date": "2026-12-08T22:45:44Z",
-      "summary": "What's Changed Changelog for v0.71.0 by @gemini cli robot in https://github.com/google gemini/gemini cli/pull/30426 chore(release): bump version to 0.73.0 nightly.20261123.gaafdfdfb5 by @gemini cli robot in https://github.com/google gemini/gemini cli/pull/30428 fix(core): quote I",
-      "kind": "release",
-      "source": "Gemini CLI releases",
-      "sourceId": "gh-gemini-cli",
-      "tier": "official",
-      "tags": [
-        "google"
       ]
     },
     {
@@ -721,26 +760,13 @@
       "title": "Ask HN: I'm burned out",
       "url": "https://news.ycombinator.com/item?id=50808749",
       "date": "2026-12-08T14:25:02Z",
-      "summary": "1167 points on Hacker News",
+      "summary": "1169 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
       "tier": "lead",
       "tags": [
         "open"
-      ]
-    },
-    {
-      "title": "anthropics/claude-code v2.1.339",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
-      "date": "2026-12-07T21:23:46Z",
-      "summary": "What's changed Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy Added a \"don't ask again\" cho",
-      "kind": "release",
-      "source": "Claude Code releases",
-      "sourceId": "gh-claude-code",
-      "tier": "official",
-      "tags": [
-        "claude"
       ]
     },
     {
@@ -810,19 +836,6 @@
       ]
     },
     {
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "date": "2026-12-03T14:00:00.000Z",
-      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-      "kind": "post",
-      "source": "Google AI blog",
-      "sourceId": "rss-google",
-      "tier": "official",
-      "tags": [
-        "google"
-      ]
-    },
-    {
       "title": "anthropics/skills: Update claude-api skill: Claude Fable 5.2, API version 2026-10-21, and new guides (#2327)",
       "url": "https://github.com/anthropics/skills/commit/6e83444ffacecd38b93d1be8381967de84a427f6",
       "date": "2026-12-01T23:11:23Z",
@@ -834,19 +847,6 @@
       "tags": [
         "claude",
         "open"
-      ]
-    },
-    {
-      "title": "How agents are reshaping software engineering",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "date": "2026-11-30T17:00:00.000Z",
-      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-      "kind": "post",
-      "source": "Google AI blog",
-      "sourceId": "rss-google",
-      "tier": "official",
-      "tags": [
-        "google"
       ]
     },
     {
