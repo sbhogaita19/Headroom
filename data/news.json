@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:14:33.185Z",
+  "generatedAt": "2026-12-17T22:09:28.481Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -17,7 +17,7 @@
       "id": "gh-gemini-cli",
       "name": "Gemini CLI releases",
       "ok": true,
-      "count": 1
+      "count": 2
     },
     {
       "id": "gh-qwen-code",
@@ -71,7 +71,7 @@
       "id": "rss-ghchangelog",
       "name": "GitHub Changelog",
       "ok": true,
-      "count": 5
+      "count": 6
     },
     {
       "id": "rss-hf",
@@ -93,6 +93,84 @@
     }
   ],
   "items": [
+    {
+      "title": "List GitHub Code Quality findings with the GitHub MCP server",
+      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
+      "date": "2026-12-17T21:38:38.000Z",
+      "summary": "The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first. The post List GitHub Code Quality findings with the GitHub MCP server appeared fi",
+      "kind": "post",
+      "source": "GitHub Changelog",
+      "sourceId": "rss-ghchangelog",
+      "tier": "official",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "title": "google-gemini/gemini-cli Release v0.74.1",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1",
+      "date": "2026-12-17T20:49:21Z",
+      "summary": "What's Changed fix(patch): cherry pick 34a994f to release/v0.74.0 pr 30864 to patch version v0.74.0 and create version 0.74.1 by @gemini cli robot in https://github.com/google gemini/gemini cli/pull/30908 Full Changelog : https://github.com/google gemini/gemini cli/compare/v0.74.",
+      "kind": "release",
+      "source": "Gemini CLI releases",
+      "sourceId": "gh-gemini-cli",
+      "tier": "official",
+      "tags": [
+        "google"
+      ]
+    },
+    {
+      "title": "anthropics/claude-code v2.1.352",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "date": "2026-12-17T18:35:15Z",
+      "summary": "What's changed Added /code review stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With comment , each finding goes to its own branch's pull request Added support in settings files for deny and ask rules on one parameter of an MCP t",
+      "kind": "release",
+      "source": "Claude Code releases",
+      "sourceId": "gh-claude-code",
+      "tier": "official",
+      "tags": [
+        "claude"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.57",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.57",
+      "date": "2026-12-17T18:34:01Z",
+      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.30.6 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.30.5 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "Customize GitHub Copilot in the cloud with dotfiles",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+      "date": "2026-12-17T17:45:23.000Z",
+      "summary": "You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi… The post Customize GitHub Copilot in the cloud with dotfiles appeared first on ",
+      "kind": "post",
+      "source": "GitHub Changelog",
+      "sourceId": "rss-ghchangelog",
+      "tier": "official",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code Release v0.30.6",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6",
+      "date": "2026-12-17T17:30:16Z",
+      "summary": "<! qwen release notes:v2 Highlights Clicking or tapping the context usage ring toggles a pinned popover with View details and View snapshot actions; desktop hover still shows a preview. ([ 20565](https://github.com/QwenLM/qwen code/pull/20565)) Settings → Context now shows contex",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
     {
       "title": "mattpocock/skills: wayfinder: a map isn't done until Not yet specified is empty (#1621)",
       "url": "https://github.com/mattpocock/skills/commit/61703f8f71d668e40369940cc95e0d758d02e67b",
@@ -169,6 +247,19 @@
       "tier": "official",
       "tags": [
         "tools"
+      ]
+    },
+    {
+      "title": "datasette-enrichments-re2 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+      "date": "2026-12-17T01:02:01.000Z",
+      "summary": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edits, and uses my new r",
+      "kind": "post",
+      "source": "Simon Willison",
+      "sourceId": "rss-simon",
+      "tier": "author",
+      "tags": [
+        "open"
       ]
     },
     {
@@ -315,19 +406,6 @@
       ]
     },
     {
-      "title": "On-demand secret scanning expands to VS Code Chat",
-      "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
-      "date": "2026-12-16T02:12:13.000Z",
-      "summary": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in… The post On-demand secret scanning expands to VS Code Chat appeared first on Th",
-      "kind": "post",
-      "source": "GitHub Changelog",
-      "sourceId": "rss-ghchangelog",
-      "tier": "official",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
       "title": "How Deutsche Telekom turns conversation into connection",
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "date": "2026-12-16T00:00:00.000Z",
@@ -358,19 +436,6 @@
       "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
       "date": "2026-12-15T22:58:14.000Z",
       "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
-      "kind": "post",
-      "source": "Simon Willison",
-      "sourceId": "rss-simon",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "datasette-agent-sandbox 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
-      "date": "2026-12-15T22:50:58.000Z",
-      "summary": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
       "kind": "post",
       "source": "Simon Willison",
       "sourceId": "rss-simon",
@@ -416,19 +481,6 @@
       "tier": "author",
       "tags": [
         "open"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.55",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.55",
-      "date": "2026-12-15T20:26:20Z",
-      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.30.3 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.30.2 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
       ]
     },
     {
@@ -500,7 +552,7 @@
       "title": "Ask HN: How do I stop getting dumber",
       "url": "https://news.ycombinator.com/item?id=50906074",
       "date": "2026-12-15T15:26:14Z",
-      "summary": "666 points on Hacker News",
+      "summary": "668 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -562,19 +614,6 @@
       ]
     },
     {
-      "title": "QwenLM/qwen-code Release v0.30.1",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.1",
-      "date": "2026-12-15T05:10:06Z",
-      "summary": "<! qwen release notes:v1 Highlights Managed Agent approval modes are now consistent across session creation, readback, and policy changes, with unsupported modes returning the available list. ([ 20341](https://github.com/QwenLM/qwen code/pull/20341), [ 20371](https://github.com/Q",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
       "title": "anthropics/claude-code v2.1.347",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
       "date": "2026-12-14T19:55:28Z",
@@ -614,10 +653,10 @@
       ]
     },
     {
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
       "date": "2026-12-14T00:00:00.000Z",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "kind": "post",
       "source": "OpenAI News",
       "sourceId": "rss-openai",
@@ -637,19 +676,6 @@
       "tier": "author",
       "tags": [
         "open"
-      ]
-    },
-    {
-      "title": "anthropics/claude-code v2.1.346",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
-      "date": "2026-12-11T19:54:56Z",
-      "summary": "What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude plugin uninstall and /plugin when a plugin's saved options or secrets may not have been deleted, with wha",
-      "kind": "release",
-      "source": "Claude Code releases",
-      "sourceId": "gh-claude-code",
-      "tier": "official",
-      "tags": [
-        "claude"
       ]
     },
     {
