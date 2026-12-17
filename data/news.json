@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T05:58:09.546Z",
+  "generatedAt": "2026-12-17T13:14:33.185Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -94,6 +94,32 @@
   ],
   "items": [
     {
+      "title": "mattpocock/skills: wayfinder: a map isn't done until Not yet specified is empty (#1621)",
+      "url": "https://github.com/mattpocock/skills/commit/61703f8f71d668e40369940cc95e0d758d02e67b",
+      "date": "2026-12-17T09:23:43Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: wayfinder: research tickets always block a grilling ticket (#1620)",
+      "url": "https://github.com/mattpocock/skills/commit/58a9c78923dc201690c7e39e61d7bde3f393cb5c",
+      "date": "2026-12-17T09:19:54Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
       "title": "can1357/oh-my-pi v19.7.1",
       "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.7.1",
       "date": "2026-12-17T05:31:50Z",
@@ -143,6 +169,19 @@
       "tier": "official",
       "tags": [
         "tools"
+      ]
+    },
+    {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "date": "2026-12-17T00:00:00.000Z",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "kind": "post",
+      "source": "OpenAI News",
+      "sourceId": "rss-openai",
+      "tier": "official",
+      "tags": [
+        "openai"
       ]
     },
     {
@@ -461,7 +500,7 @@
       "title": "Ask HN: How do I stop getting dumber",
       "url": "https://news.ycombinator.com/item?id=50906074",
       "date": "2026-12-15T15:26:14Z",
-      "summary": "663 points on Hacker News",
+      "summary": "666 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -487,32 +526,6 @@
       "title": "mattpocock/skills: Rename the chief-of-staff skill to ea (#1612)",
       "url": "https://github.com/mattpocock/skills/commit/4cf254eb8ad1036500595515332f8b3030c25cce",
       "date": "2026-12-15T12:10:43Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "mattpocock/skills: out-of-scope: list #1386 under grilling question metadata (#1609)",
-      "url": "https://github.com/mattpocock/skills/commit/295a2de07ad67c3a37665d2784377a030dcffac4",
-      "date": "2026-12-15T09:21:24Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "mattpocock/skills: implement: review all commits made in this session (#1608)",
-      "url": "https://github.com/mattpocock/skills/commit/830563b137a12139f022e76a3cdea95617620e44",
-      "date": "2026-12-15T09:12:27Z",
       "summary": "",
       "kind": "commit",
       "source": "mattpocock/skills commits",
@@ -601,23 +614,10 @@
       ]
     },
     {
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
       "date": "2026-12-14T00:00:00.000Z",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "kind": "post",
-      "source": "OpenAI News",
-      "sourceId": "rss-openai",
-      "tier": "official",
-      "tags": [
-        "openai"
-      ]
-    },
-    {
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "date": "2026-12-14T00:00:00.000Z",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
       "kind": "post",
       "source": "OpenAI News",
       "sourceId": "rss-openai",
