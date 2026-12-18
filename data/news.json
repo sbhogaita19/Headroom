@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:29:09.530Z",
+  "generatedAt": "2026-12-18T12:53:09.748Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -93,6 +93,32 @@
     }
   ],
   "items": [
+    {
+      "title": "llm-openai-via-codex 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "date": "2026-12-18T07:10:13.000Z",
+      "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
+      "kind": "post",
+      "source": "Simon Willison",
+      "sourceId": "rss-simon",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "can1357/oh-my-pi v19.8.2",
+      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.2",
+      "date": "2026-12-18T06:43:42Z",
+      "summary": "@oh my pi/pi ai Added Check Spotlight access through the auth gateway with GET /v1/spotlight without running a ranking. Changed Malformed DeepSeek tool calls now appear as failed calls that name the tool, rather than prompting a retry. When StreamOptions.textToolCalls is disabled",
+      "kind": "release",
+      "source": "omp releases",
+      "sourceId": "gh-omp",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
     {
       "title": "can1357/oh-my-pi v19.8.1",
       "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.1",
@@ -471,19 +497,6 @@
       ]
     },
     {
-      "title": "datasette-agent-sandbox-sprites 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-      "date": "2026-12-15T22:58:14.000Z",
-      "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
-      "kind": "post",
-      "source": "Simon Willison",
-      "sourceId": "rss-simon",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "openai/codex 0.178.0",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
       "date": "2026-12-15T22:13:51Z",
@@ -705,23 +718,10 @@
       ]
     },
     {
-      "title": "can1357/oh-my-pi v19.6.0",
-      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.6.0",
-      "date": "2026-12-13T02:12:50Z",
-      "summary": "@oh my pi/pi agent core Added ThinkingLevel.Persistent selects long running reasoning on models that offer it. Fixed Shake no longer rewrites tool call arguments with placeholders or compacted excerpts, which models copied into new calls; an oversized call input is reclaimed by c",
-      "kind": "release",
-      "source": "omp releases",
-      "sourceId": "gh-omp",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "Show HN: No Slop UI",
       "url": "https://no-slop-ui.dev/",
       "date": "2026-12-12T12:34:40Z",
-      "summary": "220 points on Hacker News",
+      "summary": "221 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
