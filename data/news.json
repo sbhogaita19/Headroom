@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T22:09:28.481Z",
+  "generatedAt": "2026-12-18T05:29:09.530Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -11,7 +11,7 @@
       "id": "gh-codex",
       "name": "Codex CLI releases",
       "ok": true,
-      "count": 1
+      "count": 2
     },
     {
       "id": "gh-gemini-cli",
@@ -93,6 +93,71 @@
     }
   ],
   "items": [
+    {
+      "title": "can1357/oh-my-pi v19.8.1",
+      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.1",
+      "date": "2026-12-18T02:39:10Z",
+      "summary": "@oh my pi/pi ai Fixed xAI compatible models quarantine tools whose object typed root still carries an object branch anyOf / oneOf , instead of failing the whole turn with HTTP 400 ([ 23277](https://github.com/can1357/oh my pi/issues/23277), [ 23308](https://github.com/can1357/oh ",
+      "kind": "release",
+      "source": "omp releases",
+      "sourceId": "gh-omp",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "Corrected VS Code agent counts in Copilot usage metrics",
+      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+      "date": "2026-12-18T00:58:37.000Z",
+      "summary": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has. The post Corrected VS Code agent counts in Copilot usage metrics appeared first on The GitHub ",
+      "kind": "post",
+      "source": "GitHub Changelog",
+      "sourceId": "rss-ghchangelog",
+      "tier": "official",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "title": "GitHub Copilot app versions now available in the usage metrics API",
+      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+      "date": "2026-12-18T00:46:43.000Z",
+      "summary": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports. The post GitHub Copilot app versions now available in the usage metrics API appeared first on The GitHub Blog .",
+      "kind": "post",
+      "source": "GitHub Changelog",
+      "sourceId": "rss-ghchangelog",
+      "tier": "official",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "title": "can1357/oh-my-pi v19.8.0",
+      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.0",
+      "date": "2026-12-17T23:54:58Z",
+      "summary": "@oh my pi/pi ai Added Added the stencil systemone API for Stencil Cloud judgments at /v1/systemone , with image inputs sent as OpenRouter media parts. Chat Completions now supports WAV and MP3 attachments from prompts and tool results when the model accepts audio. Added omp pass ",
+      "kind": "release",
+      "source": "omp releases",
+      "sourceId": "gh-omp",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "openai/codex 0.179.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+      "date": "2026-12-17T22:51:58Z",
+      "summary": "New Features Press Ctrl+X then o to hide both sidebars and focus on the conversation without losing your draft. ( 68006) Use Vim style motions to copy transcript text and press Enter to open links in select mode. ( 67780, 67667) Pin Cloud tasks in the agents overview, with device",
+      "kind": "release",
+      "source": "Codex CLI releases",
+      "sourceId": "gh-codex",
+      "tier": "official",
+      "tags": [
+        "openai"
+      ]
+    },
     {
       "title": "List GitHub Code Quality findings with the GitHub MCP server",
       "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
@@ -341,19 +406,6 @@
       ]
     },
     {
-      "title": "Assign code scanning alerts to agentic autofix via REST API",
-      "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
-      "date": "2026-12-16T19:42:21.000Z",
-      "summary": "You can now use the GitHub REST API to assign up to 25 GitHub code scanning alerts from the same repository to a single agentic autofix session. This lets you automate the same workflow as selecting… The post Assign code scanning alerts to agentic autofix via REST API appeared fi",
-      "kind": "post",
-      "source": "GitHub Changelog",
-      "sourceId": "rss-ghchangelog",
-      "tier": "official",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
       "title": "anthropics/claude-code v2.1.349",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
       "date": "2026-12-16T18:15:07Z",
@@ -364,19 +416,6 @@
       "tier": "official",
       "tags": [
         "claude"
-      ]
-    },
-    {
-      "title": "MCP Apps in the GitHub Copilot app",
-      "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
-      "date": "2026-12-16T16:50:08.000Z",
-      "summary": "You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview. The post MCP Apps in the GitHub Copilot app appeared first on The GitHub Blog .",
-      "kind": "post",
-      "source": "GitHub Changelog",
-      "sourceId": "rss-ghchangelog",
-      "tier": "official",
-      "tags": [
-        "tools"
       ]
     },
     {
@@ -552,7 +591,7 @@
       "title": "Ask HN: How do I stop getting dumber",
       "url": "https://news.ycombinator.com/item?id=50906074",
       "date": "2026-12-15T15:26:14Z",
-      "summary": "668 points on Hacker News",
+      "summary": "671 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -679,27 +718,14 @@
       ]
     },
     {
-      "title": "can1357/oh-my-pi v19.5.1",
-      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.5.1",
-      "date": "2026-12-11T18:01:07Z",
-      "summary": "@oh my pi/pi agent core Added onTurnEnd hooks now receive a continuesTurn flag that indicates whether the next request resumes the current turn or starts a new one ([ 22363](https://github.com/can1357/oh my pi/pull/22363) by [@sjawhar](https://github.com/sjawhar)). Fixed When a w",
-      "kind": "release",
-      "source": "omp releases",
-      "sourceId": "gh-omp",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "can1357/oh-my-pi v19.5.0",
-      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.5.0",
-      "date": "2026-12-11T11:23:29Z",
-      "summary": "@oh my pi/pi agent core Added Agent.continue() now accepts firstRequestEffort to override the configured effort for the first inference request only. Subsequent tool rounds still use the configured effort. Fixed Improved Shake planning performance in long sessions by skipping old",
-      "kind": "release",
-      "source": "omp releases",
-      "sourceId": "gh-omp",
-      "tier": "author",
+      "title": "Show HN: No Slop UI",
+      "url": "https://no-slop-ui.dev/",
+      "date": "2026-12-12T12:34:40Z",
+      "summary": "220 points on Hacker News",
+      "kind": "discussion",
+      "source": "Hacker News",
+      "sourceId": "hn-agents",
+      "tier": "lead",
       "tags": [
         "open"
       ]
@@ -773,7 +799,7 @@
       "title": "Ask HN: I'm burned out",
       "url": "https://news.ycombinator.com/item?id=50808749",
       "date": "2026-12-08T14:25:02Z",
-      "summary": "1170 points on Hacker News",
+      "summary": "1171 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -814,19 +840,6 @@
       "url": "https://github.com/weavon/weavon",
       "date": "2026-12-04T16:03:19Z",
       "summary": "351 points on Hacker News",
-      "kind": "discussion",
-      "source": "Hacker News",
-      "sourceId": "hn-agents",
-      "tier": "lead",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "I quit big tech to build with AI",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "date": "2026-12-04T00:55:48Z",
-      "summary": "891 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
