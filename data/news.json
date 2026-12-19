@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T22:03:28.658Z",
+  "generatedAt": "2026-12-19T05:19:36.073Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -11,7 +11,7 @@
       "id": "gh-codex",
       "name": "Codex CLI releases",
       "ok": true,
-      "count": 2
+      "count": 1
     },
     {
       "id": "gh-gemini-cli",
@@ -93,6 +93,19 @@
     }
   ],
   "items": [
+    {
+      "title": "can1357/oh-my-pi v19.8.3",
+      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.3",
+      "date": "2026-12-19T04:58:26Z",
+      "summary": "@oh my pi/pi agent core Fixed Fixed compaction cutting at or counting context excluded messages, and allowed $ Python executions to start retained turns ([ 23370](https://github.com/can1357/oh my pi/pull/23370) by [@eggpeat](https://github.com/eggpeat)) Fixed the README quick sta",
+      "kind": "release",
+      "source": "omp releases",
+      "sourceId": "gh-omp",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
     {
       "title": "anthropics/claude-code v2.1.353",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
@@ -260,6 +273,32 @@
       "tier": "official",
       "tags": [
         "tools"
+      ]
+    },
+    {
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "date": "2026-12-18T00:00:00.000Z",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "kind": "post",
+      "source": "OpenAI News",
+      "sourceId": "rss-openai",
+      "tier": "official",
+      "tags": [
+        "openai"
+      ]
+    },
+    {
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "date": "2026-12-18T00:00:00.000Z",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "kind": "post",
+      "source": "OpenAI News",
+      "sourceId": "rss-openai",
+      "tier": "official",
+      "tags": [
+        "openai"
       ]
     },
     {
@@ -575,19 +614,6 @@
       ]
     },
     {
-      "title": "openai/codex 0.178.0",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
-      "date": "2026-12-15T22:13:51Z",
-      "summary": "New Features New chats default to GPT 6.3 Astra for eligible consumer and business accounts with no model configured. Choose Try in this thread to switch without changing your saved default. ( 67276, 67370, 67380) In supported chats, run /goal on its own, then send your task. Use",
-      "kind": "release",
-      "source": "Codex CLI releases",
-      "sourceId": "gh-codex",
-      "tier": "official",
-      "tags": [
-        "openai"
-      ]
-    },
-    {
       "title": "google-gemini/gemini-cli Release v0.74.0",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0",
       "date": "2026-12-15T21:16:30Z",
@@ -705,32 +731,6 @@
       ]
     },
     {
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "date": "2026-12-15T08:00:00.000Z",
-      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "kind": "post",
-      "source": "OpenAI News",
-      "sourceId": "rss-openai",
-      "tier": "official",
-      "tags": [
-        "openai"
-      ]
-    },
-    {
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "date": "2026-12-15T06:00:00.000Z",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "kind": "post",
-      "source": "OpenAI News",
-      "sourceId": "rss-openai",
-      "tier": "official",
-      "tags": [
-        "openai"
-      ]
-    },
-    {
       "title": "Brazil's Nubank will provide an MCP server for AI agents",
       "url": "https://nu-mcp.nubank.com.br/?lang=en",
       "date": "2026-12-15T01:24:02Z",
@@ -739,19 +739,6 @@
       "source": "Hacker News",
       "sourceId": "hn-agents",
       "tier": "lead",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "can1357/oh-my-pi v19.6.1",
-      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.6.1",
-      "date": "2026-12-14T07:13:31Z",
-      "summary": "@oh my pi/pi agent core Fixed Fixed append only context syncing so requests no longer reuse stale conversation content and tool definitions are resent when their deferLoading or native settings change ([ 22811](https://github.com/can1357/oh my pi/pull/22811) by [@JustasMasiulis](",
-      "kind": "release",
-      "source": "omp releases",
-      "sourceId": "gh-omp",
-      "tier": "author",
       "tags": [
         "open"
       ]
