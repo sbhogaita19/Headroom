@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:19:36.073Z",
+  "generatedAt": "2026-12-19T12:18:31.412Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -93,6 +93,32 @@
     }
   ],
   "items": [
+    {
+      "title": "mattpocock/skills: GitLab template: glab mr note create (#1629)",
+      "url": "https://github.com/mattpocock/skills/commit/6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+      "date": "2026-12-19T08:54:59Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "can1357/oh-my-pi v19.8.4",
+      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.4",
+      "date": "2026-12-19T07:21:12Z",
+      "summary": "@oh my pi/pi coding agent Changed Pastes over the new paste.autoFileThreshold setting (2000 lines by default; 0 disables) now save straight to a local:// file instead of opening the large paste menu. Fixed edit no longer adds stray blank lines when blank rows end a replacement, s",
+      "kind": "release",
+      "source": "omp releases",
+      "sourceId": "gh-omp",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
     {
       "title": "can1357/oh-my-pi v19.8.3",
       "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.3",
@@ -575,19 +601,6 @@
       ]
     },
     {
-      "title": "mattpocock/skills: setup-matt-pocock-skills: remove the symlink line (#1616)",
-      "url": "https://github.com/mattpocock/skills/commit/0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
-      "date": "2026-12-16T08:07:20Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "How Deutsche Telekom turns conversation into connection",
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "date": "2026-12-16T00:00:00.000Z",
@@ -624,19 +637,6 @@
       "tier": "official",
       "tags": [
         "google"
-      ]
-    },
-    {
-      "title": "can1357/oh-my-pi v19.7.0",
-      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.7.0",
-      "date": "2026-12-15T20:31:17Z",
-      "summary": "@oh my pi/pi agent core Breaking Changes Removed AppendOnlyContextManager and InheritedToolDescriptions . Use Agent.commitWireTools() to pin the tool definitions sent to model providers. Added Added WireTools to manage the tool definitions sent with model requests. Use the Agent ",
-      "kind": "release",
-      "source": "omp releases",
-      "sourceId": "gh-omp",
-      "tier": "author",
-      "tags": [
-        "open"
       ]
     },
     {
@@ -708,7 +708,7 @@
       "title": "Ask HN: How do I stop getting dumber",
       "url": "https://news.ycombinator.com/item?id=50906074",
       "date": "2026-12-15T15:26:14Z",
-      "summary": "678 points on Hacker News",
+      "summary": "679 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -812,7 +812,7 @@
       "title": "Ask HN: I'm burned out",
       "url": "https://news.ycombinator.com/item?id=50808749",
       "date": "2026-12-08T14:25:02Z",
-      "summary": "1171 points on Hacker News",
+      "summary": "1172 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
