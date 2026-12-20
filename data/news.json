@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T21:24:25.389Z",
+  "generatedAt": "2026-12-20T05:09:02.088Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -93,6 +93,71 @@
     }
   ],
   "items": [
+    {
+      "title": "can1357/oh-my-pi v19.8.6",
+      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.6",
+      "date": "2026-12-20T03:48:12Z",
+      "summary": "@oh my pi/pi agent core Added AgentTelemetryConfig.userId and AgentTelemetryConfig.sessionId stamp every span with the semconv user.id and session.id ; session.id defaults to the conversation, so a host can keep subagent and advisor spans in the root session. Attribute resolvers ",
+      "kind": "release",
+      "source": "omp releases",
+      "sourceId": "gh-omp",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code Qwen Code Desktop v0.30.8",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.8",
+      "date": "2026-12-20T00:37:24Z",
+      "summary": "<! Release notes generated using configuration in .github/release.yml at da24bb77176dd79904ab256829dacef7684ef1a2 What's Changed fix(managed agent): settle historical external bindings safely by @yiliang114 in https://github.com/QwenLM/qwen code/pull/18023 fix(managed agent): adm",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.58",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.58",
+      "date": "2026-12-20T00:09:15Z",
+      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.30.8 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.30.6 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code Release v0.30.8",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8",
+      "date": "2026-12-19T23:28:41Z",
+      "summary": "<! qwen release notes:v1 Known Issues [!WARNING] 0.30.8 is missing the Managed runtime release assets. Running qwen serve managed on this version cannot download qwen managed agent server 0.30.8.jar (both mirrors return HTTP 403/404). The runtime release workflow failed before pu",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "date": "2026-12-19T21:53:24.000Z",
+      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants",
+      "kind": "post",
+      "source": "Simon Willison",
+      "sourceId": "rss-simon",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
     {
       "title": "mattpocock/skills: GitLab template: glab mr note create (#1629)",
       "url": "https://github.com/mattpocock/skills/commit/6634aff3416b6cd9cc6ac825ab68349096ff35eb",
@@ -458,32 +523,6 @@
       ]
     },
     {
-      "title": "can1357/oh-my-pi v19.7.1",
-      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.7.1",
-      "date": "2026-12-17T05:31:50Z",
-      "summary": "@oh my pi/pi ai Added Added the xiaomi tts speech API for Xiaomi MiMo text to speech ([ 22940](https://github.com/can1357/oh my pi/pull/22940) by [@Golden0Voyager](https://github.com/Golden0Voyager)). Antigravity CLI now checks daily for saved conversations that have been idle fo",
-      "kind": "release",
-      "source": "omp releases",
-      "sourceId": "gh-omp",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.56",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.56",
-      "date": "2026-12-17T01:54:14Z",
-      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.30.5 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.30.3 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
       "title": "QwenLM/qwen-code Release v0.30.5",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.5",
       "date": "2026-12-17T01:19:53Z",
@@ -627,19 +666,6 @@
       ]
     },
     {
-      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-      "date": "2026-12-15T23:54:07.000Z",
-      "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed co",
-      "kind": "post",
-      "source": "Simon Willison",
-      "sourceId": "rss-simon",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "google-gemini/gemini-cli Release v0.74.0",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0",
       "date": "2026-12-15T21:16:30Z",
@@ -663,19 +689,6 @@
       "tier": "official",
       "tags": [
         "claude"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code Release v0.30.3",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.3",
-      "date": "2026-12-15T19:20:46Z",
-      "summary": "<! qwen release notes:v2 Highlights Session PR detail cards gain Update branch and Dismiss requested changes actions, plus single PR refresh in the conversation header PR entry. ([ 20346](https://github.com/QwenLM/qwen code/pull/20346)) Sessions auto compact once and retry the pe",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
       ]
     },
     {
@@ -728,19 +741,6 @@
       "tier": "lead",
       "tags": [
         "open"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code Release v0.30.2",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.2",
-      "date": "2026-12-15T14:28:08Z",
-      "summary": "<! qwen release notes:v2 Highlights Goal verifier feedback is retained until the continuation carrying it reaches the model, so rejected completions keep their reason. ([ 20597](https://github.com/QwenLM/qwen code/pull/20597)) Adds a one click Care Mode preset with high contrast ",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
       ]
     },
     {
