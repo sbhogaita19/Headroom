@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:26:19.053Z",
+  "generatedAt": "2026-12-20T21:40:25.596Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -93,6 +93,45 @@
     }
   ],
   "items": [
+    {
+      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.59",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.59",
+      "date": "2026-12-20T21:26:18Z",
+      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.30.9 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.30.8 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code Qwen Code Desktop v0.30.9",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.9",
+      "date": "2026-12-20T21:16:18Z",
+      "summary": "<! Release notes generated using configuration in .github/release.yml at 07cb75e1f5f832789a375628bdbe96a836738a66 What's Changed fix(serve): dedupe incomplete history report by workspace by @he yufeng in https://github.com/QwenLM/qwen code/pull/21362 fix(cli): run JavaScript work",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code Release v0.30.9",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9",
+      "date": "2026-12-20T18:54:24Z",
+      "summary": "<! qwen release notes:v1 Highlights AOT installs now run JavaScript workers with the bundled interpreter, keep CLI relaunches on the compiled app, and report a missing interpreter instead of recursing. ([ 21495](https://github.com/QwenLM/qwen code/pull/21495)) qwen serve now supp",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
     {
       "title": "can1357/oh-my-pi v19.8.6",
       "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.6",
@@ -471,32 +510,6 @@
       ]
     },
     {
-      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.57",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.57",
-      "date": "2026-12-17T18:34:01Z",
-      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.30.6 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.30.5 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code Release v0.30.6",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6",
-      "date": "2026-12-17T17:30:16Z",
-      "summary": "<! qwen release notes:v2 Highlights Clicking or tapping the context usage ring toggles a pinned popover with View details and View snapshot actions; desktop hover still shows a preview. ([ 20565](https://github.com/QwenLM/qwen code/pull/20565)) Settings → Context now shows contex",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
       "title": "mattpocock/skills: wayfinder: a map isn't done until Not yet specified is empty (#1621)",
       "url": "https://github.com/mattpocock/skills/commit/61703f8f71d668e40369940cc95e0d758d02e67b",
       "date": "2026-12-17T09:23:43Z",
@@ -520,19 +533,6 @@
       "tier": "author",
       "tags": [
         "open"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code Release v0.30.5",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.5",
-      "date": "2026-12-17T01:19:53Z",
-      "summary": "<! qwen release notes:v1 Highlights Web Shell now opens pull requests in an in app detail view with changed files and CI status, plus Merge, Auto merge, and Draft PR support. ([ 20625](https://github.com/QwenLM/qwen code/pull/20625), [ 20790](https://github.com/QwenLM/qwen code/p",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
       ]
     },
     {
@@ -643,7 +643,7 @@
       "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
       "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
       "date": "2026-12-16T09:15:56Z",
-      "summary": "115 points on Hacker News",
+      "summary": "116 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
