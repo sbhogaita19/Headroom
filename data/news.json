@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T05:09:02.088Z",
+  "generatedAt": "2026-12-20T12:26:19.053Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -734,7 +734,7 @@
       "title": "Ask HN: How do I stop getting dumber",
       "url": "https://news.ycombinator.com/item?id=50906074",
       "date": "2026-12-15T15:26:14Z",
-      "summary": "681 points on Hacker News",
+      "summary": "682 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -760,7 +760,7 @@
       "title": "Show HN: No Slop UI",
       "url": "https://no-slop-ui.dev/",
       "date": "2026-12-12T12:34:40Z",
-      "summary": "221 points on Hacker News",
+      "summary": "222 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
