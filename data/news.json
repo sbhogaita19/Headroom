@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:46:18.381Z",
+  "generatedAt": "2026-12-21T15:32:46.536Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -93,6 +93,32 @@
     }
   ],
   "items": [
+    {
+      "title": "GPT-Ada is now in private preview for GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+      "date": "2026-12-21T14:43:59.000Z",
+      "summary": "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers. The post GPT-Ada is now in private preview for GitHub Copilot appeared first on The GitHub Blog .",
+      "kind": "post",
+      "source": "GitHub Changelog",
+      "sourceId": "rss-ghchangelog",
+      "tier": "official",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "date": "2026-12-21T06:00:00.000Z",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "kind": "post",
+      "source": "OpenAI News",
+      "sourceId": "rss-openai",
+      "tier": "official",
+      "tags": [
+        "openai"
+      ]
+    },
     {
       "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.59",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.59",
@@ -471,19 +497,6 @@
       ]
     },
     {
-      "title": "List GitHub Code Quality findings with the GitHub MCP server",
-      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
-      "date": "2026-12-17T21:38:38.000Z",
-      "summary": "The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first. The post List GitHub Code Quality findings with the GitHub MCP server appeared fi",
-      "kind": "post",
-      "source": "GitHub Changelog",
-      "sourceId": "rss-ghchangelog",
-      "tier": "official",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
       "title": "google-gemini/gemini-cli Release v0.74.1",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1",
       "date": "2026-12-17T20:49:21Z",
@@ -653,19 +666,6 @@
       ]
     },
     {
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "date": "2026-12-16T00:00:00.000Z",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "kind": "post",
-      "source": "OpenAI News",
-      "sourceId": "rss-openai",
-      "tier": "official",
-      "tags": [
-        "openai"
-      ]
-    },
-    {
       "title": "google-gemini/gemini-cli Release v0.74.0",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0",
       "date": "2026-12-15T21:16:30Z",
@@ -734,7 +734,7 @@
       "title": "Ask HN: How do I stop getting dumber",
       "url": "https://news.ycombinator.com/item?id=50906074",
       "date": "2026-12-15T15:26:14Z",
-      "summary": "682 points on Hacker News",
+      "summary": "683 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -760,7 +760,7 @@
       "title": "Show HN: No Slop UI",
       "url": "https://no-slop-ui.dev/",
       "date": "2026-12-12T12:34:40Z",
-      "summary": "222 points on Hacker News",
+      "summary": "223 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
