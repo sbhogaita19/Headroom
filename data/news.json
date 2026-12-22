@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T16:44:44.157Z",
+  "generatedAt": "2026-12-22T00:41:36.780Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -11,7 +11,7 @@
       "id": "gh-codex",
       "name": "Codex CLI releases",
       "ok": true,
-      "count": 1
+      "count": 0
     },
     {
       "id": "gh-gemini-cli",
@@ -71,7 +71,7 @@
       "id": "rss-ghchangelog",
       "name": "GitHub Changelog",
       "ok": true,
-      "count": 6
+      "count": 5
     },
     {
       "id": "rss-hf",
@@ -94,6 +94,136 @@
   ],
   "items": [
     {
+      "title": "Quoting Artificial Analysis",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "date": "2026-12-21T23:59:32.000Z",
+      "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previo",
+      "kind": "post",
+      "source": "Simon Willison",
+      "sourceId": "rss-simon",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "date": "2026-12-21T23:47:39.000Z",
+      "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free ",
+      "kind": "post",
+      "source": "Simon Willison",
+      "sourceId": "rss-simon",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+      "date": "2026-12-21T22:00:36.000Z",
+      "summary": "Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot. The post Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot appeared first on The GitHub Blog .",
+      "kind": "post",
+      "source": "GitHub Changelog",
+      "sourceId": "rss-ghchangelog",
+      "tier": "official",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "title": "can1357/oh-my-pi v19.8.8",
+      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.8",
+      "date": "2026-12-21T21:53:00Z",
+      "summary": "@oh my pi/pi agent core Fixed Anthropic server compaction at xhigh or max effort now leaves enough output room for the longer summaries Claude Opus 5.6 writes, so they are no longer cut off or missing @oh my pi/pi ai Fixed Claude Opus 5.6 and Sonnet 5.6 replies that end with sche",
+      "kind": "release",
+      "source": "omp releases",
+      "sourceId": "gh-omp",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "can1357/oh-my-pi v19.8.7",
+      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.7",
+      "date": "2026-12-21T20:40:42Z",
+      "summary": "@oh my pi/pi agent core Breaking Changes Agents can now start without a model, and Agent.setModel(undefined) clears the current model. Callers must handle undefined when reading AgentState.model , or use Agent.requireModel() to get the model or throw a No model configured error (",
+      "kind": "release",
+      "source": "omp releases",
+      "sourceId": "gh-omp",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "anthropics/claude-code v2.1.354",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "date": "2026-12-21T19:35:06Z",
+      "summary": "What's changed Added Claude Opus 5.6 ( claude opus 5 6 ), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok Added Claude Sonnet 5.6 ( claude sonnet 5 6 ), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok Cha",
+      "kind": "release",
+      "source": "Claude Code releases",
+      "sourceId": "gh-claude-code",
+      "tier": "official",
+      "tags": [
+        "claude"
+      ]
+    },
+    {
+      "title": "Ask HN: So, where is all the improvement?",
+      "url": "https://news.ycombinator.com/item?id=50993690",
+      "date": "2026-12-21T17:27:26Z",
+      "summary": "286 points on Hacker News",
+      "kind": "discussion",
+      "source": "Hacker News",
+      "sourceId": "hn-agents",
+      "tier": "lead",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "date": "2026-12-21T17:08:49.000Z",
+      "summary": "",
+      "kind": "post",
+      "source": "Hugging Face blog",
+      "sourceId": "rss-hf",
+      "tier": "official",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "date": "2026-12-21T16:00:00.000Z",
+      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "kind": "post",
+      "source": "Google AI blog",
+      "sourceId": "rss-google",
+      "tier": "official",
+      "tags": [
+        "google"
+      ]
+    },
+    {
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "date": "2026-12-21T15:50:02Z",
+      "summary": "266 points on Hacker News",
+      "kind": "discussion",
+      "source": "Hacker News",
+      "sourceId": "hn-agents",
+      "tier": "lead",
+      "tags": [
+        "open"
+      ]
+    },
+    {
       "title": "GPT-Ada is now in private preview for GitHub Copilot",
       "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
       "date": "2026-12-21T14:43:59.000Z",
@@ -111,6 +241,19 @@
       "url": "https://openai.com/index/gpt-ada-physics",
       "date": "2026-12-21T06:00:00.000Z",
       "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "kind": "post",
+      "source": "OpenAI News",
+      "sourceId": "rss-openai",
+      "tier": "official",
+      "tags": [
+        "openai"
+      ]
+    },
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "date": "2026-12-21T00:00:00.000Z",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
       "kind": "post",
       "source": "OpenAI News",
       "sourceId": "rss-openai",
@@ -393,49 +536,10 @@
       ]
     },
     {
-      "title": "can1357/oh-my-pi v19.8.1",
-      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.1",
-      "date": "2026-12-18T02:39:10Z",
-      "summary": "@oh my pi/pi ai Fixed xAI compatible models quarantine tools whose object typed root still carries an object branch anyOf / oneOf , instead of failing the whole turn with HTTP 400 ([ 23277](https://github.com/can1357/oh my pi/issues/23277), [ 23308](https://github.com/can1357/oh ",
-      "kind": "release",
-      "source": "omp releases",
-      "sourceId": "gh-omp",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "Corrected VS Code agent counts in Copilot usage metrics",
-      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
-      "date": "2026-12-18T00:58:37.000Z",
-      "summary": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has. The post Corrected VS Code agent counts in Copilot usage metrics appeared first on The GitHub ",
-      "kind": "post",
-      "source": "GitHub Changelog",
-      "sourceId": "rss-ghchangelog",
-      "tier": "official",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "title": "GitHub Copilot app versions now available in the usage metrics API",
-      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
-      "date": "2026-12-18T00:46:43.000Z",
-      "summary": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports. The post GitHub Copilot app versions now available in the usage metrics API appeared first on The GitHub Blog .",
-      "kind": "post",
-      "source": "GitHub Changelog",
-      "sourceId": "rss-ghchangelog",
-      "tier": "official",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
       "date": "2026-12-18T00:00:00.000Z",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "kind": "post",
       "source": "OpenAI News",
       "sourceId": "rss-openai",
@@ -445,10 +549,10 @@
       ]
     },
     {
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "date": "2026-12-18T00:00:00.000Z",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
       "kind": "post",
       "source": "OpenAI News",
       "sourceId": "rss-openai",
@@ -468,32 +572,6 @@
       "tier": "official",
       "tags": [
         "open"
-      ]
-    },
-    {
-      "title": "can1357/oh-my-pi v19.8.0",
-      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.0",
-      "date": "2026-12-17T23:54:58Z",
-      "summary": "@oh my pi/pi ai Added Added the stencil systemone API for Stencil Cloud judgments at /v1/systemone , with image inputs sent as OpenRouter media parts. Chat Completions now supports WAV and MP3 attachments from prompts and tool results when the model accepts audio. Added omp pass ",
-      "kind": "release",
-      "source": "omp releases",
-      "sourceId": "gh-omp",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "openai/codex 0.179.0",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
-      "date": "2026-12-17T22:51:58Z",
-      "summary": "New Features Press Ctrl+X then o to hide both sidebars and focus on the conversation without losing your draft. ( 68006) Use Vim style motions to copy transcript text and press Enter to open links in select mode. ( 67780, 67667) Pin Cloud tasks in the agents overview, with device",
-      "kind": "release",
-      "source": "Codex CLI releases",
-      "sourceId": "gh-codex",
-      "tier": "official",
-      "tags": [
-        "openai"
       ]
     },
     {
@@ -562,16 +640,16 @@
       ]
     },
     {
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "date": "2026-12-17T00:00:00.000Z",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "date": "2026-12-16T23:54:15.000Z",
+      "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now ",
       "kind": "post",
-      "source": "OpenAI News",
-      "sourceId": "rss-openai",
-      "tier": "official",
+      "source": "Simon Willison",
+      "sourceId": "rss-simon",
+      "tier": "author",
       "tags": [
-        "openai"
+        "open"
       ]
     },
     {
@@ -585,32 +663,6 @@
       "tier": "official",
       "tags": [
         "claude"
-      ]
-    },
-    {
-      "title": "datasette-enrichments 0.7a0",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-      "date": "2026-12-16T22:37:40.000Z",
-      "summary": "Release: datasette-enrichments 0.7a0 Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding. This new release of the base plugin upgrades enrichments for Datas",
-      "kind": "post",
-      "source": "Simon Willison",
-      "sourceId": "rss-simon",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "xkcd 3338: Internet Friends",
-      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
-      "date": "2026-12-16T22:17:40.000Z",
-      "summary": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
-      "kind": "post",
-      "source": "Simon Willison",
-      "sourceId": "rss-simon",
-      "tier": "author",
-      "tags": [
-        "open"
       ]
     },
     {
@@ -653,19 +705,6 @@
       ]
     },
     {
-      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
-      "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
-      "date": "2026-12-16T09:15:56Z",
-      "summary": "116 points on Hacker News",
-      "kind": "discussion",
-      "source": "Hacker News",
-      "sourceId": "hn-agents",
-      "tier": "lead",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "google-gemini/gemini-cli Release v0.74.0",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0",
       "date": "2026-12-15T21:16:30Z",
@@ -676,19 +715,6 @@
       "tier": "official",
       "tags": [
         "google"
-      ]
-    },
-    {
-      "title": "anthropics/claude-code v2.1.348",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
-      "date": "2026-12-15T20:07:02Z",
-      "summary": "What's changed Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image Added keys to select text and open links in fullscreen mode: Shift+Left at an empty prompt shows a cursor to select from, and Ct",
-      "kind": "release",
-      "source": "Claude Code releases",
-      "sourceId": "gh-claude-code",
-      "tier": "official",
-      "tags": [
-        "claude"
       ]
     },
     {
@@ -744,19 +770,6 @@
       ]
     },
     {
-      "title": "Brazil's Nubank will provide an MCP server for AI agents",
-      "url": "https://nu-mcp.nubank.com.br/?lang=en",
-      "date": "2026-12-15T01:24:02Z",
-      "summary": "133 points on Hacker News",
-      "kind": "discussion",
-      "source": "Hacker News",
-      "sourceId": "hn-agents",
-      "tier": "lead",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "Show HN: No Slop UI",
       "url": "https://no-slop-ui.dev/",
       "date": "2026-12-12T12:34:40Z",
@@ -774,19 +787,6 @@
       "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
       "date": "2026-12-10T17:00:00.000Z",
       "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-      "kind": "post",
-      "source": "Google AI blog",
-      "sourceId": "rss-google",
-      "tier": "official",
-      "tags": [
-        "google"
-      ]
-    },
-    {
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "date": "2026-12-09T22:30:00.000Z",
-      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
       "kind": "post",
       "source": "Google AI blog",
       "sourceId": "rss-google",
@@ -879,19 +879,6 @@
       "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
       "url": "https://huggingface.co/blog/training-swarms",
       "date": "2026-11-26T00:00:00.000Z",
-      "summary": "",
-      "kind": "post",
-      "source": "Hugging Face blog",
-      "sourceId": "rss-hf",
-      "tier": "official",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "How to build and maintain an agentic evaluation",
-      "url": "https://huggingface.co/blog/agentic-evals",
-      "date": "2026-11-23T00:00:00.000Z",
       "summary": "",
       "kind": "post",
       "source": "Hugging Face blog",
