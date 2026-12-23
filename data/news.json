@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T06:06:50.196Z",
+  "generatedAt": "2026-12-23T13:54:49.470Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -93,6 +93,32 @@
     }
   ],
   "items": [
+    {
+      "title": "mattpocock/skills: domain-modeling: qualify generic nouns (#1642)",
+      "url": "https://github.com/mattpocock/skills/commit/9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280",
+      "date": "2026-12-23T12:04:23Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "Quoting Boris Cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "date": "2026-12-23T10:29:47.000Z",
+      "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code",
+      "kind": "post",
+      "source": "Simon Willison",
+      "sourceId": "rss-simon",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
     {
       "title": "anthropics/claude-code v2.1.357",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
@@ -215,7 +241,7 @@
       "title": "Ask HN: Where did you move to from Claude Code",
       "url": "https://news.ycombinator.com/item?id=51002896",
       "date": "2026-12-22T07:21:28Z",
-      "summary": "1308 points on Hacker News",
+      "summary": "1334 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -397,7 +423,7 @@
       "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
       "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
       "date": "2026-12-21T15:50:02Z",
-      "summary": "332 points on Hacker News",
+      "summary": "333 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -628,19 +654,6 @@
       ]
     },
     {
-      "title": "llm-openai-via-codex 0.1a1",
-      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-      "date": "2026-12-18T07:10:13.000Z",
-      "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
-      "kind": "post",
-      "source": "Simon Willison",
-      "sourceId": "rss-simon",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "From better models to faster inference with Etched",
       "url": "https://openai.com/index/faster-inference-with-etched",
       "date": "2026-12-18T00:00:00.000Z",
@@ -696,19 +709,6 @@
       "title": "mattpocock/skills: wayfinder: a map isn't done until Not yet specified is empty (#1621)",
       "url": "https://github.com/mattpocock/skills/commit/61703f8f71d668e40369940cc95e0d758d02e67b",
       "date": "2026-12-17T09:23:43Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "mattpocock/skills: wayfinder: research tickets always block a grilling ticket (#1620)",
-      "url": "https://github.com/mattpocock/skills/commit/58a9c78923dc201690c7e39e61d7bde3f393cb5c",
-      "date": "2026-12-17T09:19:54Z",
       "summary": "",
       "kind": "commit",
       "source": "mattpocock/skills commits",
@@ -813,7 +813,7 @@
       "title": "Show HN: No Slop UI",
       "url": "https://no-slop-ui.dev/",
       "date": "2026-12-12T12:34:40Z",
-      "summary": "223 points on Hacker News",
+      "summary": "224 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
