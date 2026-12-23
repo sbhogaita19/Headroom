@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:54:49.470Z",
+  "generatedAt": "2026-12-23T23:03:06.527Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -71,7 +71,7 @@
       "id": "rss-ghchangelog",
       "name": "GitHub Changelog",
       "ok": true,
-      "count": 4
+      "count": 3
     },
     {
       "id": "rss-hf",
@@ -93,6 +93,32 @@
     }
   ],
   "items": [
+    {
+      "title": "can1357/oh-my-pi v19.8.12",
+      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.12",
+      "date": "2026-12-23T16:37:22Z",
+      "summary": "@oh my pi/pi agent core Breaking Changes Agents now ignore dialect and dialectResolver , and refuse tool calls the model writes as text, unless textToolCalls is true . It can also be a function that decides per model. Changed ShakeConfig.thinkingSavings can return undefined to ke",
+      "kind": "release",
+      "source": "omp releases",
+      "sourceId": "gh-omp",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: docs: add internal aihero.dev links to 6 skill docs (#1643)",
+      "url": "https://github.com/mattpocock/skills/commit/688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "date": "2026-12-23T14:30:31Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
     {
       "title": "mattpocock/skills: domain-modeling: qualify generic nouns (#1642)",
       "url": "https://github.com/mattpocock/skills/commit/9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280",
@@ -241,7 +267,7 @@
       "title": "Ask HN: Where did you move to from Claude Code",
       "url": "https://news.ycombinator.com/item?id=51002896",
       "date": "2026-12-22T07:21:28Z",
-      "summary": "1334 points on Hacker News",
+      "summary": "1364 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -384,7 +410,7 @@
       "title": "Ask HN: So, where is all the improvement?",
       "url": "https://news.ycombinator.com/item?id=50993690",
       "date": "2026-12-21T17:27:26Z",
-      "summary": "325 points on Hacker News",
+      "summary": "326 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -423,7 +449,7 @@
       "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
       "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
       "date": "2026-12-21T15:50:02Z",
-      "summary": "333 points on Hacker News",
+      "summary": "334 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -511,19 +537,6 @@
       ]
     },
     {
-      "title": "can1357/oh-my-pi v19.8.6",
-      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.6",
-      "date": "2026-12-20T03:48:12Z",
-      "summary": "@oh my pi/pi agent core Added AgentTelemetryConfig.userId and AgentTelemetryConfig.sessionId stamp every span with the semconv user.id and session.id ; session.id defaults to the conversation, so a host can keep subagent and advisor spans in the root session. Attribute resolvers ",
-      "kind": "release",
-      "source": "omp releases",
-      "sourceId": "gh-omp",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.58",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.58",
       "date": "2026-12-20T00:09:15Z",
@@ -580,19 +593,6 @@
       "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
       "date": "2026-12-18T19:18:01.000Z",
       "summary": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post GitHub Copilot models deprecated on December 18, 2026 appeared first on The Gi",
-      "kind": "post",
-      "source": "GitHub Changelog",
-      "sourceId": "rss-ghchangelog",
-      "tier": "official",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "title": "Gemini Helium in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
-      "date": "2026-12-18T18:58:43.000Z",
-      "summary": "Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist… The post Gemini Helium in GitHub Copilot appeared first on The GitHub Blog .",
       "kind": "post",
       "source": "GitHub Changelog",
       "sourceId": "rss-ghchangelog",
@@ -703,19 +703,6 @@
       "tier": "official",
       "tags": [
         "claude"
-      ]
-    },
-    {
-      "title": "mattpocock/skills: wayfinder: a map isn't done until Not yet specified is empty (#1621)",
-      "url": "https://github.com/mattpocock/skills/commit/61703f8f71d668e40369940cc95e0d758d02e67b",
-      "date": "2026-12-17T09:23:43Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
       ]
     },
     {
