@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T23:12:11.630Z",
+  "generatedAt": "2026-12-23T06:06:50.196Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -11,7 +11,7 @@
       "id": "gh-codex",
       "name": "Codex CLI releases",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "id": "gh-gemini-cli",
@@ -94,6 +94,71 @@
   ],
   "items": [
     {
+      "title": "anthropics/claude-code v2.1.357",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+      "date": "2026-12-23T03:05:04Z",
+      "summary": "What's changed Bug fixes and reliability improvements",
+      "kind": "release",
+      "source": "Claude Code releases",
+      "sourceId": "gh-claude-code",
+      "tier": "official",
+      "tags": [
+        "claude"
+      ]
+    },
+    {
+      "title": "can1357/oh-my-pi v19.8.11",
+      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.11",
+      "date": "2026-12-23T01:57:50Z",
+      "summary": "@oh my pi/pi agent core Fixed Restored prompt cache key on V2 OpenAI/Codex remote compaction requests that inherit a live wire prefix, preventing WebSocket prompt cache misses in normal sessions while still keeping explicit family key gating intact. @oh my pi/pi ai Fixed Resuming",
+      "kind": "release",
+      "source": "omp releases",
+      "sourceId": "gh-omp",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "openai/codex 0.180.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+      "date": "2026-12-23T01:47:07Z",
+      "summary": "New Features Set reasoning effort with effort in codex exec and codex review . Local runs also support verbosity and reasoning summary . ( 68370, 68374, 68378) Control service tier, approval reviewer, web search, and memory reads directly from local codex exec commands. ( 68914, ",
+      "kind": "release",
+      "source": "Codex CLI releases",
+      "sourceId": "gh-codex",
+      "tier": "official",
+      "tags": [
+        "openai"
+      ]
+    },
+    {
+      "title": "datasette-export-database 0.3a3",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "date": "2026-12-22T23:57:20.000Z",
+      "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+      "kind": "post",
+      "source": "Simon Willison",
+      "sourceId": "rss-simon",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "date": "2026-12-22T23:53:09.000Z",
+      "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+      "kind": "post",
+      "source": "Simon Willison",
+      "sourceId": "rss-simon",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
       "title": "anthropics/skills: Update claude-api skill: Claude Opus 5.6, Claude Sonnet 5.6, async tools, and new SDK guides (#2448)",
       "url": "https://github.com/anthropics/skills/commit/719bc4d770751e89b8937629f83a2f87bcdef070",
       "date": "2026-12-22T19:49:57Z",
@@ -150,7 +215,7 @@
       "title": "Ask HN: Where did you move to from Claude Code",
       "url": "https://news.ycombinator.com/item?id=51002896",
       "date": "2026-12-22T07:21:28Z",
-      "summary": "1238 points on Hacker News",
+      "summary": "1308 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -332,7 +397,7 @@
       "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
       "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
       "date": "2026-12-21T15:50:02Z",
-      "summary": "331 points on Hacker News",
+      "summary": "332 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -466,19 +531,6 @@
       "kind": "commit",
       "source": "mattpocock/skills commits",
       "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "can1357/oh-my-pi v19.8.4",
-      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.4",
-      "date": "2026-12-19T07:21:12Z",
-      "summary": "@oh my pi/pi coding agent Changed Pastes over the new paste.autoFileThreshold setting (2000 lines by default; 0 disables) now save straight to a local:// file instead of opening the large paste menu. Fixed edit no longer adds stray blank lines when blank rows end a replacement, s",
-      "kind": "release",
-      "source": "omp releases",
-      "sourceId": "gh-omp",
       "tier": "author",
       "tags": [
         "open"
@@ -664,45 +716,6 @@
       "tier": "author",
       "tags": [
         "open"
-      ]
-    },
-    {
-      "title": "datasette-enrichments-re2 0.2a0",
-      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
-      "date": "2026-12-17T01:02:01.000Z",
-      "summary": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edits, and uses my new r",
-      "kind": "post",
-      "source": "Simon Willison",
-      "sourceId": "rss-simon",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "Datasette Enrichments (Datasette Advent Day 16)",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-      "date": "2026-12-16T23:54:15.000Z",
-      "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now ",
-      "kind": "post",
-      "source": "Simon Willison",
-      "sourceId": "rss-simon",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "anthropics/claude-code v2.1.351",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
-      "date": "2026-12-16T23:15:14Z",
-      "summary": "What's changed Bug fixes and reliability improvements",
-      "kind": "release",
-      "source": "Claude Code releases",
-      "sourceId": "gh-claude-code",
-      "tier": "official",
-      "tags": [
-        "claude"
       ]
     },
     {
