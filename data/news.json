@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:59:51.187Z",
+  "generatedAt": "2026-12-24T22:59:37.511Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -71,7 +71,7 @@
       "id": "rss-ghchangelog",
       "name": "GitHub Changelog",
       "ok": true,
-      "count": 3
+      "count": 4
     },
     {
       "id": "rss-hf",
@@ -93,6 +93,19 @@
     }
   ],
   "items": [
+    {
+      "title": "Automations cron trigger and more in Copilot for JetBrains",
+      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+      "date": "2026-12-24T19:35:18.000Z",
+      "summary": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post Automations cron trigger and more in Copilot for JetBrains appeared fi",
+      "kind": "post",
+      "source": "GitHub Changelog",
+      "sourceId": "rss-ghchangelog",
+      "tier": "official",
+      "tags": [
+        "tools"
+      ]
+    },
     {
       "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.61",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.61",
@@ -358,7 +371,7 @@
       "title": "Ask HN: Where did you move to from Claude Code",
       "url": "https://news.ycombinator.com/item?id=51002896",
       "date": "2026-12-22T07:21:28Z",
-      "summary": "1383 points on Hacker News",
+      "summary": "1390 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -475,7 +488,7 @@
       "title": "Ask HN: So, where is all the improvement?",
       "url": "https://news.ycombinator.com/item?id=50993690",
       "date": "2026-12-21T17:27:26Z",
-      "summary": "326 points on Hacker News",
+      "summary": "327 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
