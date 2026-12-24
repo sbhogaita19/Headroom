@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T06:13:15.879Z",
+  "generatedAt": "2026-12-24T13:59:51.187Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -93,6 +93,45 @@
     }
   ],
   "items": [
+    {
+      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.61",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.61",
+      "date": "2026-12-24T12:50:27Z",
+      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.31.1 Source: latest stable CLI from npm Bundled CLI Version This SDK release bundles CLI version: 0.31.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code Qwen Code Desktop v0.31.1",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.31.1",
+      "date": "2026-12-24T12:50:08Z",
+      "summary": "<! Release notes generated using configuration in .github/release.yml at 05b6e24df5d27da2ea944fdc9322c3fcbc94a483 What's Changed fix(managed agent): harden warm worker pool refill atomicity, failure observability, and standby pins by @wenshao in https://github.com/QwenLM/qwen cod",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code Release v0.31.1",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.1",
+      "date": "2026-12-24T08:30:07Z",
+      "summary": "<! qwen release notes:v1 Highlights See the complete change list below. Breaking Changes No known breaking changes. Complete Change List Features feat(serve): support channel in local managed mode via shared managed channel runtime ([ 21668](https://github.com/QwenLM/qwen code/pu",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
     {
       "title": "can1357/oh-my-pi v19.8.14",
       "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.14",
@@ -319,7 +358,7 @@
       "title": "Ask HN: Where did you move to from Claude Code",
       "url": "https://news.ycombinator.com/item?id=51002896",
       "date": "2026-12-22T07:21:28Z",
-      "summary": "1373 points on Hacker News",
+      "summary": "1383 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -524,49 +563,10 @@
       ]
     },
     {
-      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.59",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.59",
-      "date": "2026-12-20T21:26:18Z",
-      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.30.9 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.30.8 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code Qwen Code Desktop v0.30.9",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.9",
-      "date": "2026-12-20T21:16:18Z",
-      "summary": "<! Release notes generated using configuration in .github/release.yml at 07cb75e1f5f832789a375628bdbe96a836738a66 What's Changed fix(serve): dedupe incomplete history report by workspace by @he yufeng in https://github.com/QwenLM/qwen code/pull/21362 fix(cli): run JavaScript work",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
       "title": "QwenLM/qwen-code Release v0.30.9",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9",
       "date": "2026-12-20T18:54:24Z",
       "summary": "<! qwen release notes:v1 Highlights AOT installs now run JavaScript workers with the bundled interpreter, keep CLI relaunches on the compiled app, and report a missing interpreter instead of recursing. ([ 21495](https://github.com/QwenLM/qwen code/pull/21495)) qwen serve now supp",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.58",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.58",
-      "date": "2026-12-20T00:09:15Z",
-      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.30.8 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.30.6 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
       "kind": "release",
       "source": "Qwen Code releases",
       "sourceId": "gh-qwen-code",
@@ -774,7 +774,7 @@
       "title": "Ask HN: How do I stop getting dumber",
       "url": "https://news.ycombinator.com/item?id=50906074",
       "date": "2026-12-15T15:26:14Z",
-      "summary": "684 points on Hacker News",
+      "summary": "685 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
