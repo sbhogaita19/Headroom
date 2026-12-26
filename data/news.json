@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T05:59:35.873Z",
+  "generatedAt": "2026-12-26T13:14:38.187Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -11,7 +11,7 @@
       "id": "gh-codex",
       "name": "Codex CLI releases",
       "ok": true,
-      "count": 1
+      "count": 0
     },
     {
       "id": "gh-gemini-cli",
@@ -93,6 +93,45 @@
     }
   ],
   "items": [
+    {
+      "title": "QwenLM/qwen-code Qwen Code Desktop v0.32.0",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.32.0",
+      "date": "2026-12-26T07:48:04Z",
+      "summary": "<! Release notes generated using configuration in .github/release.yml at 7d4842bec52fc7aa13987cc30280516aeef780b4 What's Changed ci(sdk): gate releases on credential free integration tests by @wufei png in https://github.com/QwenLM/qwen code/pull/18909 perf(serve): bound session ",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.62",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.62",
+      "date": "2026-12-26T07:46:39Z",
+      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.32.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.31.1 Source: latest stable CLI from npm Bundled CLI Version This SDK release bundles CLI version: 0.",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code Release v0.32.0",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
+      "date": "2026-12-26T07:10:05Z",
+      "summary": "<! qwen release notes:v1 Highlights See the complete change list below. Breaking Changes Breaking: Serve no longer copies Skills per turn and runs them from installed paths, preserving relative imports and normal discovery, permissions, and hooks. ([ 22323](https://github.com/Qwe",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
     {
       "title": "Pelican brass band Christmas carols",
       "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
@@ -289,19 +328,6 @@
       ]
     },
     {
-      "title": "openai/codex 0.180.0",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
-      "date": "2026-12-23T01:47:07Z",
-      "summary": "New Features Set reasoning effort with effort in codex exec and codex review . Local runs also support verbosity and reasoning summary . ( 68370, 68374, 68378) Control service tier, approval reviewer, web search, and memory reads directly from local codex exec commands. ( 68914, ",
-      "kind": "release",
-      "source": "Codex CLI releases",
-      "sourceId": "gh-codex",
-      "tier": "official",
-      "tags": [
-        "openai"
-      ]
-    },
-    {
       "title": "A Sonnet for Another Machine",
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "date": "2026-12-23T00:00:00.000Z",
@@ -407,19 +433,6 @@
       ]
     },
     {
-      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.60",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.60",
-      "date": "2026-12-22T06:13:22Z",
-      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.31.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.30.9 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
       "title": "anthropics/claude-code v2.1.355",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
       "date": "2026-12-22T05:55:45Z",
@@ -430,19 +443,6 @@
       "tier": "official",
       "tags": [
         "claude"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code Release v0.31.0",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0",
-      "date": "2026-12-22T05:29:12Z",
-      "summary": "<! qwen release notes:v1 Highlights qwen serve managed now supports optional MySQL 8+ databases via managed db url and related flags or environment variables, with embedded H2 still the default. ([ 21277](https://github.com/QwenLM/qwen code/pull/21277)) qwen channel managed now l",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
       ]
     },
     {
@@ -589,16 +589,16 @@
       ]
     },
     {
-      "title": "QwenLM/qwen-code Release v0.30.9",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9",
-      "date": "2026-12-20T18:54:24Z",
-      "summary": "<! qwen release notes:v1 Highlights AOT installs now run JavaScript workers with the bundled interpreter, keep CLI relaunches on the compiled app, and report a missing interpreter instead of recursing. ([ 21495](https://github.com/QwenLM/qwen code/pull/21495)) qwen serve now supp",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
+      "title": "Google releases an open-source tool that reduces coding agent token usage",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "date": "2026-12-19T16:58:16Z",
+      "summary": "117 points on Hacker News",
+      "kind": "discussion",
+      "source": "Hacker News",
+      "sourceId": "hn-agents",
+      "tier": "lead",
       "tags": [
-        "qwen"
+        "open"
       ]
     },
     {
@@ -787,7 +787,7 @@
       "title": "Ask HN: How do I stop getting dumber",
       "url": "https://news.ycombinator.com/item?id=50906074",
       "date": "2026-12-15T15:26:14Z",
-      "summary": "686 points on Hacker News",
+      "summary": "687 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -801,19 +801,6 @@
       "url": "https://nu-mcp.nubank.com.br/?lang=en",
       "date": "2026-12-15T01:24:02Z",
       "summary": "133 points on Hacker News",
-      "kind": "discussion",
-      "source": "Hacker News",
-      "sourceId": "hn-agents",
-      "tier": "lead",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "Show HN: No Slop UI",
-      "url": "https://no-slop-ui.dev/",
-      "date": "2026-12-12T12:34:40Z",
-      "summary": "224 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
