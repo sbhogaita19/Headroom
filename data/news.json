@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:26:31.286Z",
+  "generatedAt": "2026-12-27T22:21:08.209Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -23,7 +23,7 @@
       "id": "gh-qwen-code",
       "name": "Qwen Code releases",
       "ok": true,
-      "count": 6
+      "count": 5
     },
     {
       "id": "gh-omp",
@@ -93,6 +93,71 @@
     }
   ],
   "items": [
+    {
+      "title": "mattpocock/skills: implement: call tdd before changing behaviour (#1654)",
+      "url": "https://github.com/mattpocock/skills/commit/a4351dd7ce7ab86cc94a183efb05abaccbae2470",
+      "date": "2026-12-27T21:33:39Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: improve-codebase-architecture: drop Mermaid's loose security level (#1652)",
+      "url": "https://github.com/mattpocock/skills/commit/7abba51febbd2ba636a1b9198192ab673f650af2",
+      "date": "2026-12-27T21:26:46Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: Revert \"grilling: stop after the summary; act only on an explicit request\" (#1651) (#1653)",
+      "url": "https://github.com/mattpocock/skills/commit/5f1b898d6bba14deb58e3055ae5333753333b245",
+      "date": "2026-12-27T21:23:52Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: grilling: stop after the summary; act only on an explicit request (#1651)",
+      "url": "https://github.com/mattpocock/skills/commit/368d722bf705427c51418c802a20b1bf33ddb449",
+      "date": "2026-12-27T21:21:27Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "can1357/oh-my-pi v19.8.15",
+      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.15",
+      "date": "2026-12-27T16:19:23Z",
+      "summary": "@oh my pi/pi agent core Added Agent.carryWireTools() can now redefine declared tools on supported providers. The original tool definitions remain available in WireTools.superseded . Added transformSideProviderContext to customize provider context for requests made outside the mai",
+      "kind": "release",
+      "source": "omp releases",
+      "sourceId": "gh-omp",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
     {
       "title": "Endings and Beginnings",
       "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
@@ -211,19 +276,6 @@
       ]
     },
     {
-      "title": "QwenLM/qwen-code Qwen Code Desktop v0.31.1",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.31.1",
-      "date": "2026-12-24T12:50:08Z",
-      "summary": "<! Release notes generated using configuration in .github/release.yml at 05b6e24df5d27da2ea944fdc9322c3fcbc94a483 What's Changed fix(managed agent): harden warm worker pool refill atomicity, failure observability, and standby pins by @wenshao in https://github.com/QwenLM/qwen cod",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
       "title": "QwenLM/qwen-code Release v0.31.1",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.1",
       "date": "2026-12-24T08:30:07Z",
@@ -283,32 +335,6 @@
       "kind": "release",
       "source": "omp releases",
       "sourceId": "gh-omp",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "mattpocock/skills: docs: add internal aihero.dev links to 6 skill docs (#1643)",
-      "url": "https://github.com/mattpocock/skills/commit/688f28b1fffc493a91d0d92f4a41ec1a8a853194",
-      "date": "2026-12-23T14:30:31Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "mattpocock/skills: domain-modeling: qualify generic nouns (#1642)",
-      "url": "https://github.com/mattpocock/skills/commit/9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280",
-      "date": "2026-12-23T12:04:23Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
       "tier": "author",
       "tags": [
         "open"
@@ -436,7 +462,7 @@
       "title": "Ask HN: Where did you move to from Claude Code",
       "url": "https://news.ycombinator.com/item?id=51002896",
       "date": "2026-12-22T07:21:28Z",
-      "summary": "1414 points on Hacker News",
+      "summary": "1416 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -456,19 +482,6 @@
       "tier": "official",
       "tags": [
         "claude"
-      ]
-    },
-    {
-      "title": "can1357/oh-my-pi v19.8.9",
-      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.9",
-      "date": "2026-12-22T02:20:57Z",
-      "summary": "@oh my pi/pi agent core Fixed Steering messages with audio now wait for the next request so their audio is counted against the model’s decoded audio limit ([ 23115](https://github.com/can1357/oh my pi/pull/23115) by [@YupiG123](https://github.com/YupiG123), [ 23848](https://githu",
-      "kind": "release",
-      "source": "omp releases",
-      "sourceId": "gh-omp",
-      "tier": "author",
-      "tags": [
-        "open"
       ]
     },
     {
@@ -602,19 +615,6 @@
       ]
     },
     {
-      "title": "mattpocock/skills: GitLab template: glab mr note create (#1629)",
-      "url": "https://github.com/mattpocock/skills/commit/6634aff3416b6cd9cc6ac825ab68349096ff35eb",
-      "date": "2026-12-19T08:54:59Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "anthropics/claude-code v2.1.353",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
       "date": "2026-12-18T20:34:55Z",
@@ -638,19 +638,6 @@
       "tier": "official",
       "tags": [
         "google"
-      ]
-    },
-    {
-      "title": "mattpocock/skills: wizard: re-prompt on an undecodable .env value instead of wiping it (#1504)",
-      "url": "https://github.com/mattpocock/skills/commit/349eb107553f051004ac8fb48323ba4e0e804193",
-      "date": "2026-12-18T14:01:09Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
       ]
     },
     {
