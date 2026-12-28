@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T17:37:02.858Z",
+  "generatedAt": "2026-12-28T22:33:03.885Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -527,7 +527,7 @@
       "title": "Ask HN: So, where is all the improvement?",
       "url": "https://news.ycombinator.com/item?id=50993690",
       "date": "2026-12-21T17:27:26Z",
-      "summary": "328 points on Hacker News",
+      "summary": "329 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
