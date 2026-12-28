@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T22:21:08.209Z",
+  "generatedAt": "2026-12-28T06:46:07.413Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -23,7 +23,7 @@
       "id": "gh-qwen-code",
       "name": "Qwen Code releases",
       "ok": true,
-      "count": 5
+      "count": 6
     },
     {
       "id": "gh-omp",
@@ -93,6 +93,45 @@
     }
   ],
   "items": [
+    {
+      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.63",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.63",
+      "date": "2026-12-28T04:10:08Z",
+      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.33.1 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.32.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code Qwen Code Desktop v0.33.1",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.33.1",
+      "date": "2026-12-28T04:07:45Z",
+      "summary": "<! Release notes generated using configuration in .github/release.yml at ea451e9a4d78835b7e04b0a1653037cbdb75519f What's Changed test(serve): pin conflict recovery classification for member send message funnel by @yiliang114 in https://github.com/QwenLM/qwen code/pull/22549 test(",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code Release v0.33.1",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1",
+      "date": "2026-12-28T03:28:24Z",
+      "summary": "<! qwen release notes:v1 Highlights See the complete change list below. Breaking Changes No known breaking changes. Complete Change List Features Provider sign in, add, edit, and delete now write to the 0.28 settings keys, with API keys stored in env and referenced by envKey, and",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
     {
       "title": "mattpocock/skills: implement: call tdd before changing behaviour (#1654)",
       "url": "https://github.com/mattpocock/skills/commit/a4351dd7ce7ab86cc94a183efb05abaccbae2470",
@@ -260,32 +299,6 @@
       "tier": "official",
       "tags": [
         "tools"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.61",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.61",
-      "date": "2026-12-24T12:50:27Z",
-      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.31.1 Source: latest stable CLI from npm Bundled CLI Version This SDK release bundles CLI version: 0.31.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code Release v0.31.1",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.1",
-      "date": "2026-12-24T08:30:07Z",
-      "summary": "<! qwen release notes:v1 Highlights See the complete change list below. Breaking Changes No known breaking changes. Complete Change List Features feat(serve): support channel in local managed mode via shared managed channel runtime ([ 21668](https://github.com/QwenLM/qwen code/pu",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
       ]
     },
     {
@@ -462,7 +475,7 @@
       "title": "Ask HN: Where did you move to from Claude Code",
       "url": "https://news.ycombinator.com/item?id=51002896",
       "date": "2026-12-22T07:21:28Z",
-      "summary": "1416 points on Hacker News",
+      "summary": "1417 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
