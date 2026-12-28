@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T06:46:07.413Z",
+  "generatedAt": "2026-12-28T17:37:02.858Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -94,6 +94,19 @@
   ],
   "items": [
     {
+      "title": "mattpocock/skills: docs: add internal aihero.dev links to 4 skill docs (round 2) (#1657)",
+      "url": "https://github.com/mattpocock/skills/commit/558baad362af1352fb24c7998d758ba15ed8d581",
+      "date": "2026-12-28T16:13:12Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
       "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.63",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.63",
       "date": "2026-12-28T04:10:08Z",
@@ -162,19 +175,6 @@
       "title": "mattpocock/skills: Revert \"grilling: stop after the summary; act only on an explicit request\" (#1651) (#1653)",
       "url": "https://github.com/mattpocock/skills/commit/5f1b898d6bba14deb58e3055ae5333753333b245",
       "date": "2026-12-27T21:23:52Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "mattpocock/skills: grilling: stop after the summary; act only on an explicit request (#1651)",
-      "url": "https://github.com/mattpocock/skills/commit/368d722bf705427c51418c802a20b1bf33ddb449",
-      "date": "2026-12-27T21:21:27Z",
       "summary": "",
       "kind": "commit",
       "source": "mattpocock/skills commits",
