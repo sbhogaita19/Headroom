@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T22:33:03.885Z",
+  "generatedAt": "2026-12-29T07:14:55.000Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -93,6 +93,45 @@
     }
   ],
   "items": [
+    {
+      "title": "can1357/oh-my-pi v19.8.16",
+      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.16",
+      "date": "2026-12-29T03:30:19Z",
+      "summary": "@oh my pi/pi agent core Fixed Cancelling conversation compaction no longer triggers a follow up summary request ([ 24620](https://github.com/can1357/oh my pi/pull/24620) by [@eggpeat](https://github.com/eggpeat)). @oh my pi/pi ai Added DeepSeek V4.1 Flash and Muse Glimmer 1.5 on ",
+      "kind": "release",
+      "source": "omp releases",
+      "sourceId": "gh-omp",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.64",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.64",
+      "date": "2026-12-29T01:35:33Z",
+      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.34.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.33.1 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code Release v0.34.0",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0",
+      "date": "2026-12-29T01:00:39Z",
+      "summary": "<! qwen release notes:v1 Highlights See the complete change list below. Breaking Changes No known breaking changes. Complete Change List Features feat(serve): let create sub session specify reasoning effort ([ 22558](https://github.com/QwenLM/qwen code/pull/22558)) by @callmeYe f",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
     {
       "title": "mattpocock/skills: docs: add internal aihero.dev links to 4 skill docs (round 2) (#1657)",
       "url": "https://github.com/mattpocock/skills/commit/558baad362af1352fb24c7998d758ba15ed8d581",
@@ -224,32 +263,6 @@
       ]
     },
     {
-      "title": "QwenLM/qwen-code Qwen Code Desktop v0.32.0",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.32.0",
-      "date": "2026-12-26T07:48:04Z",
-      "summary": "<! Release notes generated using configuration in .github/release.yml at 7d4842bec52fc7aa13987cc30280516aeef780b4 What's Changed ci(sdk): gate releases on credential free integration tests by @wufei png in https://github.com/QwenLM/qwen code/pull/18909 perf(serve): bound session ",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.62",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.62",
-      "date": "2026-12-26T07:46:39Z",
-      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.32.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.31.1 Source: latest stable CLI from npm Bundled CLI Version This SDK release bundles CLI version: 0.",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
       "title": "QwenLM/qwen-code Release v0.32.0",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
       "date": "2026-12-26T07:10:05Z",
@@ -260,6 +273,19 @@
       "tier": "official",
       "tags": [
         "qwen"
+      ]
+    },
+    {
+      "title": "Bash is the only tool a coding agent needs",
+      "url": "https://ytimesy.com/blog/bash-only",
+      "date": "2026-12-26T00:25:10Z",
+      "summary": "116 points on Hacker News",
+      "kind": "discussion",
+      "source": "Hacker News",
+      "sourceId": "hn-agents",
+      "tier": "lead",
+      "tags": [
+        "open"
       ]
     },
     {
@@ -433,19 +459,6 @@
       ]
     },
     {
-      "title": "can1357/oh-my-pi v19.8.10",
-      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.10",
-      "date": "2026-12-22T19:22:01Z",
-      "summary": "@oh my pi/pi ai Added /login fireworks nexus signs in to a Fireworks Nexus plan, and omp usage shows its 5 hour and monthly limits ([ 23851](https://github.com/can1357/oh my pi/pull/23851) by [@eggpeat](https://github.com/eggpeat)). Added the ollama systemone judgment API for dec",
-      "kind": "release",
-      "source": "omp releases",
-      "sourceId": "gh-omp",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "date": "2026-12-22T19:00:00.000Z",
@@ -475,7 +488,7 @@
       "title": "Ask HN: Where did you move to from Claude Code",
       "url": "https://news.ycombinator.com/item?id=51002896",
       "date": "2026-12-22T07:21:28Z",
-      "summary": "1417 points on Hacker News",
+      "summary": "1418 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -775,19 +788,6 @@
       "url": "https://news.ycombinator.com/item?id=50906074",
       "date": "2026-12-15T15:26:14Z",
       "summary": "689 points on Hacker News",
-      "kind": "discussion",
-      "source": "Hacker News",
-      "sourceId": "hn-agents",
-      "tier": "lead",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "Brazil's Nubank will provide an MCP server for AI agents",
-      "url": "https://nu-mcp.nubank.com.br/?lang=en",
-      "date": "2026-12-15T01:24:02Z",
-      "summary": "133 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
