@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:14:55.000Z",
+  "generatedAt": "2026-12-29T20:02:00.609Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -88,11 +88,24 @@
     {
       "id": "hn-agents",
       "name": "Hacker News",
-      "ok": true,
-      "count": 6
+      "ok": false,
+      "error": "The operation was aborted due to timeout"
     }
   ],
   "items": [
+    {
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "date": "2026-12-29T15:00:00.000Z",
+      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "kind": "post",
+      "source": "Google AI blog",
+      "sourceId": "rss-google",
+      "tier": "official",
+      "tags": [
+        "google"
+      ]
+    },
     {
       "title": "can1357/oh-my-pi v19.8.16",
       "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.16",
@@ -794,19 +807,6 @@
       "tier": "lead",
       "tags": [
         "open"
-      ]
-    },
-    {
-      "title": "New updates to SynthID Detector",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "date": "2026-12-10T17:00:00.000Z",
-      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-      "kind": "post",
-      "source": "Google AI blog",
-      "sourceId": "rss-google",
-      "tier": "official",
-      "tags": [
-        "google"
       ]
     },
     {
