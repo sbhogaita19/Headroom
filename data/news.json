@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T20:02:00.609Z",
+  "generatedAt": "2026-12-30T06:37:36.407Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -88,11 +88,76 @@
     {
       "id": "hn-agents",
       "name": "Hacker News",
-      "ok": false,
-      "error": "The operation was aborted due to timeout"
+      "ok": true,
+      "count": 6
     }
   ],
   "items": [
+    {
+      "title": "QwenLM/qwen-code Qwen Code Desktop v0.35.0",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.35.0",
+      "date": "2026-12-30T05:43:32Z",
+      "summary": "<! Release notes generated using configuration in .github/release.yml at 908bb6258c10274d065f6f9371fbfec7bbbf29e2 What's Changed test(managed agent): gate FG8c held Runtime backfill across Broker restart by @yiliang114 in https://github.com/QwenLM/qwen code/pull/22801 feat(serve)",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.65",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.65",
+      "date": "2026-12-30T05:43:12Z",
+      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.35.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.34.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code Release v0.35.0",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0",
+      "date": "2026-12-30T05:02:05Z",
+      "summary": "<! qwen release notes:v1 Highlights Adds Runtime resources to Local service status, letting users search, sort, and release idle runtimes individually, by workspace, or across matching pages. ([ 22923](https://github.com/QwenLM/qwen code/pull/22923)) Managed Agent sessions now of",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "Jarvis",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "date": "2026-12-30T01:28:11.000Z",
+      "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
+      "kind": "post",
+      "source": "Simon Willison",
+      "sourceId": "rss-simon",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "can1357/oh-my-pi v19.9.0",
+      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.9.0",
+      "date": "2026-12-29T22:29:13Z",
+      "summary": "@oh my pi/pi ai Added Added support for serving priority tiers on Stencil models that offer them. /usage now shows the omp pass media budget as a separate 30 day limit. When that budget runs out, image and speech requests switch to another Stencil login if available or report whe",
+      "kind": "release",
+      "source": "omp releases",
+      "sourceId": "gh-omp",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
     {
       "title": "60 of our biggest announcements in 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
@@ -156,32 +221,6 @@
       "tier": "author",
       "tags": [
         "open"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.63",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.63",
-      "date": "2026-12-28T04:10:08Z",
-      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.33.1 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.32.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code Qwen Code Desktop v0.33.1",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.33.1",
-      "date": "2026-12-28T04:07:45Z",
-      "summary": "<! Release notes generated using configuration in .github/release.yml at ea451e9a4d78835b7e04b0a1653037cbdb75519f What's Changed test(serve): pin conflict recovery classification for member send message funnel by @yiliang114 in https://github.com/QwenLM/qwen code/pull/22549 test(",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
       ]
     },
     {
@@ -273,19 +312,6 @@
       "tier": "author",
       "tags": [
         "open"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code Release v0.32.0",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
-      "date": "2026-12-26T07:10:05Z",
-      "summary": "<! qwen release notes:v1 Highlights See the complete change list below. Breaking Changes Breaking: Serve no longer copies Skills per turn and runs them from installed paths, preserving relative imports and normal discovery, permissions, and hooks. ([ 22323](https://github.com/Qwe",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
       ]
     },
     {
@@ -419,19 +445,6 @@
       ]
     },
     {
-      "title": "can1357/oh-my-pi v19.8.11",
-      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.11",
-      "date": "2026-12-23T01:57:50Z",
-      "summary": "@oh my pi/pi agent core Fixed Restored prompt cache key on V2 OpenAI/Codex remote compaction requests that inherit a live wire prefix, preventing WebSocket prompt cache misses in normal sessions while still keeping explicit family key gating intact. @oh my pi/pi ai Fixed Resuming",
-      "kind": "release",
-      "source": "omp releases",
-      "sourceId": "gh-omp",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "A Sonnet for Another Machine",
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "date": "2026-12-23T00:00:00.000Z",
@@ -442,19 +455,6 @@
       "tier": "official",
       "tags": [
         "openai"
-      ]
-    },
-    {
-      "title": "datasette-export-database 0.3a3",
-      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
-      "date": "2026-12-22T23:57:20.000Z",
-      "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
-      "kind": "post",
-      "source": "Simon Willison",
-      "sourceId": "rss-simon",
-      "tier": "author",
-      "tags": [
-        "open"
       ]
     },
     {
@@ -501,7 +501,7 @@
       "title": "Ask HN: Where did you move to from Claude Code",
       "url": "https://news.ycombinator.com/item?id=51002896",
       "date": "2026-12-22T07:21:28Z",
-      "summary": "1418 points on Hacker News",
+      "summary": "1420 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -745,6 +745,19 @@
       ]
     },
     {
+      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+      "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+      "date": "2026-12-16T09:15:56Z",
+      "summary": "116 points on Hacker News",
+      "kind": "discussion",
+      "source": "Hacker News",
+      "sourceId": "hn-agents",
+      "tier": "lead",
+      "tags": [
+        "open"
+      ]
+    },
+    {
       "title": "google-gemini/gemini-cli Release v0.74.0",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0",
       "date": "2026-12-15T21:16:30Z",
@@ -792,19 +805,6 @@
       "source": "Hugging Face blog",
       "sourceId": "rss-hf",
       "tier": "official",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "Ask HN: How do I stop getting dumber",
-      "url": "https://news.ycombinator.com/item?id=50906074",
-      "date": "2026-12-15T15:26:14Z",
-      "summary": "689 points on Hacker News",
-      "kind": "discussion",
-      "source": "Hacker News",
-      "sourceId": "hn-agents",
-      "tier": "lead",
       "tags": [
         "open"
       ]
