@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:37:45.614Z",
+  "generatedAt": "2026-12-31T06:32:26.400Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -93,6 +93,45 @@
     }
   ],
   "items": [
+    {
+      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.66",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.66",
+      "date": "2026-12-31T02:12:05Z",
+      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.35.1 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.35.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code Release v0.35.1",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1",
+      "date": "2026-12-31T01:38:11Z",
+      "summary": "<! qwen release notes:v1 Highlights TypeScript and Python SDKs now default stream JSON sessions to Ask Permissions on supporting CLIs, with explicit modes and settings still taking precedence. ([ 23178](https://github.com/QwenLM/qwen code/pull/23178)) The local daemon can now sch",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "can1357/oh-my-pi v19.9.1",
+      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.9.1",
+      "date": "2026-12-30T21:49:17Z",
+      "summary": "@oh my pi/pi agent core Fixed Telemetry cost estimation and usage events for direct Anthropic turns now report the provider's served tier instead of the requested Fast tier when a turn is downgraded or unattested ([ 24985](https://github.com/can1357/oh my pi/pull/24985) by [@eggp",
+      "kind": "release",
+      "source": "omp releases",
+      "sourceId": "gh-omp",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
     {
       "title": "QwenLM/qwen-code Qwen Code Desktop v0.35.0",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.35.0",
@@ -198,19 +237,6 @@
       ]
     },
     {
-      "title": "QwenLM/qwen-code Release v0.34.0",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0",
-      "date": "2026-12-29T01:00:39Z",
-      "summary": "<! qwen release notes:v1 Highlights See the complete change list below. Breaking Changes No known breaking changes. Complete Change List Features feat(serve): let create sub session specify reasoning effort ([ 22558](https://github.com/QwenLM/qwen code/pull/22558)) by @callmeYe f",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
       "title": "mattpocock/skills: docs: add internal aihero.dev links to 4 skill docs (round 2) (#1657)",
       "url": "https://github.com/mattpocock/skills/commit/558baad362af1352fb24c7998d758ba15ed8d581",
       "date": "2026-12-28T16:13:12Z",
@@ -221,19 +247,6 @@
       "tier": "author",
       "tags": [
         "open"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code Release v0.33.1",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1",
-      "date": "2026-12-28T03:28:24Z",
-      "summary": "<! qwen release notes:v1 Highlights See the complete change list below. Breaking Changes No known breaking changes. Complete Change List Features Provider sign in, add, edit, and delete now write to the 0.28 settings keys, with API keys stored in env and referenced by envKey, and",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
       ]
     },
     {
@@ -370,7 +383,7 @@
       "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
       "url": "https://wikimile.com/",
       "date": "2026-12-24T07:51:17Z",
-      "summary": "103 points on Hacker News",
+      "summary": "104 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -416,19 +429,6 @@
       "tier": "official",
       "tags": [
         "claude"
-      ]
-    },
-    {
-      "title": "can1357/oh-my-pi v19.8.12",
-      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.12",
-      "date": "2026-12-23T16:37:22Z",
-      "summary": "@oh my pi/pi agent core Breaking Changes Agents now ignore dialect and dialectResolver , and refuse tool calls the model writes as text, unless textToolCalls is true . It can also be a function that decides per model. Changed ShakeConfig.thinkingSavings can return undefined to ke",
-      "kind": "release",
-      "source": "omp releases",
-      "sourceId": "gh-omp",
-      "tier": "author",
-      "tags": [
-        "open"
       ]
     },
     {
