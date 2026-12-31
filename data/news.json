@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T06:32:26.400Z",
+  "generatedAt": "2026-12-31T19:54:29.561Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -180,6 +180,19 @@
       "source": "Simon Willison",
       "sourceId": "rss-simon",
       "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "date": "2026-12-30T00:00:00.000Z",
+      "summary": "",
+      "kind": "post",
+      "source": "Hugging Face blog",
+      "sourceId": "rss-hf",
+      "tier": "official",
       "tags": [
         "open"
       ]
@@ -514,7 +527,7 @@
       "title": "Ask HN: Where did you move to from Claude Code",
       "url": "https://news.ycombinator.com/item?id=51002896",
       "date": "2026-12-22T07:21:28Z",
-      "summary": "1421 points on Hacker News",
+      "summary": "1422 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -860,33 +873,6 @@
       "sourceId": "rss-hf",
       "tier": "official",
       "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "url": "https://huggingface.co/blog/training-swarms",
-      "date": "2026-11-26T00:00:00.000Z",
-      "summary": "",
-      "kind": "post",
-      "source": "Hugging Face blog",
-      "sourceId": "rss-hf",
-      "tier": "official",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "anthropics/skills: Update docx, pptx and xlsx skills: zipfile unpack, zip -y, validate.py and soffice.py fixes (#2221)",
-      "url": "https://github.com/anthropics/skills/commit/e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
-      "date": "2026-11-16T14:22:47Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "anthropics/skills commits",
-      "sourceId": "gh-anth-skills",
-      "tier": "official",
-      "tags": [
-        "claude",
         "open"
       ]
     }
