@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T07:01:52.650Z",
+  "generatedAt": "2027-01-01T19:55:59.304Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -23,7 +23,7 @@
       "id": "gh-qwen-code",
       "name": "Qwen Code releases",
       "ok": true,
-      "count": 5
+      "count": 6
     },
     {
       "id": "gh-omp",
@@ -94,6 +94,45 @@
   ],
   "items": [
     {
+      "title": "can1357/oh-my-pi v19.9.2",
+      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.9.2",
+      "date": "2027-01-01T18:51:37Z",
+      "summary": "@oh my pi/pi agent core Added agentPauseGate.userPaused and agentPauseGate.onUserPauseChange() report the user pause apart from host holds. ([ 25252](https://github.com/can1357/oh my pi/pull/25252) by [@pasquale95](https://github.com/pasquale95)) ShakeConfig.protectUnread keeps e",
+      "kind": "release",
+      "source": "omp releases",
+      "sourceId": "gh-omp",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.67",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.67",
+      "date": "2027-01-01T07:37:22Z",
+      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.36.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.35.1 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code Release v0.36.0",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0",
+      "date": "2027-01-01T07:03:35Z",
+      "summary": "<! qwen release notes:v1 Highlights Managed sessions show \"Waiting for workspace access\" with elapsed time when a tool retries a busy workspace mount, without creating a running tool row. ([ 23352](https://github.com/QwenLM/qwen code/pull/23352), [ 23518](https://github.com/QwenL",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
       "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.66",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.66",
       "date": "2026-12-31T02:12:05Z",
@@ -120,6 +159,19 @@
       ]
     },
     {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "date": "2026-12-31T00:00:00.000Z",
+      "summary": "",
+      "kind": "post",
+      "source": "Hugging Face blog",
+      "sourceId": "rss-hf",
+      "tier": "official",
+      "tags": [
+        "open"
+      ]
+    },
+    {
       "title": "can1357/oh-my-pi v19.9.1",
       "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.9.1",
       "date": "2026-12-30T21:49:17Z",
@@ -130,19 +182,6 @@
       "tier": "author",
       "tags": [
         "open"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code Qwen Code Desktop v0.35.0",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.35.0",
-      "date": "2026-12-30T05:43:32Z",
-      "summary": "<! Release notes generated using configuration in .github/release.yml at 908bb6258c10274d065f6f9371fbfec7bbbf29e2 What's Changed test(managed agent): gate FG8c held Runtime backfill across Broker restart by @yiliang114 in https://github.com/QwenLM/qwen code/pull/22801 feat(serve)",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
       ]
     },
     {
@@ -180,19 +219,6 @@
       "source": "Simon Willison",
       "sourceId": "rss-simon",
       "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "date": "2026-12-30T00:00:00.000Z",
-      "summary": "",
-      "kind": "post",
-      "source": "Hugging Face blog",
-      "sourceId": "rss-hf",
-      "tier": "official",
       "tags": [
         "open"
       ]
@@ -397,19 +423,6 @@
       "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.14",
       "date": "2026-12-24T04:57:55Z",
       "summary": "@oh my pi/pi catalog Changed Changed the default OpenAI API model from GPT 5.5 to GPT 6.1 Sol. With both an OpenAI API key and a ChatGPT sign in, omp now starts on the ChatGPT subscription instead of the paid API. Fixed Fixed new Baseten, Novita, and ChatGPT (Codex) sign ins star",
-      "kind": "release",
-      "source": "omp releases",
-      "sourceId": "gh-omp",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "can1357/oh-my-pi v19.8.13",
-      "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.13",
-      "date": "2026-12-24T04:23:50Z",
-      "summary": "@oh my pi/pi agent core Added Use Agent.contextTools() to inspect the active model’s tool definitions, including in band tools but excluding standby tools ([ 23321](https://github.com/can1357/oh my pi/pull/23321) by [@wolfiesch](https://github.com/wolfiesch)). Added the doses age",
       "kind": "release",
       "source": "omp releases",
       "sourceId": "gh-omp",
