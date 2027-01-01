@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T19:54:29.561Z",
+  "generatedAt": "2027-01-01T07:01:52.650Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -23,7 +23,7 @@
       "id": "gh-qwen-code",
       "name": "Qwen Code releases",
       "ok": true,
-      "count": 6
+      "count": 5
     },
     {
       "id": "gh-omp",
@@ -234,19 +234,6 @@
       "tier": "author",
       "tags": [
         "open"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.64",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.64",
-      "date": "2026-12-29T01:35:33Z",
-      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.34.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.33.1 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
       ]
     },
     {
@@ -579,7 +566,7 @@
       "title": "Ask HN: So, where is all the improvement?",
       "url": "https://news.ycombinator.com/item?id=50993690",
       "date": "2026-12-21T17:27:26Z",
-      "summary": "329 points on Hacker News",
+      "summary": "330 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
