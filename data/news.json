@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T19:55:59.304Z",
+  "generatedAt": "2027-01-02T06:31:33.655Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -17,7 +17,7 @@
       "id": "gh-gemini-cli",
       "name": "Gemini CLI releases",
       "ok": true,
-      "count": 2
+      "count": 1
     },
     {
       "id": "gh-qwen-code",
@@ -94,6 +94,45 @@
   ],
   "items": [
     {
+      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.68",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.68",
+      "date": "2027-01-02T05:07:20Z",
+      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.36.1 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.36.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "QwenLM/qwen-code Release v0.36.1",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.1",
+      "date": "2027-01-02T04:35:10Z",
+      "summary": "<! qwen release notes:v2 Highlights Artifacts now queries the selected Managed workspace and clearly discloses local daemon scope and fallback reasons when Managed artifacts are unavailable. ([ 23616](https://github.com/QwenLM/qwen code/pull/23616)) Managed drafts preserve worktr",
+      "kind": "release",
+      "source": "Qwen Code releases",
+      "sourceId": "gh-qwen-code",
+      "tier": "official",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "date": "2027-01-01T23:58:18.000Z",
+      "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your co",
+      "kind": "post",
+      "source": "Simon Willison",
+      "sourceId": "rss-simon",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
       "title": "can1357/oh-my-pi v19.9.2",
       "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.9.2",
       "date": "2027-01-01T18:51:37Z",
@@ -102,6 +141,19 @@
       "source": "omp releases",
       "sourceId": "gh-omp",
       "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "date": "2027-01-01T14:12:19Z",
+      "summary": "453 points on Hacker News",
+      "kind": "discussion",
+      "source": "Hacker News",
+      "sourceId": "hn-agents",
+      "tier": "lead",
       "tags": [
         "open"
       ]
@@ -182,32 +234,6 @@
       "tier": "author",
       "tags": [
         "open"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.65",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.65",
-      "date": "2026-12-30T05:43:12Z",
-      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.35.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.34.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bun",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
-      ]
-    },
-    {
-      "title": "QwenLM/qwen-code Release v0.35.0",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0",
-      "date": "2026-12-30T05:02:05Z",
-      "summary": "<! qwen release notes:v1 Highlights Adds Runtime resources to Local service status, letting users search, sort, and release idle runtimes individually, by workspace, or across matching pages. ([ 22923](https://github.com/QwenLM/qwen code/pull/22923)) Managed Agent sessions now of",
-      "kind": "release",
-      "source": "Qwen Code releases",
-      "sourceId": "gh-qwen-code",
-      "tier": "official",
-      "tags": [
-        "qwen"
       ]
     },
     {
@@ -406,19 +432,6 @@
       ]
     },
     {
-      "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
-      "url": "https://wikimile.com/",
-      "date": "2026-12-24T07:51:17Z",
-      "summary": "104 points on Hacker News",
-      "kind": "discussion",
-      "source": "Hacker News",
-      "sourceId": "hn-agents",
-      "tier": "lead",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "can1357/oh-my-pi v19.8.14",
       "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.14",
       "date": "2026-12-24T04:57:55Z",
@@ -442,19 +455,6 @@
       "tier": "official",
       "tags": [
         "claude"
-      ]
-    },
-    {
-      "title": "Quoting Boris Cherny",
-      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
-      "date": "2026-12-23T10:29:47.000Z",
-      "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code",
-      "kind": "post",
-      "source": "Simon Willison",
-      "sourceId": "rss-simon",
-      "tier": "author",
-      "tags": [
-        "open"
       ]
     },
     {
@@ -765,19 +765,6 @@
       "kind": "post",
       "source": "Google AI blog",
       "sourceId": "rss-google",
-      "tier": "official",
-      "tags": [
-        "google"
-      ]
-    },
-    {
-      "title": "google-gemini/gemini-cli Release v0.74.0",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0",
-      "date": "2026-12-15T21:16:30Z",
-      "summary": "What's Changed fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in https://github.com/google gemini/gemini cli/pull/30415 refactor(docker): ship bundled CLI on clean multi stage Node 22 runtime by @DavidAPierce in https://github.com/google g",
-      "kind": "release",
-      "source": "Gemini CLI releases",
-      "sourceId": "gh-gemini-cli",
       "tier": "official",
       "tags": [
         "google"
