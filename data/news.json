@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T06:31:33.655Z",
+  "generatedAt": "2027-01-02T18:28:14.487Z",
   "sources": [
     {
       "id": "gh-claude-code",
@@ -94,6 +94,58 @@
   ],
   "items": [
     {
+      "title": "mattpocock/skills: implement-spec: create implementer worktrees from the integration branch (#1694)",
+      "url": "https://github.com/mattpocock/skills/commit/0e33f2a861af32d7811f77f3ba76fdbd6726e003",
+      "date": "2027-01-02T14:01:14Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: implement: claim a fetched ticket; drop stating its title (#1693)",
+      "url": "https://github.com/mattpocock/skills/commit/03e803c058c5ce2c73de44cf0ebadb3945e136a4",
+      "date": "2027-01-02T11:00:40Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: setup-matt-pocock-skills: Agent skills block as pointers (#1630)",
+      "url": "https://github.com/mattpocock/skills/commit/97598d8dfc44360e2d3af93b806c4ea88ed60f93",
+      "date": "2027-01-02T10:35:10Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
+      "title": "mattpocock/skills: codebase-design: remove design-it-twice (#1692)",
+      "url": "https://github.com/mattpocock/skills/commit/31cbe8df0ed5952069e307cc69775f5483538306",
+      "date": "2027-01-02T10:30:51Z",
+      "summary": "",
+      "kind": "commit",
+      "source": "mattpocock/skills commits",
+      "sourceId": "gh-pocock",
+      "tier": "author",
+      "tags": [
+        "open"
+      ]
+    },
+    {
       "title": "QwenLM/qwen-code SDK TypeScript Release v0.1.68",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.68",
       "date": "2027-01-02T05:07:20Z",
@@ -149,7 +201,7 @@
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
       "url": "https://news.ycombinator.com/item?id=51147014",
       "date": "2027-01-01T14:12:19Z",
-      "summary": "453 points on Hacker News",
+      "summary": "711 points on Hacker News",
       "kind": "discussion",
       "source": "Hacker News",
       "sourceId": "hn-agents",
@@ -289,58 +341,6 @@
       ]
     },
     {
-      "title": "mattpocock/skills: docs: add internal aihero.dev links to 4 skill docs (round 2) (#1657)",
-      "url": "https://github.com/mattpocock/skills/commit/558baad362af1352fb24c7998d758ba15ed8d581",
-      "date": "2026-12-28T16:13:12Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "mattpocock/skills: implement: call tdd before changing behaviour (#1654)",
-      "url": "https://github.com/mattpocock/skills/commit/a4351dd7ce7ab86cc94a183efb05abaccbae2470",
-      "date": "2026-12-27T21:33:39Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "mattpocock/skills: improve-codebase-architecture: drop Mermaid's loose security level (#1652)",
-      "url": "https://github.com/mattpocock/skills/commit/7abba51febbd2ba636a1b9198192ab673f650af2",
-      "date": "2026-12-27T21:26:46Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
-      "title": "mattpocock/skills: Revert \"grilling: stop after the summary; act only on an explicit request\" (#1651) (#1653)",
-      "url": "https://github.com/mattpocock/skills/commit/5f1b898d6bba14deb58e3055ae5333753333b245",
-      "date": "2026-12-27T21:23:52Z",
-      "summary": "",
-      "kind": "commit",
-      "source": "mattpocock/skills commits",
-      "sourceId": "gh-pocock",
-      "tier": "author",
-      "tags": [
-        "open"
-      ]
-    },
-    {
       "title": "can1357/oh-my-pi v19.8.15",
       "url": "https://github.com/can1357/oh-my-pi/releases/tag/v19.8.15",
       "date": "2026-12-27T16:19:23Z",
@@ -429,6 +429,19 @@
       "tier": "official",
       "tags": [
         "tools"
+      ]
+    },
+    {
+      "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+      "url": "https://wikimile.com/",
+      "date": "2026-12-24T07:51:17Z",
+      "summary": "105 points on Hacker News",
+      "kind": "discussion",
+      "source": "Hacker News",
+      "sourceId": "hn-agents",
+      "tier": "lead",
+      "tags": [
+        "open"
       ]
     },
     {
@@ -664,19 +677,6 @@
       "tier": "official",
       "tags": [
         "openai"
-      ]
-    },
-    {
-      "title": "Google releases an open-source tool that reduces coding agent token usage",
-      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-      "date": "2026-12-19T16:58:16Z",
-      "summary": "117 points on Hacker News",
-      "kind": "discussion",
-      "source": "Hacker News",
-      "sourceId": "hn-agents",
-      "tier": "lead",
-      "tags": [
-        "open"
       ]
     },
     {
